@@ -1,0 +1,121 @@
+DroneHoax.com - Freelance_Zenarchist - LAP Analysis (Barcodes were created with Myriad font)
+DroneHoax.com Home
+-
+(
+*
+Denotes recently added/updated article)
+Original Drone Reports
+Chad - California
+Wife/Mufon 7013 - Lake Tahoe
+Rajman1977-Capitola, California
+Listserv: Stephen, Big Basin
+Ty - Big Basin, California
+Isaac Caret/Pacl Documents
+Related Drone History
+Mufon Report (After 1 - Year)
+The LMH Effect (Earthfiles.com)
+The Dreamland Drones (Strieber)
+The 'Walter' Drone Hoax
+Dronehoax.com (Issac) Critiques
+Who Is Isaac & The Drone Link
+Identifying Isaac
+Isaac's Alien Treaty
+Linguistic Analysis Primer (LAP)
+The CARET Facility
+Drone Image Analysis
+1111 Analysis Part 1
+*
+1111 Analysis (HPO Model)
+*
+1111 Antigravity Device Analysis
+Biedny/Ritzman Analysis
+*
+Freelance_Zenarchist - LAP
+JB Analysis
+Jeddyhi Analysis
+Kris Avery Analysis
+Marc D'antonio Analysis
+Marvin Analysis
+Mufon/Reichmuth Analysis
+Radi Analysis
+Torvald Analysis
+Wayne/Secret Web Analysis
+Personal Beliefs, Perceptions & Reality
+Skeptical Of Believers?
+Marcello Truzzi - Zeteticism
+The Burden Of Skepticism
+UFOs - Age Of Information
+Failure Of Science/Ufology
+UFOs - Edge Of Reality
+Logical Trickery Of UFO Skeptic
+7 Warning Signs Of Bogus Skepticism
+Marcello Truzzi, Pseudo-Skepticism
+Unfair Practices On Paranormal Claims
+10 Signs Of Intellectual Dishonesty
+*
+What Is Pseudoscience?
+Additional Witness Information
+Rajman1977 Additional Info
+Lake-Tahoe Additional Info
+Isaac - Follow-up Emails
+Location, Location, Location!!
+Miscellaneous
+Drone Related Media
+Armchair Research Committee
+Ike and the Alien Ambassadors
+Other Online Critiques
+Issac's Hoax: A Sad Story
+A "Viral" Fantasy
+Issac's Letter
+Caret Documents - Another Hoax
+A Skeptical Point Of View (Jeddyhi)
+Originally posted on ATS by *freelance_zenarchist*
+LAP analysis - (Barcodes were created with Myriad font)
+It's my belief that Isaac's documents were not created in the 80's, but were created much later with Adobe Illustrator.
+I've tried to make this as simple as possible for those not familiar with Illustrator or typography.
+I was reverse engineering some of Isaac's ET vectors in Illustrator when I noticed something.
+Look at this section of
+pacl-lang-analysis-p121-fullsize.jpg
+What would be the easiest way to create those vertical lines?
+My first thought was to use the | character, (it's the key in between the backspace and enter keys on most keyboards) with the Type Tool,
+and type it onto a circular path.
+Now when I open Adobe Illustrator and go to the Character Palette the font is set to Myriad, 12pt.
+The default font for Illustrator is always Myriad, 12pt.
+I typed out a series of ||||||||| lines on my path starting with the default Myriad 12pt font.
+I had to increase the font size for some of the lines, but the tracking and kerning were all left at 0.
+This is how the default font in Illustrator lines up with Isaac's document without any manipulation other than an increase in font size,
+and a baseline shift to bring all them all down to the edge of my circular path.
+This is how other fonts line up with Isaac's document when overlayed with the same default settings in Illustrator.
+Clearly some tracking and kerning and additional sizing would be required to get them to line up.
+Now what's so special about PACL or CARET using Myriad typeface on their documents?
+Isaac claims he worked there between 1984-1987 yet the Myriad typeface wasn't released until 1991.
+http://en.wikipedia.org/wiki/Myriad_
+(typeface)
+"Myriad is a humanist sans-serif typeface designed by Robert Slimbach and Carol Twombly for Adobe Systems. Myriad was originally issued in 1991 as Myriad MM, a multiple master type family which worked with an intelligent software "engine" to allow the user to generate variations in width and weight."
+Now what is more likely, that Isaac was working on top secret government documents about ET technology and typed his reports with a font that wouldn't be released for another 4 years, or that the documents were created much more recently by someone with a copy of Adobe Illustrator and they were to lazy to change the default font settings?
+Or how about that no font was used to create the vertical lines, that they were made using a line or shape tool.
+Is it possible that the lines were layed out with exact spacing and sizing to a font that did not exist yet?
+And the spacing and sizing would just happen to become that fonts defaults?
+Make of this what you will, but for me it's just to much of a coincidence that Illustrators default font happens to line up exactly with the characters on the pacl document.
+LAP analysis - Illustrator vs other vector programs
+I believe the LAP could have been created with other vector programs like Corel DRAW or Macromedia Freehand, but I believe it wasn't and here's why. Kris showed some examples of how in Illustrator scaling an object does not effect it's stroke.
+Macromedia Freehand MX (2003) does scale the stroke while scaling an object. So if you start with a line that is set to 2pt stroke, and then scale it up or down the thickness of that line will change.
+CorelDRAW X3 (2006) doesn't scale the line stroke when scaling the geometry, similar to Illustrator, however neither Macromedia Freehand MX (2003) or CorelDRAW X3 (2006) come packaged with the the Myriad font.
+Myriad font is an Adobe product and was first released in 1992.
+Even though Adobe now owns Macromedia it's not included in the 2003 edition of Freehand.
+LAP analysis - drop down menu values in Illustrator were used for the stroke of the lines/circles and also the barcode characters
+I believe another indication that Adobe Illustrator was the program used to create the LAP is that the values from the programs drop down menus were used. This is a convenient and faster way to work rather than taking the time to type in the numerical values.
+This shows some of the stroke menu values for the line segments, increasing from 1-3-9-20.
+Originally I thought that the thickest one could be 18pt, and that the artist was following some sort of pattern, but it appears they just went the easier route and chose the drop down values.
+Here is a close up to judge for yourself, I think the 20pt appears to be a closer match than the 18pt.
+Going back to the vertical bar code like lines I was talking about above,
+after that first section of lines Isaac starts to play with the tracking and space the ||| | || |||||'s out a bit.
+I believe he used the drop down menu values again here:
+I can make the | character with Myriad line up with this cluster on Isaac's document by bolding it, stretching it 150% horizontally and setting the tracking to -50.
+When I refer to the default font I mean in Illustrator.
+When you start typing for the first time in a new document it is always set to Myriad 12pt by default.
+And I was only suggesting that it was used for the vertical lines that radiate around the circles in the drawings.
+Adobe Illustrator
+The Myriad font, combined with line strokes not scaling, and the various drop down menu values that match up with both the line strokes, and the text options for the |||| barcodes have raised red flags for me that Adobe Illustrator was most likely the program used. Since the Myriad typeface wasn't released until 91-92, I believe this, along with the problems with the witnesses and photos, points toward a hoax.
+Source:
+Open Minds Forum -(LAP Analysis From *Elmer Dinkley*)
