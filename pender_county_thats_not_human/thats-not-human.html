@@ -86,6 +86,15 @@
   .topnav{margin-left:auto;display:flex;gap:22px;font-family:var(--mono);font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
   .topnav a{text-decoration:none;transition:color .25s}
   .topnav a:hover{color:var(--blood)}
+  .lang-switch{
+    display:inline-flex;align-items:center;gap:8px;text-decoration:none;
+    font-family:var(--mono);font-size:10px;letter-spacing:.16em;text-transform:uppercase;
+    color:var(--paper);border:1px solid var(--line-strong);
+    padding:7px 12px;border-radius:999px;transition:.25s;
+  }
+  .lang-switch:hover{border-color:var(--blood);box-shadow:0 0 22px -8px var(--blood-glow)}
+  .lang-switch .flag{width:18px;height:12px;border-radius:2px;overflow:hidden;display:inline-block;box-shadow:0 0 0 1px rgba(0,0,0,.45)}
+  .lang-switch .flag svg{display:block;width:100%;height:100%}
   .ambient-btn{
     display:inline-flex;align-items:center;gap:8px;cursor:pointer;
     font-family:var(--mono);font-size:10px;letter-spacing:.16em;text-transform:uppercase;
@@ -481,6 +490,10 @@
     <a href="#theories">Theorien</a>
     <a href="#sources">Quellen</a>
   </nav>
+  <a class="lang-switch" href="thats-not-human-en.html" title="Read this dossier in English" aria-label="Read this dossier in English">
+    <span class="flag"><svg viewBox="0 0 24 16" aria-hidden="true"><rect width="24" height="16" fill="#012169"/><path d="M0 0 24 16M24 0 0 16" stroke="#fff" stroke-width="3"/><path d="M0 0 24 16M24 0 0 16" stroke="#C8102E" stroke-width="1.4"/><path d="M12 0V16M0 8H24" stroke="#fff" stroke-width="5"/><path d="M12 0V16M0 8H24" stroke="#C8102E" stroke-width="2.6"/></svg></span>
+    <span>EN</span>
+  </a>
   <button class="ambient-btn" id="ambient" aria-pressed="false" title="Synthetische Atmosphäre ein/aus">
     <span class="eq"><i></i><i></i><i></i></span><span id="ambientLabel">Atmosphäre</span>
   </button>
