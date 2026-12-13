@@ -1,0 +1,426 @@
+{{Short description|American television series}}
+{{Use American English|date=August 2026}}
+{{Use mdy dates|date=July 2013}}
+{{Infobox television
+| image                = UFO Hunters History.jpg
+| caption              = 
+| genre                = {{Ubl
+  |[[Pseudoscience]]
+  |[[Ufology]]
+  |[[Conspiracy theory]]
+}}
+| creator              = 
+| director             = Jon Alon Walz
+| creative_director    = 
+| developer            = 
+| starring             = {{ubl|[[William J. Birnes]]|Pat Uskert|Ted Acworth (season 1 & 2)|Jeff Tomlinson (season 1)|Kevin Cook (season 3)|John Tindall: experiments producer (season 1 & 2)}}
+| narrator             = James Lurie (season 1 & 2)
+| composer             = 
+| country              = United States
+| language             = English
+| num_seasons          = 3
+| num_episodes         = 39
+| list_episodes        = 
+| executive_producer   = Jon Alon Walz
+| editor               = Jeff Tober
+| location             = 
+| company              = Motion Picture Production, Inc.
+| camera               = [[multiple-camera setup|Multiple]]
+| runtime              = 42 minutes
+| network              = [[History (American TV channel)|History]]
+| first_aired          = {{Start date|2008|01|30}}
+| last_aired           = {{End date|2009|10|29}}
+}}
+
+'''''UFO Hunters''''' is an American television series that premiered on January 30, 2008, on [[History (American TV channel)|The History Channel]], produced by Motion Picture Production Inc., and ran for three seasons. Jon Alon Walz was the executive producer of the show and was responsible for selling the series to History Channel after a bidding war for the rights to the show broke out between History Channel and Sci-Fi Channel.
+
+Prior to selling ''UFO Hunters'' to History Channel, Walz and Motion Picture Production Inc., created and executive produced several hit UFO and paranormal specials for History, including "Russian Roswell", "Deep Sea UFOs", and "The Pacific's Bermuda Triangle". [[William J. Birnes]] was the star and co-creator of the ''UFO Hunters'' series.
+
+The concept for the show was tested in a segment of History Channel's 2006 UFO special entitled "Deep Sea UFOs", produced by Motion Picture Production Inc, which featured two of the final four cast members. ''UFO Hunters'' was not a direct spin-off from a 2005 History Channel special with the same title, but they did use images from the 2005 special to promote the premiere of the new series. The tagline of the show is: "Hoax or History?" The series should not be confused with a similarly themed and titled ''[[UFO Hunters (Sci Fi Channel)|UFO Hunters]]'', a special that debuted the same day and time on the Sci-Fi Channel, (now [[SyFy]]), and created by the producers of ''[[Ghost Hunters (TV series)|Ghost Hunters]]'', but which only aired one episode.
+
+The series was one of the first fully [[High-definition video|HD]]-produced, [[16:9 aspect ratio|16x9]] format, reality series on cable. In the US, History Channel only released the first two seasons on DVD in the correct airdate order. However, the format was only released in full screen (1:33:1) instead of wide screen. In the UK, History Channel released the third and final season on DVD, but the episodes were released in the incorrect airdate order.<ref name=SciFi>{{cite web |url=http://www.realitytvworld.com/news/history-and-sci-fi-channels-debut-dueling-ufo-hunters-on-feb-6-6453.php |title=History and Sci Fi channels to debut dueling 'UFO Hunters' on Feb 6. |work=Reality TV World }}</ref> In a 2011 interview with [[podcast]]er Jim Harold, [[William J. Birnes]] claimed that after the Dulce Base episode aired, the show was canceled by top level executives at History Channel.<ref>[http://jimharold.com/the-paranormal-podcast/the-ufo-hunter-bill-birnes-paranormal-podcast-185/ UFO Hunter Bill Birnes Paranormal Podcast], jimharold.com; accessed February 26, 2014.</ref>
+
+==Format==
+The show follows numerous investigations (referred to as "cases" in the beginning of each episode) led by [[William J. Birnes]] and his team of experts: researcher and scuba diver Pat Uskert, mechanical engineer and [[MIT]] researcher Ted Acworth, and investigative biologist Jeff Tomlinson. In the second season, Tomlinson departed. In the third season, Acworth was replaced by mechanical engineer Kevin Cook.<ref>[http://www.history.com/minisite.do?content_type=Minisite_Generic&content_type_id=57844&display_order=3&mini_id=57826 "Who are the UFO Hunters?" article on History.com]; accessed February 26, 2014.</ref>
+
+In each episode, the team investigates reports of [[unidentified aerial phenomena]], including interviewing witnesses of [[close encounter]]s with UFOs, USOs (unidentified submerged objects), and supposed [[extraterrestrial life]]. They also analyze any evidence collected such as photographs, video, or recovered physical material. They also conduct research with other investigators and scientists in the field in an attempt to find conclusive evidence that a report is real or a hoax. The show includes investigations of long-standing UFO cases, such as the [[Roswell, New Mexico]] [[Roswell incident|UFO crash incident]] and other famous sightings throughout history.<ref>{{cite web|url=http://www.history.com/content/ufohunters/about-the-series|title=About UFO Hunters|work=History.com}}</ref>
+
+The opening theme song "The Only One" was performed by the band [[Operator (band)|Operator]]. In later seasons the song was removed and the opening theme was changed.
+
+== Series overview ==
+<onlyinclude>{{Series overview
+
+| color1    = #2C5956
+| link1     = <includeonly>UFO Hunters</includeonly>#Season 1 (2008)
+| episodes1 = 13
+| start1    = {{Start date|2008|01|30}}
+| end1      = {{End date|2008|05|07}}
+
+| color2    = #9CB152
+| link2     = <includeonly>UFO Hunters</includeonly>#Season 2 (2008–09)
+| episodes2 = 13
+| start2    = {{Start date|2008|10|29}}
+| end2      = {{End date|2009|02|25}}
+
+| color3    = #165D8F
+| link3     = <includeonly>UFO Hunters</includeonly>#Season 3 (2009)
+| episodes3 = 13
+| start3    = {{Start date|2009|03|18}}
+| end3      = {{End date|2009|10|29}}
+}}</onlyinclude>
+
+==Episodes==
+===Season 1 (2008)===
+Season 1 aired from January 30, 2008, to May 7, 2008.
+
+{{Episode table |background=#2C5956 |overall= |season= |title= |airdate= |episodes=
+{{Episode list
+ |EpisodeNumber = 1
+ |EpisodeNumber2 = 1
+ |Title = The UFO Before Roswell
+ |OriginalAirDate = {{Start date|2008|01|30}}
+ |ShortSummary = The hunters take a look at a little-known UFO [[Maury Island incident|encounter]] off [[Maury Island, Washington]] which happened two weeks before the famous [[Roswell, New Mexico]] [[Roswell incident|crash]].
+ |LineColor = 2C5956
+}}
+{{Episode list
+ |EpisodeNumber = 2
+ |EpisodeNumber2 = 2
+ |Title = USOs
+ |OriginalAirDate = {{Start date|2008|02|06}}
+ |ShortSummary = The team checks out the reports of unidentified submerged objects (USOs), one of which reportedly caused the crash of a single-engine aircraft, off the coast of [[Santa Catalina Island, California]].
+ |LineColor = 2C5956
+}}
+{{Episode list
+ |EpisodeNumber = 3
+ |EpisodeNumber2 = 3
+ |Title = Abductions
+ |OriginalAirDate = {{Start date|2008|02|13}}
+ |ShortSummary = The team looks back into the famous [[Betty and Barney Hill abduction|Betty and Barney Hill]] alien abduction case in [[Lincoln, New Hampshire]] and later observes the surgical removal of a supposed alien implant from a man's leg.
+ |LineColor = 2C5956
+}}
+{{Episode list
+ |EpisodeNumber = 4
+ |EpisodeNumber2 = 4
+ |Title = Crash and Retrieval
+ |OriginalAirDate = {{Start date|2008|02|20}}
+ |ShortSummary = The team looks into the 1974 [[Coyame]] and 2007 [[Xilitla]] UFO crash cases in Mexico, where the Mexican and U.S. military reportedly recovered wreckage material.
+ |LineColor = 2C5956
+}}
+{{Episode list
+ |EpisodeNumber = 5
+ |EpisodeNumber2 = 5
+ |Title = Military vs. UFOs
+ |OriginalAirDate = {{Start date|2008|02|27}}
+ |ShortSummary = The team reopens the files on the famous [[Lakenheath-Bentwaters incident|1956 RAF Bentwaters]] and [[Rendlesham Forest incident|1980 Rendlesham Forest]] UFO incidents, and the supposed cover ups that followed.
+ |LineColor = 2C5956
+}}
+{{Episode list
+ |EpisodeNumber = 6
+ |EpisodeNumber2 = 6
+ |Title = Cops vs. UFOs
+ |OriginalAirDate = {{Start date|2008|03|05}}
+ |ShortSummary = The hunters look at police reports from [[Florida]] and the United Kingdom that involve patrolmen encounters with UFOs.
+ |LineColor = 2C5956
+}}
+{{Episode list
+ |EpisodeNumber = 7
+ |EpisodeNumber2 = 7
+ |Title = Reverse Engineering
+ |OriginalAirDate = {{Start date|2008|03|12}}
+ |ShortSummary = The team looks into lingering rumors that advanced military aircraft, such as the [[SR-71 Blackbird]] and [[B-2 Spirit|B-2 Spirit Bomber]], were designed from [[reverse engineering|reverse engineered]] alien technology and examines the "CARET" Drone Incident.
+ |LineColor = 2C5956
+}}
+{{Episode list
+ |EpisodeNumber = 8
+ |EpisodeNumber2 = 8
+ |Title = Vortexes
+ |OriginalAirDate = {{Start date|2008|03|19}}
+ |ShortSummary = The team looks into [[New York (state)|New York]]'s [[Hudson Valley]]; [[Sedona, Arizona]]; and Britain's [[Stonehenge]], to determine what makes them purported UFO hotspots.
+ |LineColor = 2C5956
+}}
+{{Episode list
+ |EpisodeNumber = 9
+ |EpisodeNumber2 = 9
+ |Title = Alien Contact
+ |OriginalAirDate = {{Start date|2008|04|02}}
+ |ShortSummary = The team compares the strange [[close encounter|encounters]] of two men, one from [[Cleveland, Ohio]] and the other from [[Suffolk, Virginia]], to see if there is evidence that they've had contact with [[extraterrestrials]].
+ |LineColor = 2C5956
+}}
+{{Episode list
+ |EpisodeNumber = 10
+ |EpisodeNumber2 = 10
+ |Title = Invasion: Texas 2008
+ |OriginalAirDate = {{Start date|2008|04|09}}
+ |ShortSummary = The team investigates the January 2008 mass UFO sightings between [[Fort Worth, Texas]] and [[Houston]], with special focus on the nearby town of [[Stephenville, Texas]].
+ |LineColor = 2C5956
+}}
+{{Episode list
+ |EpisodeNumber = 11
+ |EpisodeNumber2 = 11
+ |Title = UFO Dogfights
+ |OriginalAirDate = {{Start date|2008|04|16}}
+ |ShortSummary = Investigation into an [[Iran]]ian and a [[Peru]]vian fighter pilot's claims of combat engagements with UFOs.
+ |LineColor = 2C5956
+}}
+{{Episode list
+ |EpisodeNumber = 12
+ |EpisodeNumber2 = 12
+ |Title = Code Red
+ |OriginalAirDate = {{Start date|2008|04|30}}
+ |ShortSummary = The team interviews military air traffic controllers who have come forward about tracking UFOs over restricted airspace and the security alerts that followed.
+ |LineColor = 2C5956
+}}
+{{Episode list
+ |EpisodeNumber = 13
+ |EpisodeNumber2 = 13
+ |Title = The NASA Files
+ |OriginalAirDate = {{Start date|2008|05|07}}
+ |ShortSummary = The team interviews former [[NASA]] astronauts, engineers, and scientists and delves into video footage to see if the space agency knows more about UFOs than it is letting on.
+ |LineColor = 2C5956
+}}
+}}
+
+===Season 2 (2008–09)===
+Season 2 aired from October 29, 2008, to February 25, 2009.
+
+{{Episode table |background=#9CB152 |overall= |season= |title= |airdate= |episodes=
+{{Episode list
+ |EpisodeNumber = 14
+ |EpisodeNumber2 = 1
+ |Title = Invasion Illinois
+ |OriginalAirDate = {{Start date|2008|10|29}}
+ |ShortSummary = The team reviews a 2004 [[Tinley Park, Illinois]] UFO mass-sighting event where some eyewitnesses claim seeing three separate objects, while others believe it was a single [[Black triangle (UFO)|triangular]] craft over 1500 feet wide.
+ |LineColor = 9CB152
+}}
+{{Episode list
+ |EpisodeNumber = 15
+ |EpisodeNumber2 = 2
+ |Title = UFO Emergency
+ |OriginalAirDate = {{Start date|2008|11|05}}
+ |ShortSummary = The hunters reopen famous police cold-cases involving mass UFO sightings such as the 1994 [[Trumbull County, Ohio]] and [[Holland, Michigan]] sightings and the 2000 [[Millstadt, Illinois]] case where 911 dispatchers were flooded with calls and police radio chatter of strange lights moving slowly through the sky.
+ |LineColor = 9CB152
+}}
+{{Episode list
+ |EpisodeNumber = 16
+ |EpisodeNumber2 = 3
+ |Title = Heartland Explosion
+ |OriginalAirDate = {{Start date|2008|11|12}}
+ |ShortSummary = The team investigates an April 16, 2008 [[Kokomo, Indiana]] report of a high decibel boom that echoed across the heartland and was supposedly followed by sightings of a fiery object in the night sky.
+ |LineColor = 9CB152
+}}
+{{Episode list
+ |EpisodeNumber = 17
+ |EpisodeNumber2 = 4
+ |Title = Aurora First Contact
+ |OriginalAirDate = {{Start date|2008|11|19}}
+ |ShortSummary = The team researches the story of the 1897 [[Aurora, Texas]] [[Aurora Texas UFO Incident|UFO crash]] where the townsfolk are rumored to have tossed the ship wreckage down a well and buried the body of the non-human pilot in their local cemetery.
+ |LineColor = 9CB152
+}}
+{{Episode list
+ |EpisodeNumber = 18
+ |EpisodeNumber2 = 5
+ |Title = The Real Roswell
+ |OriginalAirDate = {{Start date|2008|12|03}}
+ |ShortSummary = The team looks into rumors of the crash site of a flying disk recovered by the military in [[Aztec, New Mexico]] on the same night of the famous [[Roswell incident]].
+ |LineColor = 9CB152
+}}
+{{Episode list
+ |EpisodeNumber = 19
+ |EpisodeNumber2 = 6
+ |Title = Arizona Lights
+ |OriginalAirDate = {{Start date|2008|12|10}}
+ |ShortSummary = The hunters join ''[[Out of the Blue (2002 film)|Out of the Blue]]'' filmmaker James Fox on an investigation of an April 21, 2008 mass-sighting report of a triangular craft spotted over the [[Nevada]]/[[Arizona]] border to as far as [[Tucson, Arizona|Tucson]] and looks at connections to the "[[Phoenix Lights]]" incident of 1997.
+ |LineColor = 9CB152
+}}
+{{Episode list
+ |EpisodeNumber = 20
+ |EpisodeNumber2 = 7
+ |Title = Lost UFO Files
+ |OriginalAirDate = {{Start date|2008|12|31}}
+ |ShortSummary = The team delves into the [[University of Arizona]] archives to review the notes of late UFO investigator [[James E. McDonald]] and brings to light his research and evidence that has lain dormant since his death in 1971.
+ |LineColor = 9CB152
+}}
+{{Episode list
+ |EpisodeNumber = 21
+ |EpisodeNumber2 = 8
+ |Title = Alien Fallout
+ |OriginalAirDate = {{Start date|2009|01|14}}
+ |ShortSummary = The investigators take a look at [[close encounter]]s of the second kind, such as the December 29, 1980 case of [[Cash-Landrum incident|Betty Cash, and Vickie and Colby Landrum]], who claimed they encountered a fiery object hovering over a road that emitted intense heat and allegedly left them suffering symptoms of [[Radioactive contamination|radiation exposure]].
+ |LineColor = 9CB152
+}}
+{{Episode list
+ |EpisodeNumber = 22
+ |EpisodeNumber2 = 9
+ |Title = UFO Storm
+ |OriginalAirDate = {{Start date|2009|01|28}}
+ |ShortSummary = The team joins UFO researcher [[Nick Pope (journalist)|Nick Pope]] and investigates a recent wave of UFO hysteria in the United Kingdom which started soon after the [[Ministry of Defence (United Kingdom)|Ministry of Defence]] released formerly classified documents in May 2008.
+ |LineColor = 9CB152
+}}
+{{Episode list
+ |EpisodeNumber = 23
+ |EpisodeNumber2 = 10
+ |Title = Giant UFOs
+ |OriginalAirDate = {{Start date|2009|02|04}}
+ |ShortSummary = The team probes the skies over England following an airline pilot's official report of a pair of UFOs he believed to be at least a mile in length, and a review of other sightings of gigantic unidentified craft seen over the United States.
+ |LineColor = 9CB152
+}}
+{{Episode list
+ |EpisodeNumber = 24
+ |EpisodeNumber2 = 11
+ |Title = Aliens at the Airport
+ |OriginalAirDate = {{Start date|2009|02|11}}
+ |ShortSummary = The hunters investigate the growing number of encounters between commercial aircraft and UFOs, highlighting a November 2006 incident at [[O'Hare International Airport]] in [[Chicago]] and a 2004 sighting in [[Osaka|Osaka, Japan]].
+ |LineColor = 9CB152
+}}
+{{Episode list
+ |EpisodeNumber = 25
+ |EpisodeNumber2 = 12
+ |Title = Alien Crashes
+ |OriginalAirDate = {{Start date|2009|02|18}}
+ |ShortSummary = The hunters try to find what the military covered up in a recent May 2008 crash of an unknown object in [[Needles, California]], and looks at other famous crash incidents like the [[Kecksburg UFO incident|Kecksburg, Pennsylvania]] case where the military supposedly undertook a massive clean up effort and intimidated local witnesses.
+ |LineColor = 9CB152
+}}
+{{Episode list
+ |EpisodeNumber = 26
+ |EpisodeNumber2 = 13
+ |Title = Area 51 Revealed
+ |OriginalAirDate = {{Start date|2009|02|25}}
+ |ShortSummary = The team finds new vantage points to spy on the recent activity at [[Area 51]], which in the past decade has acquired more public lands to increase perimeter security, and built new towers, buildings and runways for the continued development of top secret aircraft.
+ |LineColor = 9CB152
+}}
+}}
+
+===Season 3 (2009)===
+History ended Season 3 of the series abruptly on May 20, 2009, and the last four episodes that were produced were never broadcast. According to his Facebook page, Bill Birnes headed up an online petition for History to continue the series. On October 29, 2009, History aired the last four episodes as a four-hour marathon.
+
+{{Episode table |background=#165D8F |overall= |season= |title= |airdate= |episodes=
+{{Episode list
+ |EpisodeNumber = 27
+ |EpisodeNumber2 = 1
+ |Title = Giant Triangles
+ |OriginalAirDate = {{Start date|2009|03|18}}
+ |ShortSummary = The team investigates the increasing number of enormous [[Black triangle (UFO)|black triangle]] reports in [[Sonora, California]] – what has become known as "Triangle Alley" – and analyzes night and rare daylight video footage of these objects to determine if they are top secret military aircraft or otherworldly spacecraft.
+ |LineColor = 165D8F
+}}
+{{Episode list
+ |EpisodeNumber = 28
+ |EpisodeNumber2 = 2
+ |Title = Underground Alien Bases
+ |OriginalAirDate = {{Start date|2009|03|25}}
+ |ShortSummary = The team looks into the claims of undercover investigators and former [[military]] personnel about the [[Dulce Base]], an alleged alien facility that exists somewhere below a [[mesa]] near [[Española, New Mexico]], where human-alien hybrid experiments are being performed and how the beings there came into deadly conflict with military personnel.
+ |LineColor = 165D8F
+}}
+{{Episode list
+ |EpisodeNumber = 29
+ |EpisodeNumber2 = 3
+ |Title = The Greys Conspiracy
+ |OriginalAirDate = {{Start date|2009|04|01}}
+ |ShortSummary = The team investigates alien abduction cases from different parts of the world, each with alarmingly similar details involving alien-human hybrid experimentation and beings ufologists call "[[Grey alien|Greys]]" which are typically described as gray-skinned humanoids with large, black, almond-shaped eyes.
+ |LineColor = 165D8F
+}}
+{{Episode list
+ |EpisodeNumber = 30
+ |EpisodeNumber2 = 4
+ |Title = Underwater Alien Bases
+ |OriginalAirDate = {{Start date|2009|04|08}}
+ |ShortSummary = The hunters delve into the mountain of reports from the [[Gulf Breeze, Florida]] [[Gulf Breeze UFO incident|UFO sighting]] wave of the early 1990s and then looks for possible connections to recent reports from [[Guantánamo Bay]], Cuba of alleged Unidentified Submerged Objects (USOs) spotted rising from the ocean.
+ |LineColor = 165D8F
+}}
+{{Episode list
+ |EpisodeNumber = 31
+ |EpisodeNumber2 = 5
+ |Title = Nazi UFOs
+ |OriginalAirDate = {{Start date|2009|04|22}}
+ |ShortSummary = The team ventures to Germany and Poland to investigate rumors that the [[Third Reich]] had reverse engineered alien technology  and may have produced a functional spacecraft, and how some of this technology was captured by the United States and helped jump start the U.S. space program. Military historian [[Igor Witkowski]] gives the team insight on ''[[Die Glocke (conspiracy theory)|Die Glocke]]'' ("The Bell"), an alleged top secret Nazi ''[[Wunderwaffe]]''.
+ |LineColor = 165D8F
+}}
+{{Episode list
+ |EpisodeNumber = 32
+ |EpisodeNumber2 = 6
+ |Title = Alien Harvest
+ |OriginalAirDate = {{Start date|2009|04|29}}
+ |ShortSummary = The team investigates the phenomena of [[cattle mutilation]]s, investigating a recent slaughter in [[Norwood, Missouri]] and following patterns of other cases, as well as sightings of [[black helicopter]]s in [[Trinidad, Colorado]] which have led some to believe the military may be involved in the killings as part of a secret experiment.
+ |LineColor = 165D8F
+}}
+{{Episode list
+ |EpisodeNumber = 33
+ |EpisodeNumber2 = 7
+ |Title = UFO Relics
+ |OriginalAirDate = {{Start date|2009|05|06}}
+ |ShortSummary = Investigating so-called "trace cases", the team studies supposed physical evidence left behind after various UFO sightings, from a strange glass-like rock found in Poland, to an odd piece of metal a [[Missouri]] man claims to have found after it was dropped from a UFO.
+ |LineColor = 165D8F
+}}
+{{Episode list
+ |EpisodeNumber = 34
+ |EpisodeNumber2 = 8
+ |Title = Underwater Area 51
+ |OriginalAirDate = {{Start date|2009|05|13}}
+ |ShortSummary = The investigators monitor the activity of the AUTEC ([[Atlantic Undersea Test and Evaluation Center]]), which is used by the [[United States Navy|U.S. Navy]] for underwater research, but the increasing reports of UFO and USO activity surrounding the facility have led to rumors the base is testing alien technology.
+ |LineColor = 165D8F
+}}
+{{Episode list
+ |EpisodeNumber = 35
+ |EpisodeNumber2 = 9
+ |Title = UFO Surveillance
+ |OriginalAirDate = {{Start date|2009|05|20}}
+ |ShortSummary = The team analyzes videos and eyewitness accounts that suggest a strong UFO presence at two of America's top research facilities; [[Brookhaven National Laboratory]] on New York's [[Long Island]], and [[Lawrence Livermore Laboratory]] in Northern [[California]].
+ |LineColor = 165D8F
+}}
+{{Episode list
+ |EpisodeNumber = 36
+ |EpisodeNumber2 = 10
+ |Title = Dark Presence
+ |OriginalAirDate = {{Start date|2009|10|29}}  <!-- Last 4 episodes were aired the same day -->
+ |ShortSummary = The team investigates the phenomena of orbs and travel to areas of orb activity in [[Arizona]], [[Indiana]], and [[Missouri]] where some witnesses claim the spheres are intelligent and communicate through dreams and premonitions.
+ |LineColor = 165D8F
+}}
+{{Episode list
+ |EpisodeNumber = 37
+ |EpisodeNumber2 = 11
+ |Title = First Response
+ |OriginalAirDate = {{Start date|2009|10|29}}  <!-- Last 4 episodes were aired the same day -->
+ |ShortSummary = The team tries to gather insight on the military's "First Response" protocols, the alleged recovery and cover-up procedures that are followed in case of a UFO incident. The investigation takes them to a claim of a military pursuit of multiple UFOs near [[Long Beach, California]] and a return visit to the supposed UFO crash in [[Needles, California]] in 2008.
+ |LineColor = 165D8F
+}}
+{{Episode list
+ |EpisodeNumber = 38
+ |EpisodeNumber2 = 12
+ |Title = The Silencers
+ |OriginalAirDate = {{Start date|2009|10|29}}  <!-- Last 4 episodes were aired the same day -->
+ |ShortSummary = The hunters delve into cases involving witness interrogation by mysterious agents known as the  "[[Men in black|Men in Black]]" (MIBs), who sometimes appear suddenly after a UFO event, exhibit unusual behavior, know facts that have not been divulged by witnesses, and threaten the lives of those involved with severe consequences unless they remain silent about their encounter.
+ |LineColor = 165D8F
+}}
+{{Episode list
+ |EpisodeNumber = 39
+ |EpisodeNumber2 = 13
+ |Title = Area 52
+ |OriginalAirDate = {{Start date|2009|10|29}}  <!-- Last 4 episodes were aired the same day -->
+ |ShortSummary = The hunters investigate the [[Dugway Proving Ground]], a remote military testing facility near [[Dugway, Utah]], and examine the reports of UFO activity that has surrounded the site for the past 10 years – leading some UFO watchers to dub it "Area 52" and "The New Area 51."
+ |LineColor = 165D8F
+}}
+}}
+
+==See also==
+* [[List of topics characterized as pseudoscience]]
+* ''[[Ancient Aliens]]''
+* ''[[UFO Files]]''
+* ''[[Hangar 1: The UFO Files]]''
+* [[Unidentified flying object]] (UFO)
+
+==References==
+{{Reflist}}
+
+==External links==
+* {{official website|http://www.history.com/minisites/ufohunters/}}
+* {{IMDb title|1176951|UFO Hunters}}
+
+{{History shows}}
+
+[[Category:Paranormal television]]
+[[Category:History (American TV channel) original programming]]
+[[Category:UFO-related television]]
+[[Category:2000s American reality television series]]
+[[Category:2008 American television series debuts]]
+[[Category:2008 English-language television series debuts]]
+[[Category:2009 American television series endings]]
+[[Category:2009 English-language television series endings]]
