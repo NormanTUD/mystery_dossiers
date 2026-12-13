@@ -1,0 +1,625 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>CARET drones: the UFO internet hoax before AI images</title>
+    <link rel="icon" href="/assets/images/uaplogbook-logo.png?v=-ZVQ9420JvyOnlef">
+    <meta name="robots" content="max-image-preview:large">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://uaplogbook.com/#organization",
+      "name": "UAP Logbook",
+      "url": "https://uaplogbook.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://uaplogbook.com/assets/images/uaplogbook-logo.png?v=-ZVQ9420JvyOnlef"
+      },
+      "sameAs": [
+        "https://x.com/UAPLogBook"
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "email": "tips@uaplogbook.com",
+        "contactType": "editorial"
+      },
+      "publishingPrinciples": "https://uaplogbook.com/editorial-policy/",
+      "correctionsPolicy": "https://uaplogbook.com/corrections/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://uaplogbook.com/#website",
+      "name": "UAP Logbook",
+      "url": "https://uaplogbook.com/",
+      "publisher": {
+        "@id": "https://uaplogbook.com/#organization"
+      },
+      "inLanguage": "en"
+    }
+  ]
+}
+    </script>
+    <link rel="stylesheet" href="/assets/css/screen.css?v=uKksj0jsCWc7oMLk">
+    <script>
+      (function () {
+        var gaMeasurementId = "G-DWGP5RTFF1";
+        var analyticsConsentCookie = "uap_ga4_consent";
+        var visitorCountry = "";
+
+        function getCookie(name) {
+          var prefix = name + "=";
+          return document.cookie.split(";").map(function (value) {
+            return value.trim();
+          }).filter(function (value) {
+            return value.indexOf(prefix) === 0;
+          }).map(function (value) {
+            return decodeURIComponent(value.slice(prefix.length));
+          })[0] || "";
+        }
+
+        function globalPrivacyControlEnabled() {
+          return navigator.globalPrivacyControl === true;
+        }
+
+        function isUsVisitor() {
+          return visitorCountry === "US";
+        }
+
+        function canLoadAnalytics() {
+          var analyticsChoice = getCookie(analyticsConsentCookie);
+          return getCookie("uap_ignore_stats") !== "1"
+            && analyticsChoice !== "denied"
+            && (analyticsChoice === "granted" || isUsVisitor());
+        }
+
+        function getVisitorCountry() {
+          return fetch("https://uaplogbook.com/uap-region", {
+            cache: "no-store",
+            credentials: "same-origin"
+          }).then(function (response) {
+            if (!response.ok) return "";
+            return response.text();
+          }).then(function (country) {
+            country = country.trim().toUpperCase();
+            return /^[A-Z]{2}$/.test(country) ? country : "";
+          }).catch(function () {
+            return "";
+          });
+        }
+
+        function setConsent(name, value) {
+          document.cookie = name + "=" + encodeURIComponent(value)
+            + "; Max-Age=15552000; Path=/; SameSite=Lax; Secure";
+        }
+
+        function removeAnalyticsCookies() {
+          ["_ga", "_ga_DWGP5RTFF1"].forEach(function (name) {
+            document.cookie = name + "=; Max-Age=0; Path=/; SameSite=Lax; Secure";
+          });
+        }
+
+        function loadGoogleAnalytics() {
+          if (window.uapGoogleAnalyticsLoaded || getCookie("uap_ignore_stats") === "1") {
+            return;
+          }
+
+          window.uapGoogleAnalyticsLoaded = true;
+          window.dataLayer = window.dataLayer || [];
+          window.gtag = window.gtag || function () {
+            window.dataLayer.push(arguments);
+          };
+          window.gtag("consent", "default", {
+            ad_storage: "denied",
+            ad_user_data: "denied",
+            ad_personalization: "denied",
+            analytics_storage: "denied"
+          });
+          window.gtag("consent", "update", { analytics_storage: "granted" });
+          window.gtag("js", new Date());
+          window.gtag("config", gaMeasurementId, { anonymize_ip: true });
+
+          var gaScript = document.createElement("script");
+          gaScript.async = true;
+          gaScript.src = "https://www.googletagmanager.com/gtag/js?id=" + gaMeasurementId;
+          document.head.appendChild(gaScript);
+        }
+
+        function hideConsentBanner() {
+          var banner = document.getElementById("uap-analytics-consent");
+          if (banner) banner.remove();
+        }
+
+        function updateAnalyticsConsent(value) {
+          setConsent(analyticsConsentCookie, value);
+          if (value === "granted") {
+            loadGoogleAnalytics();
+          } else {
+            removeAnalyticsCookies();
+            if (window.gtag) {
+              window.gtag("consent", "update", {
+                ad_storage: "denied",
+                ad_user_data: "denied",
+                ad_personalization: "denied",
+                analytics_storage: "denied"
+              });
+            }
+          }
+          var status = document.querySelector("[data-analytics-consent-status]");
+          if (status) {
+            status.textContent = value === "granted"
+              ? "Google Analytics is enabled in this browser."
+              : "Google Analytics is disabled in this browser.";
+          }
+        }
+
+        function updateAdsConsent(value) {
+          var status = document.querySelector("[data-ads-consent-status]");
+          if (status) {
+            status.textContent = globalPrivacyControlEnabled()
+              ? "Advertising is disabled because this browser sends a Global Privacy Control signal."
+              : value === "granted"
+              ? "Advertising is enabled in this browser."
+              : isUsVisitor()
+              ? "Advertising is disabled in this browser."
+              : "Advertising is disabled in this browser.";
+          }
+        }
+
+        function closeConsentBanner() {
+          hideConsentBanner();
+        }
+
+        function showConsentBanner() {
+          var analyticsChoice = getCookie(analyticsConsentCookie);
+          if (isUsVisitor() || analyticsChoice || getCookie("uap_ignore_stats") === "1") {
+            return;
+          }
+
+          var banner = document.createElement("aside");
+          banner.id = "uap-analytics-consent";
+          banner.className = "uap-analytics-consent";
+          banner.setAttribute("aria-label", "Privacy choices");
+          if (globalPrivacyControlEnabled()) {
+            if (analyticsChoice) {
+              return;
+            }
+            banner.innerHTML = "<p>Your browser's Global Privacy Control preference is active. Advertising is disabled. Analytics remains optional. <a href=\"https://uaplogbook.com/privacy/\" rel=\"nofollow\">Privacy details</a>.</p>"
+              + "<div><button type=\"button\" data-consent-choice=\"gpc-analytics-denied\">Decline analytics</button><button type=\"button\" data-consent-choice=\"gpc-analytics-granted\">Allow analytics</button></div>";
+          } else if (!analyticsChoice) {
+            banner.innerHTML = "<p>UAP Logbook uses optional analytics. <a href=\"https://uaplogbook.com/privacy/\" rel=\"nofollow\">Privacy details</a>.</p>"
+              + "<div><button type=\"button\" data-consent-choice=\"decline\">Decline analytics</button><button type=\"button\" data-consent-choice=\"analytics\">Allow analytics</button></div>";
+          }
+          document.body.appendChild(banner);
+        }
+
+        document.addEventListener("click", function (event) {
+          var button = event.target.closest("[data-consent-choice]");
+          if (button) {
+            var choice = button.getAttribute("data-consent-choice");
+            if (choice === "decline") {
+              updateAnalyticsConsent("denied");
+            } else if (choice === "analytics") {
+              updateAnalyticsConsent("granted");
+            } else if (choice === "gpc-analytics-denied") {
+              updateAnalyticsConsent("denied");
+            } else if (choice === "gpc-analytics-granted") {
+              updateAnalyticsConsent("granted");
+            }
+            closeConsentBanner();
+            return;
+          }
+
+          var analyticsButton = event.target.closest("[data-analytics-consent]");
+          if (analyticsButton) {
+            updateAnalyticsConsent(analyticsButton.getAttribute("data-analytics-consent"));
+          }
+
+        });
+
+        if (/^\/stats-(off|on)\/?$/.test(window.location.pathname)) {
+          return;
+        }
+
+        if (canLoadAnalytics()) {
+          loadGoogleAnalytics();
+        }
+
+        if (document.cookie.indexOf("uap_ignore_stats=1") !== -1) {
+          return;
+        }
+
+        var script = document.createElement("script");
+        script.defer = true;
+        script.src = "https://uaplogbook.com/uaplogbook-umami.js";
+        script.setAttribute("data-website-id", "5ee94ecc-55be-49c7-9172-6c5299a6d396");
+        document.head.appendChild(script);
+
+        function showUsPrivacyChoice() {
+          if (!isUsVisitor()) return;
+          document.querySelectorAll(".scan-site-footer").forEach(function (footer) {
+            if (footer.querySelector("[data-us-privacy-choice]")) return;
+            var link = document.createElement("a");
+            link.href = "https://uaplogbook.com/privacy/";
+            link.rel = "nofollow";
+            link.setAttribute("data-us-privacy-choice", "");
+            link.textContent = "Your Privacy Choices";
+            footer.appendChild(link);
+          });
+          var regionalCopy = document.querySelector("[data-advertising-region-copy]");
+          if (regionalCopy) {
+            regionalCopy.textContent = "Advertising is active by default for visitors in the United States. You can opt out in this browser at any time.";
+          }
+        }
+
+        function initialiseOptionalServices() {
+          if (globalPrivacyControlEnabled()) {
+            var gpcNotice = document.querySelector("[data-gpc-notice]");
+            if (gpcNotice) {
+              gpcNotice.hidden = false;
+            }
+          }
+          showUsPrivacyChoice();
+          showConsentBanner();
+        }
+
+        function initialiseAfterRegionLookup() {
+          getVisitorCountry().then(function (country) {
+            visitorCountry = country;
+            if (document.readyState === "loading") {
+              document.addEventListener("DOMContentLoaded", initialiseOptionalServices);
+            } else {
+              initialiseOptionalServices();
+            }
+          });
+        }
+
+        initialiseAfterRegionLookup();
+      })();
+    </script>
+    <meta name="description" content="In Craigslist posts and an anonymous document drop, the 2007 CARET drones hoax mixed UFO photos, functional diagrams, and a complete writing system. It feels newly relevant in the age of AI images.">
+    <link rel="canonical" href="https://uaplogbook.com/caret-drones-ufo-internet-hoax/">
+    <meta name="referrer" content="no-referrer-when-downgrade">
+    
+    <meta property="og:site_name" content="UAP Logbook">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="CARET drones: the UFO internet hoax before AI images">
+    <meta property="og:description" content="In Craigslist posts and an anonymous document drop, the 2007 CARET drones hoax mixed UFO photos, functional diagrams, and a complete writing system. It feels newly relevant in the age of AI images.">
+    <meta property="og:url" content="https://uaplogbook.com/caret-drones-ufo-internet-hoax/">
+    <meta property="og:image" content="https://uaplogbook.com/content/images/size/w1200/2026/06/caret-drones-ufo-internet-hoax-feature.jpg">
+    <meta property="article:published_time" content="2026-06-30T07:11:43.000Z">
+    <meta property="article:modified_time" content="2026-08-04T16:43:11.000Z">
+    <meta property="article:tag" content="Short Note">
+    
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="CARET drones: the UFO internet hoax before AI images">
+    <meta name="twitter:description" content="In Craigslist posts and an anonymous document drop, the 2007 CARET drones hoax mixed UFO photos, functional diagrams, and a complete writing system. It feels newly relevant in the age of AI images.">
+    <meta name="twitter:url" content="https://uaplogbook.com/caret-drones-ufo-internet-hoax/">
+    <meta name="twitter:image" content="https://uaplogbook.com/content/images/size/w1200/2026/06/caret-drones-ufo-internet-hoax-feature.jpg">
+    <meta name="twitter:label1" content="Written by">
+    <meta name="twitter:data1" content="UAP Logbook">
+    <meta name="twitter:label2" content="Filed under">
+    <meta name="twitter:data2" content="Short Note">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="670">
+    
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "publisher": {
+        "@type": "Organization",
+        "name": "UAP Logbook",
+        "url": "https://uaplogbook.com/",
+        "logo": {
+            "@type": "ImageObject",
+            "url": "https://uaplogbook.com/favicon.ico",
+            "width": 48,
+            "height": 48
+        }
+    },
+    "author": {
+        "@type": "Person",
+        "name": "UAP Logbook",
+        "url": "https://uaplogbook.com/author/uap-logbook/",
+        "sameAs": []
+    },
+    "headline": "CARET drones: the UFO internet hoax before AI images",
+    "url": "https://uaplogbook.com/caret-drones-ufo-internet-hoax/",
+    "datePublished": "2026-06-30T07:11:43.000Z",
+    "dateModified": "2026-08-04T16:43:11.000Z",
+    "image": {
+        "@type": "ImageObject",
+        "url": "https://uaplogbook.com/content/images/size/w1200/2026/06/caret-drones-ufo-internet-hoax-feature.jpg",
+        "width": 1200,
+        "height": 670
+    },
+    "keywords": "Short Note",
+    "description": "The CARET drones did not look like a classic flying saucer case. They looked like a leak from a design department nobody was supposed to know existed.",
+    "mainEntityOfPage": "https://uaplogbook.com/caret-drones-ufo-internet-hoax/"
+}
+    </script>
+
+    <meta name="generator" content="Ghost 6.72">
+    <link rel="alternate" type="application/rss+xml" title="UAP Logbook" href="https://uaplogbook.com/rss/">
+    
+    
+    
+    <link href="https://uaplogbook.com/webmentions/receive/" rel="webmention">
+    <script defer src="/public/cards.min.js?v=ShRHxgy4po8zN-Wf"></script><style>:root {--ghost-accent-color: #5b2f28;}</style>
+    <link rel="stylesheet" type="text/css" href="/public/cards.min.css?v=WwnU9jw5ancNC8Gc">
+  </head>
+  <body class="post-template tag-short-note tag-hash-topic-archives-foia tag-hash-lane-archive-record home-scanned">
+    
+<main class="scan-sheet scan-article">
+  <header class="scan-header">
+  <a class="scan-image-logo" href="https://uaplogbook.com" aria-label="UAP Logbook">
+    <img src="/assets/images/uaplogbook-header-logo-strong.png?v=e0sewiuRf8xdbQH6" width="1750" height="430" alt="UAP Logbook" decoding="async">
+  </a>
+  <div class="scan-top-right">
+    <nav>
+      <a href="https://uaplogbook.com/archive/">archive</a>
+      <a href="https://uaplogbook.com/topics/">topics</a>
+      <a href="https://uaplogbook.com/methods/">how we report</a>
+      <a href="https://uaplogbook.com/corrections/">corrections</a>
+      <a href="https://uaplogbook.com/contact/">contact</a>
+      <a href="https://uaplogbook.com/search/">search</a>
+    </nav>
+    <a class="scan-header-support" href="https://buymeacoffee.com/uaplogbook" target="_blank" rel="noopener noreferrer">support the logbook ↗</a>
+  </div>
+</header>
+
+  <article>
+    <p class="scan-kicker">
+      Short Note / Jun 30, 2026
+    </p>
+    <h1>The CARET drones looked like a leak from the future</h1>
+
+      <p class="scan-lede">The CARET drones did not look like a classic flying saucer case. They looked like a leak from a design department nobody was supposed to know existed.</p>
+
+      <figure class="scan-figure">
+        <img src="/content/images/size/w1600/2026/06/caret-drones-ufo-internet-hoax-feature.jpg" alt="Technical schematic diagram of a futuristic drone with circular vector lines, geometric blueprints, and alien-like glyphs on a dark blue background.">
+          <figcaption>Technical schematic diagram of a futuristic drone with circular vector lines, geometric blueprints, and alien-like glyphs on a dark blue background.</figcaption>
+              </figure>
+
+    <section class="scan-content">
+      
+
+<p>The CARET drones did not look like a classic flying saucer case.</p>
+
+<p>They looked like a leak from a design department nobody was supposed to know existed.</p>
+
+<p>The first photographs appeared on Craigslist in spring 2007 — witnesses from Bakersfield, Lake Tahoe, and Capitola reporting strange aerial objects with trailing appendages and geometric surfaces. The photos alone were unusual. What came next was not.</p>
+
+<p>In June 2007, an anonymous source calling himself "Isaac" posted a multi-document package to the web, picked up and amplified by Linda Moulton Howe and Coast to Coast AM. Isaac claimed to have worked in the 1980s at a classified facility in Palo Alto he called PACL — the Palo Alto CARET Laboratory — as part of a reverse-engineering program called Commercial Applications Research for Extraterrestrial Technology. The package included technical diagrams, a field guide, and a complete writing system.</p>
+
+<p>That last part is the thing the headline version of the story usually drops.</p>
+
+<h2>It was not just a photo</h2>
+
+<p>The CARET documents included a Linguistics Analysis Primer — a multi-page document that described the symbols covering the drones not as decorative glyphs but as functional blueprints. Isaac's claim was stranger than "alien spacecraft." It was that the symbols were a programming language, that the hardware executed its own instructions by having them written on its surface, and that a human reader looking at the right pattern long enough was reading a machine.</p>
+
+<p>That is why CARET attracted a different kind of analyst than most UFO photographs. People did not just argue about the images. They attempted to decode the alphabet. Nick Pelling, the cryptography historian behind Cipher Mysteries, wrote about the symbols in 2009 and noted that they closely resemble formatted technical gibberish — plausible-looking, internally structured, but not resolving into any decipherable system.</p>
+
+<p>The symbols were designed to invite analysis. That is the design choice that made CARET durable.</p>
+
+<h2>The package, not the object</h2>
+
+<p>The CARET story moved in the mid-2000s internet, before today's AI image flood but deep enough into the web that a claim could become a collaborative investigation overnight. People compared images, copied diagrams, examined the alphabet, and argued over whether the material was a viral art project, a staged disclosure, a design exercise, or something more exotic.</p>
+
+<p>Two CGI analysts argued early that the drone photographs were computer-generated. A later Reddit thread contended that the most cited CGI debunk was itself methodologically flawed. Neither side produced an author.</p>
+
+<p>Nobody has ever claimed to have made the CARET documents. Nobody has ever been identified as Isaac. The case is officially unresolved.</p>
+
+<p>That is not a triumph for the exotic explanation. It is a record of how a sufficiently dense artifact can survive reanalysis simply by never producing a confession.</p>
+
+<h2>Why it belongs now</h2>
+
+<p>CARET is useful to revisit because it sits precisely between old UFO hoaxes and the current image problem.</p>
+
+<p>Older cases needed a model, a photograph, a typed memo, or a television segment. CARET showed how a digital UFO claim could be more ambitious: not one image, but a cluster of artifacts that invited readers to become analysts. A world with internal rules. A technology with its own grammar. A source who knew enough to know what he could not say.</p>
+
+<p>Today, AI images can produce polished mystery on demand. CARET came before that, but it understood the same pressure point: give people enough texture and they will start building the file around it.</p>
+
+<p>The drones are not the only story.</p>
+
+<p>The interface is.</p>
+
+<section class="related-notes">
+  <h2>Related UAP Logbook notes</h2>
+  <ul>
+    <li><a href="/physics-words-ufo-stories/">Physics words keep slipping into UFO stories</a></li>
+    <li><a href="/1561-nuremberg-sky-battle-uap/">The 1561 Nuremberg sky battle became a UFO file</a></li>
+    <li><a href="/salvatore-pais-navy-ufo-patents/">The Navy UFO patents sit between physics language and public belief</a></li>
+    <li><a href="/cia-ufo-psi-archive/">The CIA's UFO fringe file starts with psychoweapons panic</a></li>
+  </ul>
+</section>
+
+<h2>Sources</h2>
+<ul>
+  <li><a href="https://cipherfoundation.org/modern-ciphers/isaacs-alien-cipher/" target="_blank" rel="noopener">Cipher Foundation: Isaac's alien cipher and CARET material</a>.</li>
+  <li><a href="https://en.wikipedia.org/wiki/CARET_drones" target="_blank" rel="noopener">CARET drones overview and source trail</a>.</li>
+</ul>
+    </section>
+
+        <section class="scan-related-posts-section">
+          <h2>Related Investigations</h2>
+          <div class="scan-related-posts-list">
+              <a class="scan-related-post-card" href="/hynek-rumsfeld-1975-white-house-encounter/">
+                  <span class="scan-related-post-image">
+                    <img src="/content/images/size/w300/2026/09/hynek-rumsfeld-1975-white-house-encounter/feature/rumsfeld-white-house-april-1975-public-domain.jpg" alt="White House Chief of Staff Donald Rumsfeld meeting in Washington, D.C., in April 1975." loading="lazy">
+                  </span>
+                <span class="scan-related-post-copy">
+                  <span class="scan-label">Sep 01, 2026 / Short Note</span>
+                  <strong>Hynek, Rumsfeld, and the 1975 White House Meeting in Jacques Vallée&#x27;s Journals</strong>
+                  <small>In a journal entry dated April 13, 1975, Jacques Vallée recorded an account from Dr. J. Allen Hynek describing a White House meeting with Chief of Staff Donald Rumsfeld. When Hynek asked whether a classified study continued after Blue Book, Rumsfeld told him: &quot;You do NOT have a need to know.&quot;</small>
+                </span>
+              </a>
+              <a class="scan-related-post-card" href="/raaf-williamtown-drone-incursions/">
+                  <span class="scan-related-post-image">
+                    <img src="/content/images/size/w300/2026/08/raaf-williamtown-drone-incursions/feature/raaf-williamtown-usaf-flightline.jpg" alt="Royal Australian Air Force aircraft on the flight line at RAAF Base Williamtown in New South Wales, Australia." loading="lazy">
+                  </span>
+                <span class="scan-related-post-copy">
+                  <span class="scan-label">Aug 31, 2026 / Short Note</span>
+                  <strong>Blinds Closed at RAAF Base Williamtown: Australia&#x27;s 600% Surge in Military Drone Incursions</strong>
+                  <small>Personnel and F-35 pilots at RAAF Base Williamtown were ordered to close window blinds during a series of July airspace breaches. Official Department of Defence figures show unidentified drone incursions across Australian military bases jumped from 21 in 2023 to 147 in the latest financial reporting cycle, with zero arrests or confirmed operators.</small>
+                </span>
+              </a>
+              <a class="scan-related-post-card" href="/george-adamski-ufo-photo-contactee/">
+                  <span class="scan-related-post-image">
+                    <img src="/content/images/size/w300/2026/08/george-adamski-ufo-photo-contactee/george-adamski-la-times-1938-2400x1600.jpg" alt="George Adamski in 1938, photographed by the Los Angeles Times with his own telescope in his hand — a decade before the 13 December 1952 &quot;scout ship&quot; photographs that would make him famous." loading="lazy">
+                  </span>
+                <span class="scan-related-post-copy">
+                  <span class="scan-label">Aug 26, 2026 / Short Note</span>
+                  <strong>How Adamski sold a silhouette</strong>
+                  <small>George Adamski did not only sell a contact story. He sold an image: a clean, readable saucer shape that people could remember before they read the caption. The technical record of that image has been examined for seventy years.</small>
+                </span>
+              </a>
+          </div>
+        </section>
+
+    <section class="scan-newsletter-box" aria-label="UAP Logbook newsletter signup">
+  <div>
+    <p class="scan-label">mailing list / notes</p>
+    <h2>Occasional notes by email.</h2>
+    <p>New release notes, case files, and useful corrections. Sent occasionally, not on a fixed schedule.</p>
+  </div>
+    <form class="scan-newsletter-form" data-members-form="subscribe">
+      <input data-members-label type="hidden" value="Site signup">
+      <label>
+        <span>Email address</span>
+        <input data-members-email type="email" required="true" placeholder="you@example.com" autocomplete="email">
+      </label>
+      <button type="submit">
+        <span class="scan-form-default">Subscribe</span>
+        <span class="scan-form-loading">Sending</span>
+        <span class="scan-form-success">Sent</span>
+      </button>
+      <p class="scan-form-note">You will get a confirmation email. Unsubscribe any time. <a href="https://uaplogbook.com/privacy/" rel="nofollow">Privacy details</a>.</p>
+      <p class="scan-form-success-message">Check your inbox to confirm the subscription.</p>
+      <p class="scan-form-error" data-members-error></p>
+    </form>
+</section>
+
+    <script>
+      (function () {
+        var box = document.querySelector(".scan-article .scan-newsletter-box");
+        var content = document.querySelector(".scan-article .scan-content");
+
+        if (!content) {
+          return;
+        }
+
+        // Move the newsletter signup to the top of the article, before the
+        // first section heading. Readers see the offer early instead of
+        // having to scroll past the body and sources to find it.
+        var firstHeading = content.querySelector("h2, h3");
+
+        if (firstHeading && box) {
+          var insertTarget = firstHeading;
+          while (insertTarget.parentElement && insertTarget.parentElement !== content) {
+            insertTarget = insertTarget.parentElement;
+          }
+          content.insertBefore(box, insertTarget);
+        }
+      })();
+
+      (function () {
+        var article = document.querySelector(".scan-article");
+        if (!article) {
+          return;
+        }
+
+        var images = Array.prototype.slice.call(
+          article.querySelectorAll(".kg-image-card img, .scan-figure img")
+        );
+
+        images.forEach(function (image) {
+          if (image.closest("a")) {
+            return;
+          }
+
+          image.classList.add("scan-zoomable-image");
+          image.setAttribute("tabindex", "0");
+          image.setAttribute("role", "button");
+          image.setAttribute("aria-label", "Open image larger");
+
+          function openLightbox() {
+            var existing = document.querySelector(".scan-lightbox");
+            if (existing) {
+              existing.remove();
+            }
+
+            var figure = image.closest("figure");
+            var caption = figure ? figure.querySelector("figcaption") : null;
+            var overlay = document.createElement("div");
+            overlay.className = "scan-lightbox";
+            overlay.setAttribute("role", "dialog");
+            overlay.setAttribute("aria-modal", "true");
+
+            overlay.innerHTML =
+              '<button class="scan-lightbox-close" type="button" aria-label="Close larger image">close</button>' +
+              '<figure>' +
+              '<img src="' + (image.currentSrc || image.src) + '" alt="' + (image.alt || "") + '">' +
+              (caption ? '<figcaption>' + caption.textContent + "</figcaption>" : "") +
+              "</figure>";
+
+            function close() {
+              overlay.remove();
+              document.removeEventListener("keydown", onKeydown);
+            }
+
+            function onKeydown(event) {
+              if (event.key === "Escape") {
+                close();
+              }
+            }
+
+            overlay.addEventListener("click", function (event) {
+              if (
+                event.target === overlay ||
+                event.target.classList.contains("scan-lightbox-close")
+              ) {
+                close();
+              }
+            });
+
+            document.addEventListener("keydown", onKeydown);
+            document.body.appendChild(overlay);
+            overlay.querySelector(".scan-lightbox-close").focus();
+          }
+
+          image.addEventListener("click", openLightbox);
+          image.addEventListener("keydown", function (event) {
+            if (event.key === "Enter" || event.key === " ") {
+              event.preventDefault();
+              openLightbox();
+            }
+          });
+        });
+      })();
+    </script>
+
+    <footer class="scan-post-nav">
+      <a href="https://uaplogbook.com">back to notes</a>
+      <a href="/council-bluffs-molten-metal-1977/">newer note</a>
+    </footer>
+  </article>
+
+  <footer class="scan-site-footer">
+    <a href="/cdn-cgi/l/email-protection#592d30292a192c382935363e3b363632773a3634"><span class="__cf_email__" data-cfemail="8cf8e5fcffccf9edfce0e3ebeee3e3e7a2efe3e1">[email&#160;protected]</span></a>
+    <a href="https://buymeacoffee.com/uaplogbook" target="_blank" rel="noopener noreferrer">support the logbook ↗</a>
+    <a href="https://uaplogbook.com/editorial-policy/">editorial policy</a>
+    <a href="https://uaplogbook.com/corrections/">corrections</a>
+    <a href="https://uaplogbook.com/contact/">contact</a>
+    <a href="https://uaplogbook.com/privacy/" rel="nofollow">privacy</a>
+    <a href="https://uaplogbook.com/impressum/" rel="nofollow">impressum</a>
+  </footer>
+</main>
+
+    
+  <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a4f270c79a6958e0',t:'MTc5Mjc3NjMyMQ=='};var a=document.createElement('script');a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
