@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quellenapparat &amp; Newsgroup-Audit | Dragonfly / CARET 2007</title>
+<meta name="description" content="Newsgroup-Audit und 15 Quellentypen zum Dragonfly/CARET-Fall: Google Groups, Rechts-/Firmenprofile, Register, Webarchive, Zeitungen, Foren, Code, Literatur, Bildforensik, Karten und mehr.">
+<link rel="stylesheet" href="styles.css">
+<style>
+.audit-hero{display:grid;grid-template-columns:1.2fr .8fr;gap:18px;align-items:stretch}
+.audit-hero .big{font-size:clamp(2rem,4.2vw,3.8rem);line-height:1;letter-spacing:-.04em;margin:6px 0 14px}
+.audit-hero .big span{color:var(--cyan)}
+.audit-hero .card{height:100%}
+.audit-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.audit-card{background:linear-gradient(180deg,rgba(16,25,40,.92),rgba(10,16,27,.92));border:1px solid var(--line);border-radius:14px;padding:14px}
+.audit-card h3{margin:4px 0 6px;font-size:.98rem}
+.audit-card p{font-size:.82rem;color:#b9c8db;margin:0 0 8px}
+.audit-card .small{font-size:.72rem}
+.matrix td{font-family:var(--mono);font-size:.7rem;text-align:center}
+.matrix td:first-child{text-align:left;font-family:var(--sans);font-size:.8rem}
+.matrix .ok{color:#5eead4;font-weight:700}
+.matrix .mid{color:#fbbf24;font-weight:700}
+.matrix .no{color:#64748b}
+.matrix th{font-size:.58rem}
+.query{font-family:var(--mono);font-size:.7rem;color:var(--cyan);word-break:break-word}
+.hit{color:#5eead4;font-weight:700}
+.miss{color:var(--dim)}
+@media(max-width:1000px){.audit-hero{grid-template-columns:1fr}.audit-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:720px){.audit-grid{grid-template-columns:1fr}.grid.two{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="progress"><div id="progressBar"></div></div>
+<header class="topbar" id="top">
+  <div class="wrap navwrap">
+    <a class="brand" href="index.html"><span class="brand-mark">◈</span><span>DRT <em>//</em> QUELLENAPPARAT</span></a>
+    <button class="navtoggle" id="navToggle" aria-label="Menü öffnen">☰</button>
+    <nav class="nav" id="nav">
+      <a href="#newsgroups">Newsgroups</a>
+      <a href="#quellentypen">15 Quellentypen</a>
+      <a href="#befunde">Neue Befunde</a>
+      <a href="#matrix">Personen-Matrix</a>
+      <a href="#grenzen">Grenzen</a>
+      <a href="personenlexikon.html">Personenlexikon</a>
+      <a href="raj-tiefenakte.html">Raj-Akte</a>
+      <a href="index.html">Hauptdossier</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero wrap" id="ueberblick">
+  <div class="hero-kicker">Vierte Akte · Quellenapparat · Stand <span id="stand">23. Oktober 2026</span></div>
+  <div class="audit-hero">
+    <div>
+      <h1 class="big">Nicht nur <span>Newsgroups</span>.</h1>
+      <p class="hero-sub">Dieses Audit dokumentiert <strong>20 Kandidatengruppen</strong> im Usenet/Google-Groups-Archiv und <strong>15 weitere Quellentypen</strong>: Rechts- und Firmenprofile, Register, Webarchive, Zeitungen, Foren, Code-Repositories, wissenschaftliche Literatur, Bildforensik, Karten/Geo, Social Media und mehr. Jede Quelle wird mit Treffer, Fehltreffer oder Grenze ausgewiesen.</p>
+      <div class="hero-actions">
+        <a class="btn" href="#newsgroups">Newsgroup-Audit</a>
+        <a class="btn ghost" href="#quellentypen">15 Quellentypen</a>
+        <a class="btn ghost" href="personenlexikon.html">Personenlexikon</a>
+      </div>
+    </div>
+    <aside class="card">
+      <div class="mini-k">Kurzfazit</div>
+      <p style="font-size:.9rem;color:#d6e3f2;margin:0 0 10px">Die belastbaren <strong>neuen</strong> Funde liegen nicht im UFO-Forum, sondern in einem <strong>Anwaltsprofil</strong>, vier <strong>Usenet-Threads</strong> und den <strong>Firmen-/Hosting-Spuren</strong>. Die meisten anderen Quellentypen liefern <em>Negativbefunde</em> – auch das ist ein Ergebnis.</p>
+      <div class="source-mini" style="grid-template-columns:1fr">
+        <a href="https://groups.google.com/g/microsoft.public.money/c/VfNuXnxcECs" target="_blank" rel="noopener">Google Groups 2002 – Todd</a>
+        <a href="https://groups.google.com/g/alt.games.baldurs-gate/c/KArR_ZfMXck" target="_blank" rel="noopener">Google Groups 2003 – Todd/Kalama</a>
+        <a href="https://www.ria-law.com/our-team.html" target="_blank" rel="noopener">Schwartz Law Group – Todd-Bio</a>
+      </div>
+    </aside>
+  </div>
+  <div class="verdict-banner">
+    <div class="vb-label">Wichtig</div>
+    <div class="vb-main">Ein Treffer ist keine Identität – ein Fehltreffer ist kein Beweis</div>
+    <div class="vb-sub">Die Matrix zeigt, welche Quellentypen pro Person überhaupt geprüft wurden. Sie zeigt nicht, dass eine Person „unschuldig“ ist, weil eine Quelle nichts hergibt.</div>
+  </div>
+  <div class="herostats">
+    <div class="stat"><b>20</b><span>Newsgroup-Kandidaten</span></div>
+    <div class="stat"><b>15</b><span>Quellentypen</span></div>
+    <div class="stat"><b>7</b><span>Suchbegriffe</span></div>
+    <div class="stat"><b>4</b><span>belastbare NG-Threads</span></div>
+    <div class="stat"><b>103</b><span>Personen im Lexikon</span></div>
+  </div>
+</section>
+
+<section class="wrap section" id="newsgroups">
+  <div class="section-head">
+    <div class="eyebrow">01 · Newsgroups</div>
+    <h2>Usenet-Audit: 20 Gruppen, 7 Suchbegriffe</h2>
+    <p class="lede">Die globale Google-Groups-Suche verlangt heute ein Login. Deshalb wurde <strong>pro Gruppe</strong> gesucht – mit den Begriffen <code>h2owind</code>, <code>"Todd E. Schwartz"</code>, <code>"Tony Sova"</code>, <code>isaaccaret</code>, <code>rajman1977</code>, <code>"Stephen F. Jain"</code>, <code>"Jenna Liusang"</code>.</p>
+  </div>
+  <div class="table-wrap">
+    <table class="sources-table detail-table">
+      <thead><tr><th>Gruppe</th><th>Treffer</th><th>Was gefunden wurde</th><th>Bewertung</th></tr></thead>
+      <tbody>
+        <tr><td class="stitle">microsoft.public.money</td><td class="hit">JA · h2owind / Todd</td><td>„Off Line Bill Pay???“, 25.03.2002; Todd E. Schwartz; Adresse <code>h2o...@hotmail.com</code>.</td><td><strong>A</strong> – Schlüsselspur.</td></tr>
+        <tr><td class="stitle">alt.games.baldurs-gate</td><td class="hit">JA · h2owind / Todd</td><td>1999: „AARRRGG… saved game“ und „Fighting the jellies“; 2003: „Help: -24 Hit Points????“. Todd E. Schwartz postet unter Realnamen; 2003 erscheint auch „Kalama“.</td><td><strong>A/B</strong> – langlebige Gamer-Kultur; Kalama nicht bewiesen.</td></tr>
+        <tr><td class="stitle">alt.ufo.reports</td><td class="mid">NEIN · Rauschen</td><td>Treffer für „isaaccaret“ sind unlesbare/irrelevante Posts, kein Todd/Isaac-Bezug.</td><td><strong>D</strong> – verwerfen.</td></tr>
+        <tr><td class="stitle">rec.models.rc</td><td class="miss">NEIN</td><td>Kein h2owind/Todd/Tony/Kalama.</td><td>Negativbefund.</td></tr>
+        <tr><td class="stitle">rec.aviation.homebuilt</td><td class="miss">NEIN</td><td>Kein Treffer.</td><td>Negativbefund.</td></tr>
+        <tr><td class="stitle">comp.lang.java.programmer</td><td class="miss">NEIN</td><td>Kein Tony Sova / h2owind.</td><td>Negativbefund.</td></tr>
+        <tr><td class="stitle">comp.databases</td><td class="miss">NEIN</td><td>Kein Tony Sova / h2owind.</td><td>Negativbefund.</td></tr>
+        <tr><td class="stitle">sci.space.policy</td><td class="miss">NEIN</td><td>Kein Treffer.</td><td>Negativbefund.</td></tr>
+        <tr><td class="stitle">or.general</td><td class="miss">NEIN</td><td>Kein Todd/Tony/Kalama.</td><td>Negativbefund.</td></tr>
+        <tr><td class="stitle">portland.general</td><td class="miss">NEIN</td><td>Kein Todd/Tony/Kalama.</td><td>Negativbefund.</td></tr>
+        <tr><td class="stitle">wa.bellingham</td><td class="miss">NEIN</td><td>Kein Tony/Softwired.</td><td>Negativbefund.</td></tr>
+        <tr><td class="stitle">ca.sfbay</td><td class="miss">NEIN</td><td>Kein Treffer.</td><td>Negativbefund.</td></tr>
+        <tr><td class="stitle">ba.general</td><td class="miss">NEIN</td><td>Kein Treffer.</td><td>Negativbefund.</td></tr>
+        <tr><td class="stitle">rec.photo.digital</td><td class="miss">NEIN</td><td>Kein Stephen/Jenna/Ty.</td><td>Negativbefund.</td></tr>
+        <tr><td class="stitle">alt.conspiracy.area51</td><td class="miss">NEIN</td><td>Kein Treffer.</td><td>Negativbefund.</td></tr>
+        <tr><td class="stitle">rec.games.frp.dnd</td><td class="miss">NEIN</td><td>Kein Todd/Kalama.</td><td>Negativbefund.</td></tr>
+        <tr><td class="stitle">alt.games.baldurs-gate2</td><td class="miss">NEIN</td><td>Kein Treffer.</td><td>Negativbefund.</td></tr>
+        <tr><td class="stitle">alt.games.neverwinter-nights</td><td class="miss">NEIN</td><td>Kein Treffer.</td><td>Negativbefund.</td></tr>
+        <tr><td class="stitle">microsoft.public.windowsxp.general</td><td class="miss">NEIN</td><td>Kein Todd/Tony.</td><td>Negativbefund.</td></tr>
+        <tr><td class="stitle">rec.games.computer.ultima.dragons</td><td class="miss">NEIN</td><td>Kein Treffer.</td><td>Negativbefund.</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="callout">
+    <div><h3>Was der Newsgroup-Audit wirklich zeigt</h3>
+    <p><strong>Todd E. Schwartz ist kein Phantom.</strong> Er hat 1999, 2002 und 2003 unter Realnamen und mit derselben h2owind-Adresse gepostet – in alltäglichen Foren, ohne UFO-Bezug. Genau diese Alltäglichkeit macht die Spur so stark. <strong>Tony Sova</strong> und die Zeugen tauchen in den geprüften Gruppen nicht auf; das ist ein Negativbefund, kein Freispruch.</p></div>
+    <a class="btn ghost" href="#quellentypen">Weiter zu den 15 Quellentypen →</a>
+  </div>
+  <p class="small"><strong>Grenzen:</strong> Google Groups drosselte nach dem Audit mit HTTP 429. Die zwei zusätzlichen Baldur’s-Gate-Threads (1999) wurden anschließend über den Jina-Reader-Proxy geladen; die globale Suche bleibt login-gestaffelt. „Alle Newsgroups“ ist ohne vollständigen Usenet-Index nicht möglich. Das Audit ist daher ein <em>systematischer Kandidatenlauf</em>, keine totale Volltextsuche des gesamten Usenets.</p>
+</section>
+
+<section class="wrap section" id="quellentypen">
+  <div class="section-head">
+    <div class="eyebrow">02 · 15 Quellentypen</div>
+    <h2>Was sonst noch durchsucht wurde</h2>
+    <p class="lede">Jeder Typ wurde mit einer konkreten Methode geprüft. Die Spalte „Ergebnis“ nennt den Fund oder den Negativbefund – ohne die Grenze zu verschweigen.</p>
+  </div>
+  <div class="audit-grid">
+    <article class="audit-card"><div class="mini-k">01 · Usenet</div><h3>Google Groups / Newsgroups</h3><p>20 Kandidatengruppen, 7 Begriffe; Todd 1999/2002/2003, sonst meist Negativbefunde.</p><p class="small"><a href="#newsgroups">Audit ↗</a></p></article>
+    <article class="audit-card"><div class="mini-k">02 · Rechtsprofile</div><h3>Anwalts-/Firmenverzeichnisse</h3><p>Schwartz Law Group (ria-law.com), Martindale/Justia/Avvo/FindLaw-Snippets bestätigen Todd E. Schwartz als Anwalt in Lake Oswego; Bio: 1986 Willamette, 1991 UO Law, 2000 Corporate Counsel bei Inteliant, 2008 eigene Kanzlei.</p><p class="small"><a href="https://www.ria-law.com/our-team.html" target="_blank" rel="noopener">Firmenprofil ↗</a></p></article>
+    <article class="audit-card"><div class="mini-k">03 · Firmenregister</div><h3>OpenCorporates / SOS</h3><p>OpenCorporates-API verlangt Token; WA-/OR-SOS-Seiten sind JS/blockiert. CSB-LLC/Softwired wurden über Archivseiten und WHOIS belegt, nicht über Register-API.</p><p class="small"><a href="https://opencorporates.com/" target="_blank" rel="noopener">OpenCorporates ↗</a></p></article>
+    <article class="audit-card"><div class="mini-k">04 · Domain</div><h3>WHOIS / RDAP / DNS</h3><p>isaaccaret.com: 2010 auf 66.114.42.5; CSB-LLC gleiche IP; softwiredweb.com 2009 auf 66.114.42.196; PogoZone/Open Access.</p><p class="small"><a href="https://rdap.arin.net/registry/ip/66.114.42.5" target="_blank" rel="noopener">ARIN ↗</a></p></article>
+    <article class="audit-card"><div class="mini-k">05 · Webarchive</div><h3>Wayback / Common Crawl / Memento</h3><p>Wayback und Common Crawl liefern die Schlüssel-Snapshots; archive.today hat keine nutzbaren isaaccaret-Mementos; Memento-Timetravel war nicht erreichbar.</p><p class="small"><a href="https://index.commoncrawl.org/CC-MAIN-2009-2010-index?url=isaaccaret.com%2F*" target="_blank" rel="noopener">Common Crawl ↗</a></p></article>
+    <article class="audit-card"><div class="mini-k">06 · Zeitungen</div><h3>Tahoe Tribune / LA Times</h3><p>Tahoe Daily Tribune 06.07.2007: Dawn/Raven Raimond; LA Times 18.03.2008: PIs. CDNC war durch Cloudflare blockiert.</p><p class="small"><a href="https://web.archive.org/web/2007/http://www.tahoedailytribune.com/article/20070706/REGION/107060071" target="_blank" rel="noopener">Tahoe Tribune ↗</a></p></article>
+    <article class="audit-card"><div class="mini-k">07 · Berufsnetz</div><h3>LinkedIn / Firmenprofile</h3><p>Tony-Sova-LinkedIn: Bellingham, Softwired AI. Todd-Firmenprofil: Schwartz Law Group. Keine privaten Kontaktdaten übernommen.</p><p class="small"><a href="https://www.linkedin.com/in/tonysova" target="_blank" rel="noopener">LinkedIn Tony ↗</a></p></article>
+    <article class="audit-card"><div class="mini-k">08 · Code</div><h3>GitHub / Repositories</h3><p>Kein GitHub-User/Repo „isaaccaret“; „tonysova“ liefert nur einen ähnlichen fremden Account (tonysovak); „h2owind“ nur ein ähnliches fremdes Handle. Kein belastbarer Code-Bezug.</p><p class="small"><a href="https://github.com/search?q=isaaccaret&type=users" target="_blank" rel="noopener">GitHub-Suche ↗</a></p></article>
+    <article class="audit-card"><div class="mini-k">09 · Literatur</div><h3>OpenAlex / Crossref</h3><p>Keine peer-reviewte Arbeit zu „CARET drones“/„Isaac CARET“; Treffer sind Drohnen-/Caret-Software-False-Positives.</p><p class="small"><a href="https://api.openalex.org/works?search=CARET%20drones" target="_blank" rel="noopener">OpenAlex ↗</a></p></article>
+    <article class="audit-card"><div class="mini-k">10 · Bildforensik</div><h3>ExifTool / JPEGSnoop / Pelling</h3><p>JPEGSnoop: Photoshop; 2550/1768 px; HP-Scanjet-3570c-Hypothese; blaue Scanner-Linie. C2C-Metadaten und EXIF getrennt geprüft.</p><p class="small"><a href="https://ciphermysteries.com/2023/07/22/in-search-of-isaac" target="_blank" rel="noopener">Pelling ↗</a></p></article>
+    <article class="audit-card"><div class="mini-k">11 · Foren</div><h3>OMF / ATS / DRT / DroneHoax</h3><p>OMF: Todd-/Raj-/Stephen-Threads; ATS: h2owind/Todd/Gmail; DRT: Isaac-Archiv; DroneHoax: MUFON/Orte/FPIs.</p><p class="small"><a href="https://web.archive.org/web/2008/http://lucianarchy.proboards21.com/" target="_blank" rel="noopener">OMF ↗</a></p></article>
+    <article class="audit-card"><div class="mini-k">12 · Broadcast</div><h3>C2C / Paracast / Earthfiles</h3><p>C2C-/Earthfiles-Artikel und Paracast-Diskussionen; keine vollständigen Transkripte aller Sendungen. Zitate nur dort, wo schriftlich belegt.</p><p class="small"><a href="https://www.theparacast.com/" target="_blank" rel="noopener">Paracast ↗</a></p></article>
+    <article class="audit-card"><div class="mini-k">13 · Karten/Geo</div><h3>Google Earth / SunCalc / Wetter</h3><p>Chad: Highway 17; Raj: Campbell; Stephen: Bohlman Road; Tahoe: Wetterwiderspruch. Die Ortsbefunde sind im Hauptdossier dokumentiert.</p><p class="small"><a href="index.html#faelle">Fälle ↗</a></p></article>
+    <article class="audit-card"><div class="mini-k">14 · Social/Video</div><h3>YouTube / Vimeo / Medium</h3><p>Kris Avery/„Strange Craft“, J Reuben/Medium, TSCC-Clips. Keine Identität von Isaac; nur Rezeption.</p><p class="small"><a href="https://medium.com/@badwayz4life/best-evidence-of-a-ufo-15c8ecd4cae8" target="_blank" rel="noopener">Medium ↗</a></p></article>
+    <article class="audit-card"><div class="mini-k">15 · Reverse Image</div><h3>Bild-Rückwärtssuche</h3><p>TinEye/Lens ohne API nicht systematisch; Foren-/Archivpfade und Hashes liefern die frühesten bekannten Uploads. Kein unabhängiger Ursprungsmatch.</p><p class="small"><a href="https://tineye.com/" target="_blank" rel="noopener">TinEye ↗</a></p></article>
+  </div>
+</section>
+
+<section class="wrap section" id="befunde">
+  <div class="section-head">
+    <div class="eyebrow">03 · Neue Befunde</div>
+    <h2>Was die tieferen Quellen wirklich hinzufügen</h2>
+    <p class="lede">Drei Funde verändern das Bild; der Rest sind vor allem saubere Negativbefunde.</p>
+  </div>
+  <div class="detail-grid three">
+    <article class="card"><div class="mini-k">Todd · Firmenprofil</div><h3>Vom Anwalt zum IT-Corporate-Counsel</h3><p>Die öffentliche Bio der Schwartz Law Group bestätigt Todd E. Schwartz als Anwalt in Lake Oswego/Portland und nennt Stationen: Willamette BA 1986, UO Law 1991, Oregon Administrative Law Judge, 2000 Corporate Counsel bei <strong>Inteliant, Inc.</strong> (Redmond, WA, 900+ Mitarbeiter), 2008 Gründung der eigenen Kanzlei. Das macht ihn <em>tech-nah</em>, aber nicht zum Ingenieur.</p><p class="small"><a href="https://www.ria-law.com/our-team.html" target="_blank" rel="noopener">Schwartz Law Group – Bio ↗</a></p></article>
+    <article class="card"><div class="mini-k">Newsgroups · Todd</div><h3>1999/2002/2003: alltägliche Posts, keine UFOs</h3><p>Todd postet 1999 über Baldur’s Gate, 2002 über Microsoft Money und 2003 erneut über Baldur’s Gate – unter Realnamen und mit h2owind. Das ist der stärkste Beweis für ein <strong>langlebiges, alltägliches Handle</strong>. Die UFO-Foren allein hätten das nie gezeigt.</p><p class="small"><a href="https://groups.google.com/g/alt.games.baldurs-gate/c/IJ8TCO_Hpws" target="_blank" rel="noopener">1999-Thread 1 ↗</a> · <a href="https://groups.google.com/g/alt.games.baldurs-gate/c/pltTgtAGkJo" target="_blank" rel="noopener">1999-Thread 2 ↗</a> · <a href="https://groups.google.com/g/microsoft.public.money/c/VfNuXnxcECs" target="_blank" rel="noopener">2002-Thread ↗</a> · <a href="https://groups.google.com/g/alt.games.baldurs-gate/c/KArR_ZfMXck" target="_blank" rel="noopener">2003-Thread ↗</a></p></article>
+    <article class="card"><div class="mini-k">Tahoe · Zeitung</div><h3>Dawn &amp; Raven Raimond sind nicht MUFON 7013</h3><p>Die Tahoe Tribune vom 06.07.2007 nennt Dawn Raimond (41) und Raven (20) für eine Dreieckssichtung am 19.06.2007. Das ist <strong>nicht</strong> der MUFON-7013-Handyfall vom 05.05.2007. Die Artikelbilder wurden mit den Mai-Drohnen vermischt.</p><p class="small"><a href="https://web.archive.org/web/2007/http://www.tahoedailytribune.com/article/20070706/REGION/107060071" target="_blank" rel="noopener">Tahoe Tribune ↗</a></p></article>
+  </div>
+  <div class="callout warn-callout">
+    <div><h3>Die wichtigsten Negativbefunde</h3>
+    <p><strong>Keine CARET-Peer-Review-Arbeit</strong> (OpenAlex/Crossref). <strong>Kein GitHub-Repo/User</strong> zu isaaccaret. <strong>Kein Tony-Sova-Usenet-Treffer</strong> in den 20 Gruppen. <strong>Keine Wayback-/archive.today-Mementos</strong> für die fehlenden Joomla-Kommentare. <strong>Keine Register-API</strong> ohne Token. Diese Lücken sind wichtig: Sie verhindern, dass aus „nicht gefunden“ ein „existiert nicht“ wird.</p></div>
+    <a class="btn ghost" href="#matrix">Zur Personen-Matrix →</a>
+  </div>
+</section>
+
+<section class="wrap section" id="matrix">
+  <div class="section-head">
+    <div class="eyebrow">04 · Personen-Matrix</div>
+    <h2>Welche Quellentypen wurden für wen geprüft?</h2>
+    <p class="lede">Die Matrix ist ein <strong>Rechercheprotokoll</strong>, kein Urteil. <span class="hit">✓</span> = Treffer/Beleg, <span class="mid">~</span> = indirekt/teilweise, <span class="miss">–</span> = keine belastbaren Treffer. Die vollständigen Einzelbelege stehen im <a href="personenlexikon.html">Personenlexikon</a>.</p>
+  </div>
+  <div class="table-wrap">
+    <table class="sources-table detail-table matrix">
+      <thead><tr><th>Person/Gruppe</th><th>Usenet</th><th>Recht/Register</th><th>Webarchiv</th><th>Foren</th><th>Medien</th><th>Bild/Geo</th><th>Social/Code</th></tr></thead>
+      <tbody>
+        <tr><td>Todd E. Schwartz</td><td class="ok">✓</td><td class="ok">✓</td><td class="ok">✓</td><td class="ok">✓</td><td class="mid">~</td><td class="no">–</td><td class="ok">✓</td></tr>
+        <tr><td>„Neo“</td><td class="mid">~</td><td class="no">–</td><td class="ok">✓</td><td class="ok">✓</td><td class="no">–</td><td class="no">–</td><td class="no">–</td></tr>
+        <tr><td>Tony Sova</td><td class="no">–</td><td class="ok">✓</td><td class="ok">✓</td><td class="ok">✓</td><td class="mid">~</td><td class="no">–</td><td class="ok">✓</td></tr>
+        <tr><td>„Morpheus/Morphius“</td><td class="no">–</td><td class="no">–</td><td class="ok">✓</td><td class="ok">✓</td><td class="no">–</td><td class="no">–</td><td class="no">–</td></tr>
+        <tr><td>„Isaac“</td><td class="no">–</td><td class="no">–</td><td class="ok">✓</td><td class="ok">✓</td><td class="ok">✓</td><td class="ok">✓</td><td class="mid">~</td></tr>
+        <tr><td>„Chad“</td><td class="no">–</td><td class="no">–</td><td class="mid">~</td><td class="ok">✓</td><td class="ok">✓</td><td class="ok">✓</td><td class="no">–</td></tr>
+        <tr><td>Raj / Rajman1977</td><td class="no">–</td><td class="no">–</td><td class="ok">✓</td><td class="ok">✓</td><td class="mid">~</td><td class="ok">✓</td><td class="no">–</td></tr>
+        <tr><td>Stephen F. Jain</td><td class="no">–</td><td class="no">–</td><td class="mid">~</td><td class="ok">✓</td><td class="mid">~</td><td class="ok">✓</td><td class="no">–</td></tr>
+        <tr><td>Jenna Liusang</td><td class="no">–</td><td class="no">–</td><td class="mid">~</td><td class="ok">✓</td><td class="mid">~</td><td class="ok">✓</td><td class="no">–</td></tr>
+        <tr><td>„Ty B.“</td><td class="no">–</td><td class="no">–</td><td class="mid">~</td><td class="no">–</td><td class="ok">✓</td><td class="ok">✓</td><td class="no">–</td></tr>
+        <tr><td>Dawn/Raven Raimond</td><td class="no">–</td><td class="no">–</td><td class="mid">~</td><td class="no">–</td><td class="ok">✓</td><td class="ok">✓</td><td class="no">–</td></tr>
+        <tr><td>Linda Moulton Howe</td><td class="no">–</td><td class="no">–</td><td class="ok">✓</td><td class="ok">✓</td><td class="ok">✓</td><td class="mid">~</td><td class="ok">✓</td></tr>
+        <tr><td>Steve Reichmuth</td><td class="no">–</td><td class="no">–</td><td class="mid">~</td><td class="ok">✓</td><td class="ok">✓</td><td class="ok">✓</td><td class="no">–</td></tr>
+        <tr><td>Marc D’Antonio</td><td class="no">–</td><td class="no">–</td><td class="mid">~</td><td class="ok">✓</td><td class="ok">✓</td><td class="ok">✓</td><td class="ok">✓</td></tr>
+        <tr><td>James Carrion</td><td class="no">–</td><td class="no">–</td><td class="mid">~</td><td class="ok">✓</td><td class="ok">✓</td><td class="no">–</td><td class="mid">~</td></tr>
+        <tr><td>T.K. Davis / F. Dixon</td><td class="no">–</td><td class="mid">~</td><td class="mid">~</td><td class="ok">✓</td><td class="ok">✓</td><td class="ok">✓</td><td class="no">–</td></tr>
+        <tr><td>Didier de Plaige</td><td class="no">–</td><td class="no">–</td><td class="ok">✓</td><td class="ok">✓</td><td class="ok">✓</td><td class="no">–</td><td class="ok">✓</td></tr>
+        <tr><td>Biedny / Ritzman</td><td class="no">–</td><td class="no">–</td><td class="mid">~</td><td class="ok">✓</td><td class="ok">✓</td><td class="no">–</td><td class="ok">✓</td></tr>
+        <tr><td>Nick Pelling</td><td class="no">–</td><td class="no">–</td><td class="ok">✓</td><td class="no">–</td><td class="ok">✓</td><td class="ok">✓</td><td class="ok">✓</td></tr>
+        <tr><td>Margaret Gel</td><td class="no">–</td><td class="no">–</td><td class="ok">✓</td><td class="no">–</td><td class="ok">✓</td><td class="mid">~</td><td class="ok">✓</td></tr>
+        <tr><td>Kris Avery</td><td class="no">–</td><td class="no">–</td><td class="ok">✓</td><td class="ok">✓</td><td class="ok">✓</td><td class="ok">✓</td><td class="ok">✓</td></tr>
+        <tr><td>Syd Mead / Manny</td><td class="no">–</td><td class="no">–</td><td class="mid">~</td><td class="ok">✓</td><td class="ok">✓</td><td class="no">–</td><td class="ok">✓</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="small">Die Matrix deckt die 22 identitätsrelevanten Personen/Gruppen ab. Alle 103 Einträge – inklusive Zusatzzeugen, Foren-Handles und Institutionen – stehen im <a href="personenlexikon.html">Personenlexikon</a> mit individuellen Quellen.</p>
+</section>
+
+<section class="wrap section" id="grenzen">
+  <div class="section-head">
+    <div class="eyebrow">05 · Grenzen</div>
+    <h2>Was auch 15 Quellentypen nicht lösen</h2>
+    <p class="lede">Die tiefste Wahrheit ist auch eine Geschichte über fehlende Daten. Diese Lücken sind keine Nebensache – sie bestimmen, was man behaupten darf.</p>
+  </div>
+  <div class="detail-grid three">
+    <article class="card"><div class="mini-k">Usenet</div><h3>Kein vollständiger Index</h3><p>Google Groups ist login-gestaffelt und drosselte mit 429. Ohne vollständigen Usenet-Dump bleibt „alle Newsgroups“ unerreichbar; 20 Kandidaten sind ein systematischer, kein totaler Lauf.</p></article>
+    <article class="card"><div class="mini-k">Register</div><h3>Keine API-Tokens</h3><p>OpenCorporates verlangt Token; WA-/OR-SOS sind JS/blockiert. Die Firmenspur stützt sich auf Archivseiten, WHOIS und öffentliche Profile – nicht auf Registerdatenbanken.</p></article>
+    <article class="card"><div class="mini-k">Archive</div><h3>Fehlende Kommentare</h3><p>Die 14 Joomla-Kommentare sind nur 6–7 archiviert; archive.today hat keine Mementos. Die fehlenden Beiträge bleiben eine echte Lücke.</p></article>
+    <article class="card"><div class="mini-k">Bild</div><h3>Kein Scanner-Match</h3><p>Pellings Fingerabdruck ist stark, aber ohne weitere 2550-px-Scans mit der blauen Linie bleibt die Identität offen.</p></article>
+    <article class="card"><div class="mini-k">Personen</div><h3>Anonyme Zeugen</h3><p>Viele Zusatzfälle haben keine Namen. Sie sind Fälle, keine identifizierbaren Personen; jede „Identifizierung“ wäre Spekulation.</p></article>
+    <article class="card"><div class="mini-k">Grenze</div><h3>Keine illegalen Zugriffe</h3><p>Keine Passwort-Resets, keine Kontoübernahmen, keine privaten Wohnadressen/Telefonnummern. Mehr ist ohne Doxxing oder illegale Zugriffe nicht belegbar.</p></article>
+  </div>
+</section>
+
+<section class="wrap section" id="links">
+  <div class="section-head">
+    <div class="eyebrow">06 · Anschluss</div>
+    <h2>Die drei Akten</h2>
+    <p class="lede">Dieses Audit ist der Quellenapparat zu den beiden Personenakten.</p>
+  </div>
+  <div class="grid two">
+    <article class="card"><div class="mini-k">Hauptdossier</div><h3>Der ganze Fall</h3><p>Fälle, Isaac/CARET, Theorien, Beweise, Medien, 135 Quellen.</p><a class="btn ghost" href="index.html">Hauptdossier →</a></article>
+    <article class="card"><div class="mini-k">Personenakte</div><h3>Wer ist „Neo“?</h3><p>Todd/Neo, Tony/Morphius, Isaac, Zeugen, 43 Quellen, Mail-/Adressregister.</p><a class="btn ghost" href="wer-ist-neo.html">Personenakte →</a></article>
+    <article class="card"><div class="mini-k">Personenlexikon</div><h3>Alle 103 Einträge</h3><p>Jeder Name, jeder Handle, jede Institution – mit Fakten, Verbindungen und Quellen.</p><a class="btn ghost" href="personenlexikon.html">Personenlexikon →</a></article>
+    <article class="card"><div class="mini-k">Dieses Audit</div><h3>Quellen &amp; Newsgroups</h3><p>20 Gruppen, 15 Quellentypen, Personen-Matrix, Negativbefunde.</p><a class="btn ghost" href="#top">Nach oben →</a></article>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footerwrap">
+    <div><span class="brand-mark">◈</span> DRT // QUELLENAPPARAT · Dragonfly / CARET 2007</div>
+    <div class="small">Stand 23. Oktober 2026 · <a href="#top">nach oben</a> · <a href="index.html">Hauptdossier</a></div>
+  </div>
+</footer>
+
+<script>
+document.getElementById('navToggle')?.addEventListener('click',()=>document.getElementById('nav')?.classList.toggle('open'));
+window.addEventListener('scroll',()=>{const h=document.documentElement;document.getElementById('progressBar').style.width=(h.scrollTop/Math.max(1,h.scrollHeight-h.clientHeight)*100)+'%';},{passive:true});
+</script>
+</body>
+</html>

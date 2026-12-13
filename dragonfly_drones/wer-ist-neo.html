@@ -1,0 +1,794 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wer ist „Neo“? – Personen, Rollen und Beweisketten | Dragonfly / CARET 2007</title>
+<meta name="description" content="Zweite Personenakte zum Dragonfly/CARET-Fall: Todd E. Schwartz, Tony Sova, Isaac, Chad, Raj, Stephen, Jenna, Ty und alle weiteren Spuren – mit Beweisketten, Originaldokumenten, Mail-/Adressregister, Netzwerk und Quellen.">
+<link rel="stylesheet" href="styles.css">
+<style>
+.neo-answer{display:grid;grid-template-columns:1.2fr .8fr;gap:18px;align-items:stretch;min-width:0}
+.neo-answer>*{min-width:0}
+.neo-answer .table-wrap{max-width:100%}
+.neo-answer .big{font-size:clamp(2rem,4vw,3.6rem);line-height:1.02;letter-spacing:-.04em;margin:8px 0 12px}
+.neo-answer .big span{color:var(--cyan)}
+.neo-answer .card{height:100%}
+.dossier{margin:18px 0 22px}
+.dossier-head{display:flex;justify-content:space-between;gap:18px;align-items:flex-start;border-bottom:1px solid var(--line);padding-bottom:14px;margin-bottom:16px}
+.dossier-head h3{margin:3px 0 4px;font-size:1.28rem}
+.dossier-head .role{color:var(--muted);font-size:.86rem;margin:0}
+.badge{display:inline-flex;align-items:center;gap:6px;font-family:var(--mono);font-size:.65rem;letter-spacing:.08em;text-transform:uppercase;border:1px solid var(--line2);border-radius:99px;padding:4px 9px;color:var(--muted);background:rgba(18,28,44,.7)}
+.badge.high{color:#5eead4;border-color:rgba(94,234,212,.45);background:rgba(94,234,212,.07)}
+.badge.mid{color:#fde68a;border-color:rgba(251,191,36,.45);background:rgba(251,191,36,.07)}
+.badge.low{color:#f9a8d4;border-color:rgba(244,114,182,.45);background:rgba(244,114,182,.07)}
+.badge.open{color:#c4b5fd;border-color:rgba(167,139,250,.45);background:rgba(167,139,250,.07)}
+.dossier-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:18px;min-width:0}
+.dossier-grid>*{min-width:0}
+.dossier-grid h4{margin:0 0 7px;font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;color:var(--cyan);font-family:var(--mono)}
+.dossier-grid ul{margin:0;padding-left:17px;color:#c2d0e1;font-size:.86rem;line-height:1.55}
+.dossier-grid li{margin:0 0 6px}
+.dossier .source-mini{margin-top:14px;border-top:1px solid var(--line);padding-top:10px}
+.dossier .source-mini a{font-size:.76rem}
+.flow{display:grid;gap:10px;margin-top:12px}
+.flow-step{display:grid;grid-template-columns:34px 1fr;gap:12px;align-items:start;background:linear-gradient(180deg,rgba(16,25,40,.9),rgba(9,15,26,.9));border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.flow-num{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:rgba(94,234,212,.12);border:1px solid rgba(94,234,212,.35);color:var(--cyan);font-family:var(--mono);font-size:.75rem}
+.flow-step b{display:block;margin-bottom:3px}
+.flow-step p{margin:0;color:#b9c8db;font-size:.82rem}
+.mail-table code{font-size:.78rem;word-break:break-all}
+.neo-warn{border-color:rgba(251,191,36,.45);background:linear-gradient(100deg,rgba(251,191,36,.09),rgba(244,114,182,.04))}
+.neo-warn h3{color:#fde68a}
+.person-mini-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;min-width:0}
+.person-mini-grid>*{min-width:0}
+.person-mini-grid .card{margin:0}
+.person-mini-grid h3{font-size:1rem;margin:4px 0 6px}
+.person-mini-grid p{font-size:.84rem;color:#b9c8db;margin:0}
+@media(max-width:1000px){.neo-answer{grid-template-columns:1fr}.dossier-grid{grid-template-columns:1fr}.person-mini-grid{grid-template-columns:1fr 1fr}}
+.grid.two{grid-template-columns:1fr 1fr;min-width:0}
+.grid.two>*{min-width:0;overflow-wrap:anywhere}
+@media(max-width:720px){.dossier-head{flex-direction:column}.person-mini-grid{grid-template-columns:1fr}.grid.two{grid-template-columns:1fr;gap:14px}}
+
+.grouprow td{background:rgba(34,211,238,.06);color:var(--cyan);font-family:var(--mono);font-size:.66rem;letter-spacing:.08em;text-transform:uppercase;padding:8px 12px}
+#personRegister td{font-size:.78rem}
+#personRegister .srcpill{white-space:nowrap}
+</style>
+</head>
+<body>
+<div class="progress"><div id="progressBar"></div></div>
+<header class="topbar" id="top">
+  <div class="wrap navwrap">
+    <a class="brand" href="index.html"><span class="brand-mark">◈</span><span>DRT <em>//</em> PERSONENAKTE</span></a>
+    <button class="navtoggle" id="navToggle" aria-label="Menü öffnen">☰</button>
+    <nav class="nav" id="nav">
+      <a href="#antwort">Antwort</a>
+      <a href="#beweis">Beweiskette</a>
+      <a href="#personen">Personen</a>
+      <a href="#personenregister">Register</a>
+      <a href="#netzwerk">Netzwerk</a>
+      <a href="#pfade">Pfade</a>
+      <a href="#register">Mails/Adressen</a>
+      <a href="#archive">Archive</a>
+      <a href="#gesamtbild">Gesamtbild</a>
+      <a href="#quellen">Quellen</a>
+      <a href="personenlexikon.html">Personenlexikon</a>
+      <a href="quellen-newsgroups.html">Quellenapparat</a>
+      <a href="raj-tiefenakte.html">Raj-Akte</a>
+      <a href="index.html">Hauptdossier ↗</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero wrap" id="ueberblick">
+  <div class="hero-kicker">Zweite Akte · Personen, Rollen, Beweisketten · Stand <span id="stand"></span></div>
+  <div class="neo-answer">
+    <div>
+      <h1>Wer ist <span>„Neo“</span>?</h1>
+      <p class="hero-sub">Die Kurzantwort: <strong>Todd E. Schwartz</strong>, Anwalt in Lake Oswego, Oregon – mit hoher Wahrscheinlichkeit. Er registrierte die Domain, benutzte die Adresse <code>h2owind@hotmail.com</code> und lief über das Kontaktformular der Seite. Der Webmaster <strong>„Morpheus/Morphius“</strong> war <strong>Tony Sova</strong> von Softwired. <strong>„Isaac“</strong> bleibt die unbekannte Content-Figur.</p>
+      <div class="hero-actions">
+        <a class="btn" href="#antwort">Kurzantwort lesen</a>
+        <a class="btn ghost" href="#personen">Alle Personen</a>
+        <a class="btn ghost" href="index.html">Hauptdossier</a>
+      </div>
+    </div>
+    <aside class="card">
+      <div class="mini-k">Die drei Rollen</div>
+      <div class="table-wrap" style="margin-top:8px">
+        <table class="sources-table detail-table" style="min-width:0">
+          <tbody>
+            <tr><td class="stitle">Domain/Admin</td><td><strong>Todd E. Schwartz</strong><br><span class="small">„Neo“, h2owind</span></td></tr>
+            <tr><td class="stitle">Design/Hosting</td><td><strong>Tony Sova</strong><br><span class="small">„Morphius/Morpheus“, Softwired</span></td></tr>
+            <tr><td class="stitle">Content</td><td><strong>„Isaac“ / „Chad“</strong><br><span class="small">Identität offen</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="small" style="margin:12px 0 0">Das ist die belastbarste Rekonstruktion – keine gerichtsfeste Identifizierung. Die vollständige Kette steht unten.</p>
+    </aside>
+  </div>
+  <div class="verdict-banner">
+    <div class="vb-label">Gesamteinschätzung</div>
+    <div class="vb-main">Todd E. Schwartz = „Neo“ – wahrscheinlich</div>
+    <div class="vb-sub">Der Betreiber war kein anonymer Domain-Squatter. Die Website war ein koordiniertes Projekt von mindestens zwei benannten Personen; „Isaac“ bleibt unbekannt.</div>
+  </div>
+  <div class="herostats">
+    <div class="stat"><b>46</b><span>Graph-Knoten</span></div>
+    <div class="stat"><b>68</b><span>Beziehungen</span></div>
+    <div class="stat"><b>43</b><span>Quellen</span></div>
+    <div class="stat"><b>91</b><span>Registereinträge</span></div>
+    <div class="stat"><b>3</b><span>E-Mail-Identitäten</span></div>
+  </div>
+</section>
+
+<section class="wrap section" id="antwort">
+  <div class="section-head">
+    <div class="eyebrow">01 · Die Antwort</div>
+    <h2>Was wir sicher wissen – und was daraus folgt</h2>
+    <p class="lede">Die Identität von „Neo“ ist keine reine Spekulation mehr. Eine 2002er Usenet-Spur, ein Joomla-Kommentar von 2007 und ein zeitgenössischer ATS-Thread bilden eine Kette, die einen realen Namen mit dem Administrator-Account verbindet.</p>
+  </div>
+  <div class="grid four summary-cards">
+    <article class="card mini"><div class="mini-k">Wer ist „Neo“?</div><p><strong>Todd E. Schwartz</strong>, Anwalt bei Carr Schwartz Butterfield (CSB-LLC) in Lake Oswego. Registrant von <code>isaaccaret.com</code>, Nutzer von <code>h2owind@hotmail.com</code>, Kontaktweg der Seite. <strong>B+</strong> – beste gestützte Lesart.</p></article>
+    <article class="card mini"><div class="mini-k">Wer ist „Morpheus“?</div><p><strong>Tony Sova</strong>, Gründer von Softwired (Bellingham/Portland). Der Kommentar „Morphius“ nennt <code>tony.sova@gmail.com</code> und <code>softwiredweb.com</code>; Softwired gestaltete CSB-LLC und isaaccaret.com. <strong>B+</strong>.</p></article>
+    <article class="card mini"><div class="mini-k">Wer ist „Isaac“?</div><p><strong>Unbekannt.</strong> Der originale FortuneCity-Upload lief über <code>isaaccaret@gmail.com</code>; die Texte passen zu einem technisch-künstlerischen Autor, nicht zu Todd. „Isaac = Chad“ ist eine unzuverlässige 2026er Behauptung. <strong>D</strong>.</p></article>
+    <article class="card mini"><div class="mini-k">Was heißt das?</div><p>Die Website war <strong>kein Zufallsfund eines Squatters</strong> und kein staatliches Leak-Portal. Sie war ein kleines, koordiniertes Betreibernetz mit Domain, Recht, Design und Hosting – und einer bis heute unbekannten Content-Figur.</p></article>
+  </div>
+  <div class="callout">
+    <div><h3>Die entscheidende Korrektur</h3>
+    <p>Die frühere Lesart – „Todd Schwartz war vielleicht nur ein Domain-Squatter, der zufällig am 26. Juni zugriff“ – ist mit der h2owind-/Kontaktspur kaum haltbar. Ein Squatter registriert eine Domain; er richtet nicht innerhalb von 17 Tagen eine Joomla-Seite mit Forum, Kontaktformular und mehreren Accounts ein, deren Kontaktadresse auf ihn selbst zeigt.</p></div>
+    <a class="btn ghost" href="#beweis">Zur Beweiskette →</a>
+  </div>
+</section>
+
+<section class="wrap section" id="beweis">
+  <div class="section-head">
+    <div class="eyebrow">02 · Beweiskette</div>
+    <h2>Von 2002 bis 2023: neun Glieder, neun Quellen</h2>
+    <p class="lede">Jedes Glied ist einzeln verlinkt. Die Kette ist nicht geschlossen, aber sie ist deutlich belastbarer als die bisherige Domain-Spur.</p>
+  </div>
+  <div class="timeline compact">
+    <article class="titem" data-type="analysis"><div class="tdate">25.03.2002</div><div class="tbody"><h4>Todd E. Schwartz postet als h2owind</h4><p>Google Groups, <code>microsoft.public.money</code>, „Off Line Bill Pay???“; Header-Adresse als <code>h2o...@hotmail.com</code> maskiert. <a class="slink" href="https://groups.google.com/g/microsoft.public.money/search?q=h2owind" target="_blank" rel="noopener">Google Groups ↗</a></p></div></article>
+    <article class="titem" data-type="forum"><div class="tdate">29.08.2003</div><div class="tbody"><h4>Todd in alt.games.baldurs-gate</h4><p>Thread „Help: -24 Hit Points????“; Todd E. Schwartz postet unter Realnamen, h2owind-Suche führt hierher. Nutzer „Kalama“ erscheint im selben Thread – Gleichsetzung nicht bewiesen. <a class="slink" href="https://groups.google.com/g/alt.games.baldurs-gate/c/KArR_ZfMXck" target="_blank" rel="noopener">Thread ↗</a></p></div></article>
+    <article class="titem" data-type="release"><div class="tdate">26.06.2007</div><div class="tbody"><h4>Domain registriert</h4><p>Todd Schwartz, Lake Oswego, GoDaddy, keine Privacy-Maske – am Tag von Isaacs FortuneCity-Upload. <a class="slink" href="https://web.archive.org/web/20070820034957/http://lucianarchy.proboards21.com/index.cgi?board=cali1&action=display&thread=1183670836" target="_blank" rel="noopener">OMF/WHOIS ↗</a></p></div></article>
+    <article class="titem" data-type="media"><div class="tdate">13./14.07.2007</div><div class="tbody"><h4>Joomla-Seite online</h4><p>„Neo“ schreibt das Mission Statement, „Morpheus“ die Artikel; „Morphius“/Tony Sova liefert Design/Hosting. <a class="slink" href="https://web.archive.org/web/20071111131659/http://isaaccaret.com/" target="_blank" rel="noopener">Home-Snapshot ↗</a></p></div></article>
+    <article class="titem" data-type="forum"><div class="tdate">15.07.2007</div><div class="tbody"><h4>ATS findet h2owind/Todd</h4><p>„Site is apparently ran by h2owind@hotmail.com“; Google Groups führt zu Todd; Kontaktformular „goes to this same lawyer“. <a class="slink" href="https://web.archive.org/web/20070818220249/http://www.abovetopsecret.com/forum/thread289007/pg107" target="_blank" rel="noopener">ATS 107 ↗</a> · <a class="slink" href="https://web.archive.org/web/20070818215757/http://www.abovetopsecret.com/forum/thread289007/pg108" target="_blank" rel="noopener">ATS 108 ↗</a></p></div></article>
+    <article class="titem" data-type="analysis"><div class="tdate">16.07.2007</div><div class="tbody"><h4>Dritte Adresse: isaaccaret@gmail.com</h4><p>Der FortuneCity-Account lief über ein Gmail, nicht über Todds h2owind. Ein ATS-Nutzer nutzte 2007 die Passwort-Erinnerung; das wiederholen wir nicht. <a class="slink" href="https://web.archive.org/web/20181215145807/http://www.abovetopsecret.com/forum/thread289007/pg111" target="_blank" rel="noopener">ATS 111 ↗</a></p></div></article>
+    <article class="titem" data-type="aftermath"><div class="tdate">2008</div><div class="tbody"><h4>CSB-LLC, Softwired, Open Access</h4><p>Todds Kanzlei und isaaccaret.com wurden von Softwired gestaltet; CSB-LLC und isaaccaret.com lagen 2009/10 auf 66.114.42.5 (Open Access/PogoZone). <a class="slink" href="https://web.archive.org/web/20081230071828/http://cp5.openaccess.org/~csbllc/" target="_blank" rel="noopener">CSB-LLC ↗</a> · <a class="slink" href="https://index.commoncrawl.org/CC-MAIN-2009-2010-index?url=isaaccaret.com%2F*" target="_blank" rel="noopener">Common Crawl ↗</a></p></div></article>
+    <article class="titem" data-type="aftermath"><div class="tdate">2009/10</div><div class="tbody"><h4>Gleiche Server-Signatur</h4><p>isaaccaret.com: 66.114.42.5, Apache 1.3.41/PHP 5.2.6 – dieselbe Signatur wie die CSB-LLC-Seite. <a class="slink" href="https://rdap.arin.net/registry/ip/66.114.42.5" target="_blank" rel="noopener">ARIN ↗</a></p></div></article>
+    <article class="titem" data-type="analysis"><div class="tdate">22.07.2023</div><div class="tbody"><h4>Scanner-Fingerabdruck</h4><p>Nick Pelling: Photoshop-Scans, 2550/1768 px, HP-Scanjet-3570c-Hypothese, blaue Linie als Geräte-Fingerabdruck. <a class="slink" href="https://ciphermysteries.com/2023/07/22/in-search-of-isaac" target="_blank" rel="noopener">Cipher Mysteries ↗</a></p></div></article>
+  </div>
+
+  <div class="table-wrap" style="margin-top:18px">
+    <table class="sources-table detail-table">
+      <thead><tr><th>Behauptung</th><th>Beleg</th><th>Grad</th><th>Was fehlt</th></tr></thead>
+      <tbody>
+        <tr><td class="stitle">Todd registrierte die Domain</td><td>WHOIS 26.06.2007, GoDaddy, öffentliche Kanzlei-Adresse</td><td><strong>A</strong></td><td>Nichts – archivalisch belegt.</td></tr>
+        <tr><td class="stitle">Todd benutzte h2owind</td><td>Google Groups 2002/03; h2owind-Suchtreffer; ATS 2007</td><td><strong>B+</strong></td><td>Unmaskierter Usenet-Header.</td></tr>
+        <tr><td class="stitle">h2owind war „Neo“</td><td>Joomla-Kommentar 17.07.2007; ATS „ran by h2owind“; Kontaktformular</td><td><strong>B+</strong></td><td>Direkte Aussage von Todd; Formular-Logs.</td></tr>
+        <tr><td class="stitle">Todd war der Betreiber</td><td>Domain + Admin + Kontakt + CSB/Softwired</td><td><strong>B+</strong></td><td>Kein Beweis für Autorschaft an Isaac.</td></tr>
+        <tr><td class="stitle">Tony war „Morpheus/Morphius“</td><td>Kommentar-Metadaten, Footer, Softwired-Portfolio, CSB-Design</td><td><strong>B+</strong></td><td>Formale Gleichsetzung „Morpheus“ = „Morphius“.</td></tr>
+        <tr><td class="stitle">Todd war Isaac</td><td>Kein Text-/Technikmatch; Gamer/RC-Spur nur schwach</td><td><strong>D</strong></td><td>Originaldateien, Scanner-Match, Aussage.</td></tr>
+        <tr><td class="stitle">Isaac = Chad</td><td>Nur Gel-Aussage 2026, aus zweiter Hand</td><td><strong>D</strong></td><td>Unabhängige Bestätigung.</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="small">Grade: A = archivalisch belegt · B+ = starke Indizienkette · C = dokumentierte Spur ohne Täterschaft · D = Pseudonym/offen · F = keine belastbaren Daten.</p>
+</section>
+
+<section class="wrap section" id="personen">
+  <div class="section-head">
+    <div class="eyebrow">03 · Personen</div>
+    <h2>Wer ist da wer? – die Dossiers</h2>
+    <p class="lede">Jede Person bekommt drei Spalten: <strong>dokumentiert</strong>, <strong>Interpretation</strong>, <strong>offen</strong>. So lässt sich nachvollziehen, wo die Fakten enden und die Rekonstruktion beginnt. Das <a href="personenlexikon.html">vollständige Personenlexikon mit 103 Einträgen</a> steht in der dritten Akte.</p>
+  </div>
+
+  <h3 class="sub-h">Die Betreiber</h3>
+  <article class="card dossier" id="p-todd">
+    <div class="dossier-head">
+      <div><span class="badge high">B+ · Betreiber</span><h3>Todd E. Schwartz <span style="color:var(--muted)">„Neo“</span></h3><p class="role">Anwalt, Carr Schwartz Butterfield (CSB-LLC), Lake Oswego, Oregon · Domain-Registrant · Administrator/Kontakt</p></div>
+      <span class="badge high">wahrscheinlich „Neo“</span>
+    </div>
+    <div class="dossier-grid">
+      <div><h4>Dokumentiert</h4><ul>
+        <li>Registrierte <code>isaaccaret.com</code> am 26.06.2007 – am Tag von Isaacs Upload – über GoDaddy, ohne Privacy-Maske.</li>
+        <li>Die Google-Groups-Suche nach <code>h2owind</code> führt zu einem Post von Todd E. Schwartz aus 2002; 1999 und 2003 postet er in <code>alt.games.baldurs-gate</code> unter Realnamen (Save-Game-Reparatur, Jellies, Hit-Points).</li>
+        <li>Der Joomla-Kommentar „Neo, Unregistered“ trägt 2007 die Adresse <code>h2owind@hotmail.com</code>.</li>
+        <li>ATS 2007: Die Seite werde „by h2owind“ betrieben; das Kontaktformular führe „to this same lawyer“ – Todd.</li>
+        <li>Seine Kanzlei CSB-LLC und isaaccaret.com wurden von Softwired/Tony Sova gestaltet; beide lagen 2009/10 auf 66.114.42.5.</li><li>Öffentliches Firmenprofil (Schwartz Law Group): Partner; 1986 Willamette BA, 1991 UO Law; 2000 Corporate Counsel bei Inteliant, Inc. (Redmond, WA, 900+ Mitarbeiter); 2008 Gründung Schwartz Law Group; öffentliche Bio nennt Ridgefield, WA.</li>
+      </ul></div>
+      <div><h4>Interpretation</h4><ul>
+        <li><strong>„Neo“ war wahrscheinlich Todd.</strong> Domain, Admin-Mail, Kontaktweg und Kanzlei-Verbindung zeigen auf dieselbe Person.</li>
+        <li>Er war der <strong>Organisator</strong>: Domain, Recht, Kontakt, Veröffentlichung – nicht automatisch der Autor der CARET-Dokumente.</li>
+        <li>Die Squatter-Erzählung ist damit fast erledigt. Ein zufälliger Domainhändler richtet keine solche Seite ein.</li>
+        <li>Die 1999er/2003er Baldur’s-Gate-Spuren zeigen einen gamer-affinen Menschen; das macht ihn als Teil des Kulturumfelds plausibel, aber nicht als Isaac.</li><li>Die Corporate-Counsel-Rolle bei einem 900-Mitarbeiter-IT-Unternehmen (Inteliant) macht ihn tech-nah – aber nicht zum Ingenieur/Autor der CARET-Texte.</li>
+      </ul></div>
+      <div><h4>Offen</h4><ul>
+        <li>Hat Todd die Seite für sich, für Isaac oder für einen Mandanten registriert?</li>
+        <li>Kannte er Isaac persönlich? War er nur Anwalt/Organisator?</li>
+        <li>Wie vollständig lautet die maskierte Usenet-Adresse?</li>
+        <li>Gibt es Rechnungen, Verträge oder Hosting-Logs?</li>
+        <li>War „Kalama“ im 2003er Thread wirklich Todd? Unbewiesen.</li>
+      </ul></div>
+    </div>
+    <div class="source-mini">
+      <a href="https://groups.google.com/g/microsoft.public.money/search?q=h2owind" target="_blank" rel="noopener">Google Groups 2002 – h2owind/Todd</a>
+      <a href="https://groups.google.com/g/alt.games.baldurs-gate/c/KArR_ZfMXck" target="_blank" rel="noopener">Google Groups 2003 – Baldur’s Gate</a><a href="https://groups.google.com/g/alt.games.baldurs-gate/c/IJ8TCO_Hpws" target="_blank" rel="noopener">Google Groups 1999 – Save Game</a><a href="https://groups.google.com/g/alt.games.baldurs-gate/c/pltTgtAGkJo" target="_blank" rel="noopener">Google Groups 1999 – Jellies</a>
+      <a href="https://web.archive.org/web/20070818220249/http://www.abovetopsecret.com/forum/thread289007/pg107" target="_blank" rel="noopener">ATS 107 – h2owind</a>
+      <a href="https://web.archive.org/web/20070818215757/http://www.abovetopsecret.com/forum/thread289007/pg108" target="_blank" rel="noopener">ATS 108 – Kontakt</a>
+      <a href="https://web.archive.org/web/20070820034957/http://lucianarchy.proboards21.com/index.cgi?board=cali1&action=display&thread=1183670836" target="_blank" rel="noopener">OMF – WHOIS/Registrant</a>
+      <a href="https://web.archive.org/web/20081230071828/http://cp5.openaccess.org/~csbllc/" target="_blank" rel="noopener">CSB-LLC / Softwired</a><a href="https://www.ria-law.com/our-team.html" target="_blank" rel="noopener">Schwartz Law Group – Bio</a>
+    </div>
+  </article>
+
+  <article class="card dossier" id="p-tony">
+    <div class="dossier-head">
+      <div><span class="badge high">B+ · Webmaster</span><h3>Tony Sova <span style="color:var(--muted)">„Morpheus/Morphius“</span></h3><p class="role">Gründer/CEO Softwired, Bellingham WA · früher Portland („PDX Dancers“) · Softwareentwickler/Webdesigner</p></div>
+      <span class="badge high">dokumentierter „Morphius“</span>
+    </div>
+    <div class="dossier-grid">
+      <div><h4>Dokumentiert</h4><ul>
+        <li>Softwired-Profil: Tony Sova, Gründer/CEO, Bellingham; früher „corporate burnout as a software engineer“.</li>
+        <li>Alte WHOIS von <code>softwiredweb.com</code> (2007): Registrant „PDX Dancers“, Portland, Admin Tony Sova.</li>
+        <li>Joomla-Kommentar 16.07.2007: „Morphius“ nennt <code>tony.sova@gmail.com</code> und <code>softwiredweb.com</code>.</li>
+        <li>Footer von isaaccaret.com: „Design by Softwired“. CSB-LLC-Seite: „Design by: www.softwiredweb.com“.</li>
+        <li>Softwired nennt 2010 „Open Access“ als Industry Partner – den Hoster von CSB-LLC und isaaccaret.com.</li>
+      </ul></div>
+      <div><h4>Interpretation</h4><ul>
+        <li><strong>„Morphius“ = Tony Sova</strong> ist dokumentiert; der Autor „Morpheus“ ist mit hoher Wahrscheinlichkeit dieselbe Person.</li>
+        <li>Er war der <strong>Webmaster/Designer</strong>, nicht automatisch der Inhaltsautor. Seine Firma baute und hostete die Infrastruktur.</li>
+        <li>Als Softwareentwickler hätte er den technischen Hintergrund für Isaac-Texte – aber es gibt keinen direkten Beleg, dass er sie schrieb.</li>
+        <li>Die Verbindung zu Todd läuft über CSB-LLC: Dieselbe Agentur gestaltete Kanzlei und Isaac-Seite.</li>
+      </ul></div>
+      <div><h4>Offen</h4><ul>
+        <li>Ist der Autor-Account „Morpheus“ formal derselbe wie „Morphius“?</li>
+        <li>Hat Tony die Isaac-Texte geschrieben, redigiert oder nur die Website gebaut?</li>
+        <li>Wie kam der Auftrag zu ihm – über Todd, über CSB, über einen Dritten?</li>
+        <li>Was steht in den Softwired-/Open-Access-Accountlogs?</li>
+        <li>Gibt es eine öffentliche Aussage von Tony?</li>
+      </ul></div>
+    </div>
+    <div class="source-mini">
+      <a href="https://www.softwiredweb.com/about-us/" target="_blank" rel="noopener">Softwired – About Us</a>
+      <a href="https://web.archive.org/web/20070818054233/http://www.abovetopsecret.com/forum/thread289007/pg104" target="_blank" rel="noopener">ATS 104 – Softwired-WHOIS</a>
+      <a href="https://web.archive.org/web/20071111131659/http://isaaccaret.com/" target="_blank" rel="noopener">isaaccaret.com – Design by Softwired</a>
+      <a href="https://web.archive.org/web/20081230071828/http://cp5.openaccess.org/~csbllc/" target="_blank" rel="noopener">CSB-LLC – Design by Softwired</a>
+      <a href="https://web.archive.org/web/20100310000241/http://www.softwiredweb.com/home/about" target="_blank" rel="noopener">Softwired 2010 – Open Access</a>
+    </div>
+  </article>
+
+  <article class="card dossier" id="p-isaac">
+    <div class="dossier-head">
+      <div><span class="badge low">D · unbekannt</span><h3>„Isaac“ <span style="color:var(--muted)">/ isaaccaret@gmail.com</span></h3><p class="role">Pseudonym · angeblicher CARET-Ingenieur 1984–87 · Original-Uploader · Content-Figur</p></div>
+      <span class="badge low">Identität offen</span>
+    </div>
+    <div class="dossier-grid">
+      <div><h4>Dokumentiert</h4><ul>
+        <li>Originalseite <code>isaaccaret.fortunecity.com</code>, Upload 26.06.2007; Brief, LAP, Q3/Q4-Scans.</li>
+        <li>FortuneCity-Konto lief über <code>isaaccaret@gmail.com</code> – nicht über Todds h2owind.</li>
+        <li>Zwei veröffentlichte Antworten an <code>earthfiles@earthfiles.com</code> vom 27.06.2007 (1:34 PM / 4:28 PM, „Received Albuquerque“ = LMH-Empfang, nicht Isaacs Standort).</li>
+        <li>Textprofil: 7.109 Wörter, technikhistorisch, 1990er-Gaming/Anime, formeller als Gel; Flesch 43,8.</li>
+        <li>Scanner: Photoshop, 2550 px Dokumente, 1768 px Fotos, HP-Scanjet-3570c-Hypothese, blaue Linie.</li>
+      </ul></div>
+      <div><h4>Interpretation</h4><ul>
+        <li>Isaac war der <strong>Content-Autor/Uploader</strong>, nicht der Domain-Admin. Die Gmail trennt ihn von Todd/h2owind.</li>
+        <li>Der Stil passt zu einem IT-/Grafikmenschen, nicht zu Todd dem Anwalt; Tony wäre technisch möglich, aber nicht belegt.</li>
+        <li>Die 2026er Gel-Spur „Isaac = Chad“ ist unzuverlässig, passt aber besser zum Rollenmodell als „Todd = Isaac“.</li>
+        <li>Es kann eine Einzelperson, ein Kollektiv oder eine Rolle gewesen sein – die Dokumente sind das Produkt, nicht die Person.</li>
+      </ul></div>
+      <div><h4>Offen</h4><ul>
+        <li>Wer kontrollierte <code>isaaccaret@gmail.com</code>?</li>
+        <li>Ist Isaac identisch mit Chad? Mit einem der anderen Zeugen?</li>
+        <li>Gibt es weitere Scans mit demselben Scanner-Fingerabdruck?</li>
+        <li>Wo sind die Originaldateien, Negative und 3D-Modelle?</li>
+        <li>Wer schrieb die Isaac-Mails an LMH – und von welcher Adresse?</li>
+      </ul></div>
+    </div>
+    <div class="source-mini">
+      <a href="https://web.archive.org/web/20070628205140/http://isaaccaret.fortunecity.com/" target="_blank" rel="noopener">FortuneCity-Original</a>
+      <a href="https://web.archive.org/web/20181215145807/http://www.abovetopsecret.com/forum/thread289007/pg111" target="_blank" rel="noopener">ATS 111 – isaaccaret@gmail.com</a>
+      <a href="https://web.archive.org/web/2008/http://www.dronehoax.com/analysis/isaac_additional__caret_isaaac_release_timeline.htm" target="_blank" rel="noopener">Isaac-Mails 27.06.2007</a>
+      <a href="https://ciphermysteries.com/2023/07/22/in-search-of-isaac" target="_blank" rel="noopener">Pelling – Scanner-Forensik</a>
+      <a href="https://web.archive.org/web/2022/http://droneteam.com/history/isaac/" target="_blank" rel="noopener">DRT – Isaac-Texte</a>
+    </div>
+  </article>
+
+  <h3 class="sub-h">Die Zeugen</h3>
+  <article class="card dossier" id="p-chad">
+    <div class="dossier-head"><div><span class="badge mid">C · Zeuge/Frontfigur</span><h3>„Chad“</h3><p class="role">Erster Fotozeuge · Coast to Coast AM, Mai 2007 · kein Interview</p></div><span class="badge mid">Identität offen</span></div>
+    <div class="dossier-grid">
+      <div><h4>Dokumentiert</h4><ul><li>Meldet sich im Mai 2007 bei C2C; sechs Bilder (1 Handy + 5 Kamera); angeblich Bakersfield, tatsächlich Highway 17.</li><li>MUFON/CGI-Experten erklären die Bilder für Compositing/CGI; C2C bearbeitet und komprimiert sie.</li><li>Reichmuth behauptet Chad = Raj per E-Mail/IP; OMF widerspricht; MUFON nennt Namen/E-Mails „bogus“.</li><li>Gel behauptet 2026, Isaacs echter Name sei Chad – zweite Hand, unbestätigt.</li></ul></div>
+      <div><h4>Interpretation</h4><ul><li>Chad ist die erste <strong>Frontfigur</strong> der Bilderserie, nicht notwendig eine unabhängige Person.</li><li>Er könnte Isaac sein, mit Raj identisch sein oder eine separate Rolle im selben Kreis spielen.</li><li>Die Orts- und Bildwidersprüche sprechen für eine konstruierte Geschichte.</li></ul></div>
+      <div><h4>Offen</h4><ul><li>Kein Nachname, kein Interview, keine Originaldateien.</li><li>Warum Bakersfield, wenn die Fotos an der Highway 17 entstanden?</li><li>Ist Chad = Raj? Ist Chad = Isaac?</li></ul></div>
+    </div>
+    <div class="source-mini"><a href="https://www.coasttocoastam.com/pages/chad-drone-images/" target="_blank" rel="noopener">C2C – Chad-Bilder</a><a href="https://web.archive.org/web/2008/http://www.dronehoax.com/analysis/mufon_murillo_reichmuth.htm" target="_blank" rel="noopener">MUFON/Reichmuth</a><a href="https://web.archive.org/web/2008/http://lucianarchy.proboards21.com/index.cgi?board=cali1&action=display&thread=1198011120" target="_blank" rel="noopener">OMF – IP-Widerspruch</a></div>
+  </article>
+
+  <article class="card dossier" id="p-raj">
+    <div class="dossier-head"><div><span class="badge mid">C · Zeuge</span><h3>Raj / Rajinder Satyanarayana <span style="color:var(--muted)">„Rajman1977“</span></h3><p class="role">Capitola/Campbell-Fotos · Craigslist/Flickr · zwei OMF-Posts</p></div><span class="badge mid">Identität offen</span></div>
+    <div class="dossier-grid">
+      <div><h4>Dokumentiert</h4><ul><li>Sechs Fotos über einem Strommast; behauptet Capitola, Mast steht in Campbell; Schattenwiderspruch.</li><li>Zwei OMF-Posts, dann verschwunden; Flickr-Account „gehackt“/gelöscht; drei E-Mails an OMF-Moderatoren (Jan 2008 veröffentlicht).</li><li>Name aus Account/Craigslist; kein persönliches Interview.</li><li>MUFON-Behauptung Chad = Raj; OMF sagt unterschiedliche IPs.</li></ul></div>
+      <div><h4>Interpretation</h4><ul><li>Raj ist die zweite <strong>Frontfigur</strong>; die Ortslüge ist ein starkes Indiz gegen eine naive Zeugenschaft.</li><li>Er könnte mit Chad identisch sein – oder eine weitere Rolle im selben Netz spielen.</li><li>Die E-Mails sind ein seltener direkter Kontakt; die Rohfassungen sind verlinkt.</li></ul></div>
+      <div><h4>Offen</h4><ul><li>Wer ist Raj jenseits des Namens?</li><li>Warum Campbell statt Capitola?</li><li>Was steht in den drei Originalmails? (Adressen hier redigiert.)</li></ul></div>
+    </div>
+    <div class="source-mini"><a href="https://web.archive.org/web/2007/http://www.flickr.com/photos/rajman1977/" target="_blank" rel="noopener">Flickr – Rajman1977</a><a href="https://web.archive.org/web/2008/http://www.dronehoax.com/blog/2008/12/additional-drone-information-rajman1977.html" target="_blank" rel="noopener">DroneHoax – Raj-Mails</a><a href="https://web.archive.org/web/2008/http://lucianarchy.proboards21.com/index.cgi?board=cali1&action=display&thread=2037" target="_blank" rel="noopener">OMF – Raj</a></div>
+  </article>
+
+  <article class="card dossier" id="p-stephen">
+    <div class="dossier-head"><div><span class="badge mid">C · Zeuge</span><h3>Stephen F. Jain</h3><p class="role">Big-Basin/Bohlman-Road-Fotos, 05.06.2007 · Listenerv-Mitglied · kein Interview</p></div><span class="badge mid">Name bekannt, Rolle offen</span></div>
+    <div class="dossier-grid">
+      <div><h4>Dokumentiert</h4><ul><li>Drei Fotos, angeblich „around Big Basin“; tatsächlich Bohlman Road/Saratoga; Jenna leitet sie weiter.</li><li>Name aus E-Mail-Header; Fotos mit Canon EOS Digital Rebel; kein Interview.</li><li>Gel behauptet 2026, Stephen sei 2013 gestorben und habe die ersten Fotos gemacht – unbestätigt.</li></ul></div>
+      <div><h4>Interpretation</h4><ul><li>Stephen wirkt wie ein echter Fotograf/Zeuge, aber die Ortsangabe ist ungenau und die Geschichte wurde nachträglich gerahmt.</li><li>Er könnte Teil des Kreises sein oder ein ahnungsloser Fotograf, dessen Bilder benutzt wurden.</li><li>Die Verbindung zu Ty (gleicher Tag, gleiche Region) ist auffällig.</li></ul></div>
+      <div><h4>Offen</h4><ul><li>Lebt Stephen? Was ist mit 2013?</li><li>Hat er die Bilder selbst gemacht und veröffentlicht?</li><li>Kannte er Ty oder Jenna persönlich?</li></ul></div>
+    </div>
+    <div class="source-mini"><a href="https://web.archive.org/web/2008/http://lucianarchy.proboards21.com/index.cgi?board=cali1&action=display&thread=2194" target="_blank" rel="noopener">OMF – Stephen-Location</a><a href="https://web.archive.org/web/2007/http://www.ufocasebook.com/strangecraftdrone.html" target="_blank" rel="noopener">UFO Casebook</a></div>
+  </article>
+
+  <article class="card dossier" id="p-jenna">
+    <div class="dossier-head"><div><span class="badge high">B · Multiplikatorin</span><h3>Jenna Liusang</h3><p class="role">Hochzeitsfotografin, Saratoga · Listenerv · leitete Stephens Fotos weiter</p></div><span class="badge high">Name/Rolle dokumentiert</span></div>
+    <div class="dossier-grid">
+      <div><h4>Dokumentiert</h4><ul><li>Schreibt an C2C/UFO Casebook: Stephen habe am 5. Juni Fotos „around Big Basin“ gepostet.</li><li>Ihre E-Mail-Header werden später veröffentlicht; sie ist Mitglied derselben Fotografen-Liste.</li><li>Forums-Spekulation: Chad/Jenna oder Raj/Jenna – unbestätigt.</li></ul></div>
+      <div><h4>Interpretation</h4><ul><li>Jenna ist eine <strong>Multiplikatorin</strong>, nicht notwendig eine Zeugin.</li><li>Ohne sie wären Stephens Bilder vielleicht nie bei C2C/LMH gelandet.</li><li>Die Beziehung zu Chad/Raj ist reine Foren-Spekulation.</li></ul></div>
+      <div><h4>Offen</h4><ul><li>Kannte sie Stephen persönlich?</li><li>Hat sie die Bilder unverändert weitergeleitet?</li><li>Warum die ungenaue Ortsangabe?</li></ul></div>
+    </div>
+    <div class="source-mini"><a href="https://web.archive.org/web/2008/http://lucianarchy.proboards21.com/index.cgi?board=cali1&action=display&thread=2194" target="_blank" rel="noopener">OMF – Jenna/Stephen</a></div>
+  </article>
+
+  <article class="card dossier" id="p-ty">
+    <div class="dossier-head"><div><span class="badge mid">C · Zeuge</span><h3>„Ty B.“</h3><p class="role">Big-Basin-„Mutterschiff“ · zwölf Abzüge an LMH · 05.06.2007</p></div><span class="badge mid">Identität offen</span></div>
+    <div class="dossier-grid">
+      <div><h4>Dokumentiert</h4><ul><li>Schickt LMH zwölf Abzüge und einen Brief vom 11.06.2007; will am 05.06. mit sieben Radfahrern drei Sichtungen gehabt haben.</li><li>LMH veröffentlicht nur ein hochauflösendes Bild; Rohdaten/Abzüge nicht öffentlich.</li><li>Kein Interview, kein Nachname; OMF-Notiz „Ty B. was the biker“.</li></ul></div>
+      <div><h4>Interpretation</h4><ul><li>Ty ist die <strong>dritte Bildquelle</strong>; die Zurückhaltung von 11/12 Bildern ist ein starkes Indiz für fehlende Verifizierbarkeit.</li><li>Die Nähe zu Stephen (gleicher Tag/Region) ist auffällig, aber nicht bewiesen.</li></ul></div>
+      <div><h4>Offen</h4><ul><li>Vollname, Kontakt, Rohbilder.</li><li>Warum nur ein Bild veröffentlicht?</li><li>Ist Ty Teil des Kreises oder unabhängig?</li></ul></div>
+    </div>
+    <div class="source-mini"><a href="https://web.archive.org/web/2007/http://www.earthfiles.com/news.php?ID=1292&category=Environment" target="_blank" rel="noopener">Earthfiles – Ty</a></div>
+  </article>
+
+  <article class="card dossier" id="p-tahoe">
+    <div class="dossier-head"><div><span class="badge high">B · Tahoe-Zeuginnen</span><h3>Dawn &amp; Raven Raimond</h3><p class="role">Lake Tahoe, Round Hill · 19.06.2007 · Dreieckssichtung – nicht die MUFON-7013-Handyfotos</p></div><span class="badge mid">Namen öffentlich, Rolle klar</span></div>
+    <div class="dossier-grid">
+      <div><h4>Dokumentiert</h4><ul><li>Tahoe Daily Tribune, 06.07.2007: Dawn Raimond (41) sieht gegen 23:40 Uhr bewegte Lichter, ruft ihre Tochter Raven (20) dazu.</li><li>Beschreibung: dunkles, dreieckiges, sehr schnelles, lautloses Objekt; kein Bezug zu den Dragonfly-Fotos.</li><li>Die im Artikel gezeigten Drohnenbilder stammen aus der Mai-Serie und wurden nachträglich mit dem Bericht vermischt.</li></ul></div>
+      <div><h4>Interpretation</h4><ul><li>Das ist eine <strong>separate Tahoe-Sichtung</strong>, nicht der MUFON-Fall 7013 (Handyfotos vom 05.05.2007).</li><li>Die Namen sind öffentlich, die Schilderung ist konsistent – aber ohne eigene Fotos oder unabhängige Messung.</li><li>Sie erklärt nicht die Drohnenfotos und ist kein Beleg für die CARET-Story.</li></ul></div>
+      <div><h4>Offen</h4><ul><li>Verbindung zur Mai-Serie? Wahrscheinlich nur redaktionell.</li><li>Gibt es eigene Fotos/Video der beiden? Nicht öffentlich.</li><li>Warum wurde ihr Dreieck mit den Drohnenbildern kombiniert?</li></ul></div>
+    </div>
+    <div class="source-mini"><a href="https://web.archive.org/web/2007/http://www.tahoedailytribune.com/article/20070706/REGION/107060071" target="_blank" rel="noopener">Tahoe Daily Tribune 06.07.2007</a><a href="index.html#faelle" target="_blank" rel="noopener">Hauptdossier: Tahoe-Fall</a></div>
+  </article>
+
+  <h3 class="sub-h">Die Analytiker und Verstärker</h3>
+  <div class="person-mini-grid">
+    <article class="card"><span class="badge high">A · Verstärkerin</span><h3>Linda Moulton Howe</h3><p>Earthfiles/C2C; veröffentlicht Isaac, Ty und die Expertenbriefe. Sie machte den Fall groß, verifizierte ihn aber nicht; 11 von 12 Ty-Bildern blieben zurück.</p><p class="small"><a href="https://web.archive.org/web/2007/http://www.earthfiles.com/news.php?ID=1292&category=Environment" target="_blank" rel="noopener">Earthfiles ↗</a></p></article>
+    <article class="card"><span class="badge high">A · MUFON</span><h3>Steve Reichmuth</h3><p>Felduntersucher; erklärt Chad/Tahoe am 16.05.2007 für „clearly a HOAX“. Behauptet später Chad = Raj per E-Mail/IP; OMF widerspricht.</p><p class="small"><a href="https://web.archive.org/web/2008/http://www.dronehoax.com/analysis/mufon_murillo_reichmuth.htm" target="_blank" rel="noopener">MUFON-Q&amp;A ↗</a></p></article>
+    <article class="card"><span class="badge high">A · CGI</span><h3>Marc D’Antonio</h3><p>FX Models; Radiosity-/Schattenanalyse; die frühen Bilder seien CGI. Sein Befund ist einer der stärksten technischen Pfeiler der Hoax-These.</p><p class="small"><a href="https://web.archive.org/web/2008/http://www.dronehoax.com/analysis/marc_dantonio.htm" target="_blank" rel="noopener">Analyse ↗</a></p></article>
+    <article class="card"><span class="badge high">A · MUFON</span><h3>James Carrion</h3><p>MUFON-Direktor; nennt die Fälle 2008 „dubious“ und fordert Zeugenverifikation. Die institutionelle Skepsis war früh da.</p><p class="small"><a href="https://web.archive.org/web/2008/http://www.dronehoax.com/analysis/mufon_murillo_reichmuth.htm" target="_blank" rel="noopener">Kontext ↗</a></p></article>
+    <article class="card"><span class="badge high">A · CGI</span><h3>Kris Avery / Saladfingers</h3><p>Baute offen gekennzeichnete CGI-Rekreationen, das „Strange Craft“-Video und die PICT0016-Schattenanalyse. Er ist Teil der Dekonstruktion, nicht des Ursprungs.</p><p class="small"><a href="https://web.archive.org/web/2008/http://www.dronehoax.com/analysis/kris.htm" target="_blank" rel="noopener">Kris-Analyse ↗</a></p></article>
+    <article class="card"><span class="badge low">D · unzuverlässig</span><h3>Margaret Gel / icze4r</h3><p>Behauptet 2023, die Linienkunst/Schrift gemacht zu haben; keine Originale, lückenhafte Erinnerung, außergewöhnliche Eigenaussagen. Als Hinweis, nicht als Kronzeugin.</p><p class="small"><a href="https://margaretgel.com/the-isaac-caret-hoax/" target="_blank" rel="noopener">Gel-Artikel ↗</a></p></article>
+    <article class="card"><span class="badge high">A · Forensik</span><h3>Nick Pelling</h3><p>2023: JPEGSnoop, 2550/1768 px, HP-Scanjet-3570c-Hypothese, blaue Linie als Scanner-Fingerabdruck. Kein Identitätsnachweis, aber ein konkreter neuer Ansatz.</p><p class="small"><a href="https://ciphermysteries.com/2023/07/22/in-search-of-isaac" target="_blank" rel="noopener">Cipher Mysteries ↗</a></p></article>
+    <article class="card"><span class="badge high">A · Rezeption</span><h3>Bruce Simmons / Josh Friedman</h3><p>Simmons schlug 2008 TSCC-Viral-Marketing vor; Friedman dementierte noch im selben Monat aus erster Hand. Die „Replicant“-Seite war nur das Joomla-Template.</p><p class="small"><a href="https://web.archive.org/web/20081217000000/http://screenrant.com/sarah-connor-chronicles-california-drones-mystery/" target="_blank" rel="noopener">Screen Rant ↗</a></p></article>
+    <article class="card"><span class="badge high">A · PIs</span><h3>T.K. (Tom) Davis / Frank Dixon</h3><p>TK Davis Investigations; von der DRT/„europäischen Gruppe“ engagiert. Fanden den Chad-Ort an der Highway 17 und Rajs Mast in Campbell; LA Times 18.03.2008.</p><p class="small"><a href="https://web.archive.org/web/20080324015828/http://www.latimes.com/news/local/la-me-drone18mar18,0,5931753,print.story" target="_blank" rel="noopener">LA Times ↗</a></p></article>
+    <article class="card"><span class="badge high">B · Französische Achse</span><h3>Didier de Plaige („Nemo492“)</h3><p>OMF-Moderator und Betreiber von ovnis-usa.com; übersetzte/aggregierte die DRT-/Drohnen-Diskussion. Kein Hinweis auf Urheberschaft, aber zentrale Rezeptionsfigur.</p><p class="small"><a href="https://web.archive.org/web/2008/http://www.dronehoax.com/" target="_blank" rel="noopener">DroneHoax-Kontext ↗</a></p></article>
+    <article class="card"><span class="badge high">A · Paracast</span><h3>David Biedny / Jeff Ritzman</h3><p>Podcast-Host und frühe CGI-/Drohnen-Analysten; gehörten zu den ersten, die die Bilder öffentlich als Fälschung einordneten und sich später zurückzogen.</p><p class="small"><a href="https://www.theparacast.com/" target="_blank" rel="noopener">The Paracast ↗</a></p></article>
+    <article class="card"><span class="badge high">B · DroneHoax</span><h3>Michael Naisbitt</h3><p>DroneHoax.com-Autor/Analyst; dokumentierte MUFON-/CGI-/Ortsbefunde und die französische Rezeption. Kein Betreiber des Ursprungsfalls.</p><p class="small"><a href="https://web.archive.org/web/2008/http://www.dronehoax.com/" target="_blank" rel="noopener">DroneHoax ↗</a></p></article>
+    <article class="card"><span class="badge high">A · MUFON-intern</span><h3>Steve Neil / Bruce Maccabee / Jeff Sainio</h3><p>Von Reichmuth hinzugezogene CGI-/MUFON-Analysten. Steve Neil und Marc D’Antonio prüften die ersten Chad-/Tahoe-Bilder; Maccabee/Sainio waren MUFON-intern informiert.</p><p class="small"><a href="https://web.archive.org/web/2008/http://www.dronehoax.com/analysis/mufon_murillo_reichmuth.htm" target="_blank" rel="noopener">MUFON-Q&amp;A ↗</a></p></article>
+  </div>
+
+  <h3 class="sub-h">Randfiguren und Handles</h3>
+  <div class="table-wrap">
+    <table class="sources-table detail-table">
+      <thead><tr><th>Handle</th><th>Rolle</th><th>Was dokumentiert ist</th><th>Grenze</th></tr></thead>
+      <tbody>
+        <tr><td class="stitle">Outrageo</td><td>OMF-/isaaccaret.com-Kommentator</td><td>17.07.2007 auf der LAP-Seite; im OMF als Übersetzer/Analyst bekannt</td><td>Keine bürgerliche Identität nötig/belegt.</td></tr>
+        <tr><td class="stitle">digitalsea</td><td>Kommentator/Handle</td><td>Archivkommentar; möglicherweise Blog „digitalseance“</td><td>Gleichsetzung nicht bewiesen.</td></tr>
+        <tr><td class="stitle">av8erboy</td><td>Früher Gläubiger</td><td>Kommentar 2007; E-Mail-Adresse im Roh-HTML</td><td>Adresse hier nicht ausgeschrieben; keine Identität.</td></tr>
+        <tr><td class="stitle">mannysplace</td><td>Früher Skeptiker</td><td>Kritisierte die LMH-Expertenbriefe („pipe cleaner“, „cottage industrial complex“)</td><td>Keine Identität; Kommentar war prophetisch.</td></tr>
+        <tr><td class="stitle">jack / fsjk01</td><td>Kommentator/Buchautor</td><td>Sah im 2008er Video eine „Sonde“; schrieb ein Buch</td><td>Kein Name; E-Mail-Handle nur im Roh-HTML.</td></tr>
+        <tr><td class="stitle">PsykoOps, unixoid, moonking</td><td>ATS-Rechercheure</td><td>Fanden 2007 Softwired-WHOIS, h2owind/Todd, Kontaktformular und isaaccaret@gmail.com</td><td>Handles; keine Identitäten nötig.</td></tr>
+        <tr><td class="stitle">„Tom“ (PG&amp;E)</td><td>Lokalisierte Stephens Ort</td><td>Ehemaliger PG&amp;E-Meterleser; Bohlman Road statt Big Basin</td><td>Nur Vorname; keine Identität.</td></tr>
+        <tr><td class="stitle">„Kalama“</td><td>Baldur’s-Gate-Handle 2003</td><td>Erscheint im selben Thread wie Todd E. Schwartz; von ATS als Todd-Handle vermutet</td><td>Gleichsetzung nicht bewiesen.</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="wrap section" id="personenregister">
+  <div class="section-head">
+    <div class="eyebrow">03b · Alle Personen</div>
+    <h2>Das vollständige Personenregister</h2>
+    <p class="lede">Alles, was in den Quellen als Person, Zeuge, Analytiker, Forenfigur, Pseudonym oder Institution auftaucht – <strong>91 Einträge</strong>. Die Detaildossiers oben decken die Schlüsselrollen ab; diese Tabelle ist die Landkarte aller übrigen Namen und Handles.</p>
+  </div>
+  <div class="callout">
+    <div><h3>Wie man die Tabelle liest</h3>
+    <p><strong>Nicht jede Zeile ist eine verifizierte Identität.</strong> Viele Einträge sind Aliasse, Vornamen, Handles oder Institutionen. Die Spalte „Belegt“ sagt, was tatsächlich in den Quellen steht; der Grad sagt, wie belastbar die Rolle ist. Die Detaildossiers oben sind die geprüften Tiefenbohrungen.</p></div>
+    <span class="badge high">91 Einträge</span>
+  </div>
+  <div class="graph-searchbar">
+    <input id="personSearch" type="search" placeholder="Person, Handle, Ort oder Rolle suchen …">
+    <span class="small" id="personCount"></span>
+  </div>
+  <div class="chips" id="personFilters"></div>
+  <div class="table-wrap">
+    <table class="sources-table detail-table">
+      <thead><tr><th>Name / Handle</th><th>Typ</th><th>Rolle</th><th>Was belegt ist</th><th>Grad</th><th>Quelle</th></tr></thead>
+      <tbody id="personRegister">
+<tr class="grouprow"><td colspan="6">Betreiber und Identitäten</td></tr>
+<tr data-cat="betreiber"><td class="stitle">Todd E. Schwartz</td><td>Person</td><td>Domain-Registrant; Anwalt CSB-LLC; wahrscheinlich „Neo“</td><td>WHOIS 26.06.2007; h2owind; Joomla-Kontakt; Google Groups 2002/03</td><td><span class="badge high">B+</span></td><td><a class="srcpill" href="#p-todd">Dossier ↗</a></td></tr>
+<tr data-cat="betreiber"><td class="stitle">„Neo“</td><td>Pseudonym</td><td>Joomla-Administrator/Autor; Kontakt</td><td>Mission Statement; h2owind; ATS 107/108</td><td><span class="badge high">B+</span></td><td><a class="srcpill" href="#p-todd">Dossier ↗</a></td></tr>
+<tr data-cat="betreiber"><td class="stitle">Tony Sova</td><td>Person</td><td>Gründer Softwired; Webmaster/Designer</td><td>Softwired-Profil; CSB-LLC-/isaaccaret-Design; Morphius-Kommentar</td><td><span class="badge high">B+</span></td><td><a class="srcpill" href="#p-tony">Dossier ↗</a></td></tr>
+<tr data-cat="betreiber"><td class="stitle">„Morpheus/Morphius“</td><td>Pseudonym</td><td>Autor/Webmaster von isaaccaret.com</td><td>Kommentar 16.07.2007; Footer; CSB-LLC/Softwired</td><td><span class="badge high">B+</span></td><td><a class="srcpill" href="#p-tony">Dossier ↗</a></td></tr>
+<tr data-cat="betreiber"><td class="stitle">„Isaac“</td><td>Pseudonym</td><td>Content-Autor/angeblicher CARET-Ingenieur</td><td>FortuneCity 26.06.2007; Brief; LAP; Mails an Earthfiles</td><td><span class="badge low">D</span></td><td><a class="srcpill" href="#p-isaac">Dossier ↗</a></td></tr>
+<tr data-cat="betreiber"><td class="stitle">h2owind@hotmail.com</td><td>Konto</td><td>Todds E-Mail/„Neo“-Kontakt</td><td>Google Groups 2002/03; Joomla 2007; ATS 2007</td><td><span class="badge high">B+</span></td><td><a class="srcpill" href="#register">Register ↗</a></td></tr>
+<tr data-cat="betreiber"><td class="stitle">isaaccaret@gmail.com</td><td>Konto</td><td>FortuneCity-/Original-Uploader</td><td>ATS 111; nicht Todds h2owind</td><td><span class="badge low">D</span></td><td><a class="srcpill" href="#register">Register ↗</a></td></tr>
+<tr data-cat="betreiber"><td class="stitle">tony.sova@gmail.com</td><td>Konto</td><td>Tony/„Morphius“</td><td>Joomla-Kommentar 2007</td><td><span class="badge high">A</span></td><td><a class="srcpill" href="#register">Register ↗</a></td></tr>
+<tr data-cat="betreiber"><td class="stitle">tonysova@hotmail.com</td><td>Konto</td><td>Tony/Softwired-WHOIS</td><td>ATS-104-Zitat der WHOIS 2007</td><td><span class="badge high">A</span></td><td><a class="srcpill" href="#register">Register ↗</a></td></tr>
+<tr class="grouprow"><td colspan="6">Kernzeugen und Multiplikatoren</td></tr>
+<tr data-cat="kernzeugen"><td class="stitle">„Chad“</td><td>Zeuge</td><td>Erster Fotozeuge; C2C Mai 2007</td><td>C2C-Bilder; Ortslüge; keine Interview</td><td><span class="badge mid">C</span></td><td><a class="srcpill" href="#p-chad">Dossier ↗</a></td></tr>
+<tr data-cat="kernzeugen"><td class="stitle">Raj / Rajinder Satyanarayana</td><td>Zeuge</td><td>Capitola/Campbell-Fotos; „Rajman1977“</td><td>Flickr/Craigslist; OMF-Posts; Campbell statt Capitola</td><td><span class="badge mid">C</span></td><td><a class="srcpill" href="#p-raj">Dossier ↗</a></td></tr>
+<tr data-cat="kernzeugen"><td class="stitle">Stephen F. Jain</td><td>Zeuge</td><td>Big-Basin/Bohlman-Road-Fotos</td><td>Name aus Header; Listenerv; Bohlman Road</td><td><span class="badge mid">C</span></td><td><a class="srcpill" href="#p-stephen">Dossier ↗</a></td></tr>
+<tr data-cat="kernzeugen"><td class="stitle">Jenna Liusang</td><td>Multiplikatorin</td><td>Hochzeitsfotografin; leitete Stephens Fotos weiter</td><td>Listenerv; C2C/UFO Casebook; E-Mail-Header</td><td><span class="badge high">B</span></td><td><a class="srcpill" href="#p-jenna">Dossier ↗</a></td></tr>
+<tr data-cat="kernzeugen"><td class="stitle">„Ty B.“</td><td>Zeuge</td><td>Big-Basin-„Mutterschiff“; 12 Abzüge an LMH</td><td>Earthfiles; nur 1 Bild veröffentlicht; kein Interview</td><td><span class="badge mid">C</span></td><td><a class="srcpill" href="#p-ty">Dossier ↗</a></td></tr>
+<tr data-cat="kernzeugen"><td class="stitle">Dawn Raimond</td><td>Zeugin</td><td>Lake Tahoe, Round Hill, 19.06.2007</td><td>Tahoe Daily Tribune: Dreieck, lautlos; nicht die Drohnenfotos</td><td><span class="badge high">B</span></td><td><a class="srcpill" href="https://web.archive.org/web/2007/http://www.tahoedailytribune.com/article/20070706/REGION/107060071">Tahoe Tribune ↗</a></td></tr>
+<tr data-cat="kernzeugen"><td class="stitle">Raven Raimond</td><td>Zeugin</td><td>Dawns Tochter, Lake Tahoe</td><td>Tahoe Daily Tribune: zweite Zeugin</td><td><span class="badge high">B</span></td><td><a class="srcpill" href="https://web.archive.org/web/2007/http://www.tahoedailytribune.com/article/20070706/REGION/107060071">Tahoe Tribune ↗</a></td></tr>
+<tr class="grouprow"><td colspan="6">Zusatzzeugen (namhaft/aliasiert)</td></tr>
+<tr data-cat="zusatz"><td class="stitle">„Mr. Smith“</td><td>Alias</td><td>Birmingham, Alabama, Mai 2006</td><td>Ring über Stromleitungen; neue Pickups; keine Verifikation</td><td><span class="badge mid">C</span></td><td><a class="srcpill" href="index.html#faelle">Hauptdossier ↗</a></td></tr>
+<tr data-cat="zusatz"><td class="stitle">Shirley P.</td><td>Zeugin</td><td>Sequoia National Park 2005</td><td>Mail an LMH 21.05.2007; keine Fotos</td><td><span class="badge mid">C</span></td><td><a class="srcpill" href="index.html#faelle">Hauptdossier ↗</a></td></tr>
+<tr data-cat="zusatz"><td class="stitle">„Ned White“</td><td>Alias</td><td>Arizona, Oktober 1995</td><td>Camping/Sitgreaves; Knistern; LMH-Interview 2007</td><td><span class="badge mid">C</span></td><td><a class="srcpill" href="index.html#faelle">Hauptdossier ↗</a></td></tr>
+<tr data-cat="zusatz"><td class="stitle">Barksdale-Ingenieur</td><td>Anonym</td><td>Barksdale AFB 1987</td><td>angebliches „display model“; keine Fotos</td><td><span class="badge mid">C</span></td><td><a class="srcpill" href="index.html#faelle">Hauptdossier ↗</a></td></tr>
+<tr data-cat="zusatz"><td class="stitle">Yosemite-Familie</td><td>Anonym</td><td>Yosemite, 10.06.2006</td><td>Mutter und zwei Söhne; Skizze an LMH</td><td><span class="badge mid">C</span></td><td><a class="srcpill" href="index.html#faelle">Hauptdossier ↗</a></td></tr>
+<tr data-cat="zusatz"><td class="stitle">Melody McIver Thaxton</td><td>Zeugin</td><td>Fort Smith, Arkansas 2003/2007</td><td>zwei Sichtungen; Schwester „Jane Smith“; keine Fotos</td><td><span class="badge mid">C</span></td><td><a class="srcpill" href="index.html#faelle">Hauptdossier ↗</a></td></tr>
+<tr data-cat="zusatz"><td class="stitle">„Jane Smith“</td><td>Alias</td><td>Hartshorne, Oklahoma 2003</td><td>Schwester von Melody; zwei Sichtungen</td><td><span class="badge mid">C</span></td><td><a class="srcpill" href="index.html#faelle">Hauptdossier ↗</a></td></tr>
+<tr data-cat="zusatz"><td class="stitle">Brent Yearout</td><td>Zeuge</td><td>Camas, Washington, 07.06.2007</td><td>goldfarbenes Objekt; Fotos; Fox-Interview 2008</td><td><span class="badge mid">C</span></td><td><a class="srcpill" href="index.html#faelle">Hauptdossier ↗</a></td></tr>
+<tr data-cat="zusatz"><td class="stitle">Cam</td><td>Zeugin</td><td>Scotts Valley, 31.03.2008</td><td>flügelloses Objekt; keine Fotos; LMH-Interview</td><td><span class="badge mid">C</span></td><td><a class="srcpill" href="index.html#faelle">Hauptdossier ↗</a></td></tr>
+<tr data-cat="zusatz"><td class="stitle">Geoff</td><td>Zeuge</td><td>Cams Freund, Scotts Valley 2008</td><td>zweite Zeugenstimme; keine Fotos</td><td><span class="badge mid">C</span></td><td><a class="srcpill" href="index.html#faelle">Hauptdossier ↗</a></td></tr>
+<tr data-cat="zusatz"><td class="stitle">„Ted Connors“</td><td>Alias</td><td>Maxwell AFB, 25.06.2007</td><td>Ring/Hieroglyphen; „MIBs“; komplett unbelegt</td><td><span class="badge mid">C</span></td><td><a class="srcpill" href="index.html#faelle">Hauptdossier ↗</a></td></tr>
+<tr data-cat="zusatz"><td class="stitle">Robin Fox</td><td>Zeugin</td><td>Indiana, 07.05.2008</td><td>Licht/Cloaking; Foto/Video nie nachgeliefert</td><td><span class="badge mid">C</span></td><td><a class="srcpill" href="index.html#faelle">Hauptdossier ↗</a></td></tr>
+<tr data-cat="zusatz"><td class="stitle">„David Smith“</td><td>Alias</td><td>Ohio, Dezember 2001</td><td>Ring/Antennen; schmelzender Schnee; keine Fotos</td><td><span class="badge mid">C</span></td><td><a class="srcpill" href="index.html#faelle">Hauptdossier ↗</a></td></tr>
+<tr data-cat="zusatz"><td class="stitle">„Walter“</td><td>Alias</td><td>Michigan/Oregon 2002/2006</td><td>gibt zwei gefälschte Drohnenfotos selbst zu</td><td><span class="badge high">B</span></td><td><a class="srcpill" href="index.html#faelle">Hauptdossier ↗</a></td></tr>
+<tr data-cat="zusatz"><td class="stitle">„X“</td><td>Alias</td><td>NSA-Sicherheitsmann 2008</td><td>Hörensagen dritten Grades; vier Untergrundanlagen</td><td><span class="badge low">D</span></td><td><a class="srcpill" href="index.html#faelle">Hauptdossier ↗</a></td></tr>
+<tr class="grouprow"><td colspan="6">Analyse, Medien, Institutionen – Personen</td></tr>
+<tr data-cat="analyse"><td class="stitle">Linda Moulton Howe</td><td>Journalistin</td><td>Earthfiles/C2C; veröffentlicht Isaac/Ty/Expertenbriefe</td><td>Earthfiles; C2C; Ty-Bilder; Isaac-Mails</td><td><span class="badge high">A</span></td><td><a class="srcpill" href="https://www.earthfiles.com/">Earthfiles ↗</a></td></tr>
+<tr data-cat="analyse"><td class="stitle">George Noory</td><td>Moderator</td><td>Coast to Coast AM</td><td>C2C-Sendungen; Isaac/Ty-Berichte</td><td><span class="badge high">A</span></td><td><a class="srcpill" href="https://www.coasttocoastam.com/">C2C ↗</a></td></tr>
+<tr data-cat="analyse"><td class="stitle">Lex (C2C)</td><td>Webmaster</td><td>C2C-Webmaster; Bearbeitung der Chad-Bilder</td><td>nur Vorname/Handle; C2C-Bildbearbeitung</td><td><span class="badge mid">C</span></td><td><a class="srcpill" href="index.html#medien">Hauptdossier ↗</a></td></tr>
+<tr data-cat="analyse"><td class="stitle">Steve Reichmuth</td><td>MUFON</td><td>Felduntersucher; „clearly a HOAX“; Chad=Raj-Behauptung</td><td>MUFON-E-Mail; OMF-Posts</td><td><span class="badge high">A</span></td><td><a class="srcpill" href="https://web.archive.org/web/2008/http://www.dronehoax.com/analysis/mufon_murillo_reichmuth.htm">MUFON-Q&amp;A ↗</a></td></tr>
+<tr data-cat="analyse"><td class="stitle">Marc D’Antonio</td><td>CGI-Analyst</td><td>FX Models; Radiosity/Schatten; CGI-Befund</td><td>MUFON-E-Mail; DroneHoax; Präsentation</td><td><span class="badge high">A</span></td><td><a class="srcpill" href="https://web.archive.org/web/2008/http://www.dronehoax.com/analysis/marc_dantonio.htm">Analyse ↗</a></td></tr>
+<tr data-cat="analyse"><td class="stitle">Steve Neil</td><td>CGI-Analyst</td><td>CGI-Experte; History-Channel-„UFO Files“</td><td>MUFON-E-Mail von Reichmuth</td><td><span class="badge high">A</span></td><td><a class="srcpill" href="https://web.archive.org/web/2008/http://www.dronehoax.com/analysis/mufon_murillo_reichmuth.htm">MUFON-Q&amp;A ↗</a></td></tr>
+<tr data-cat="analyse"><td class="stitle">Bruce Maccabee</td><td>MUFON-Analyst</td><td>MUFON-In-House-Analyst</td><td>in Reichmuth-Mail genannt; keine eigene Veröffentlichung im Fall</td><td><span class="badge high">B</span></td><td><a class="srcpill" href="https://web.archive.org/web/2008/http://www.dronehoax.com/analysis/mufon_murillo_reichmuth.htm">MUFON-Q&amp;A ↗</a></td></tr>
+<tr data-cat="analyse"><td class="stitle">Jeff Sainio</td><td>MUFON-Analyst</td><td>MUFON-In-House-Analyst</td><td>in Reichmuth-Mail genannt</td><td><span class="badge high">B</span></td><td><a class="srcpill" href="https://web.archive.org/web/2008/http://www.dronehoax.com/analysis/mufon_murillo_reichmuth.htm">MUFON-Q&amp;A ↗</a></td></tr>
+<tr data-cat="analyse"><td class="stitle">James Carrion</td><td>MUFON</td><td>International Director 2008; „dubious“; Verifikation</td><td>MUFON-Kontext; DroneHoax</td><td><span class="badge high">A</span></td><td><a class="srcpill" href="https://web.archive.org/web/2008/http://www.dronehoax.com/analysis/mufon_murillo_reichmuth.htm">MUFON-Q&amp;A ↗</a></td></tr>
+<tr data-cat="analyse"><td class="stitle">T.K. (Tom) Davis</td><td>Privatdetektiv</td><td>TK Davis Investigations; Chad-Ort/Raj-Mast</td><td>LA Times 18.03.2008; LMH 2008</td><td><span class="badge high">A</span></td><td><a class="srcpill" href="https://web.archive.org/web/20080324015828/http://www.latimes.com/news/local/la-me-drone18mar18,0,5931753,print.story">LA Times ↗</a></td></tr>
+<tr data-cat="analyse"><td class="stitle">Frankie/Frank Dixon</td><td>Privatdetektiv</td><td>TK Davis Investigations; Chad-Ort/Raj-Mast</td><td>LA Times 18.03.2008; LMH 2008</td><td><span class="badge high">A</span></td><td><a class="srcpill" href="https://web.archive.org/web/20080324015828/http://www.latimes.com/news/local/la-me-drone18mar18,0,5931753,print.story">LA Times ↗</a></td></tr>
+<tr data-cat="analyse"><td class="stitle">Didier de Plaige („Nemo492“)</td><td>OMF-Moderator</td><td>ovnis-usa.com; OMF-Moderator; DRT/„French Connection“</td><td>OMF-Profil; DroneHoax; ovnis-usa</td><td><span class="badge high">B</span></td><td><a class="srcpill" href="https://web.archive.org/web/2008/http://www.dronehoax.com/">DroneHoax ↗</a></td></tr>
+<tr data-cat="analyse"><td class="stitle">David Biedny</td><td>Paracast</td><td>Podcast-Host; früher CGI-/Drohnen-Analyst</td><td>Paracast; DroneHoax-Analysen</td><td><span class="badge high">A</span></td><td><a class="srcpill" href="https://www.theparacast.com/">Paracast ↗</a></td></tr>
+<tr data-cat="analyse"><td class="stitle">Jeff Ritzman</td><td>Paracast</td><td>Podcast-Host; früher CGI-/Drohnen-Analyst</td><td>Paracast; DroneHoax-Analysen</td><td><span class="badge high">A</span></td><td><a class="srcpill" href="https://www.theparacast.com/">Paracast ↗</a></td></tr>
+<tr data-cat="analyse"><td class="stitle">Michael Naisbitt</td><td>DroneHoax</td><td>Autor/Analyst von DroneHoax.com</td><td>DroneHoax-Artikel; Marc-D’Antonio-Referenz</td><td><span class="badge high">B</span></td><td><a class="srcpill" href="https://web.archive.org/web/2008/http://www.dronehoax.com/">DroneHoax ↗</a></td></tr>
+<tr data-cat="analyse"><td class="stitle">„The Iron Skeptic“</td><td>Anonym</td><td>Blog/Isaac-Letter-Kritik</td><td>Iron-Skeptic-Artikel; Textstatistik</td><td><span class="badge mid">C</span></td><td><a class="srcpill" href="index.html#tiefe">Hauptdossier ↗</a></td></tr>
+<tr data-cat="analyse"><td class="stitle">Whitley Strieber</td><td>Autor</td><td>Unknown Country; „Dreamland“; Verstärker</td><td>Unknown Country 2007</td><td><span class="badge high">A</span></td><td><a class="srcpill" href="https://www.unknowncountry.com/">Unknown Country ↗</a></td></tr>
+<tr data-cat="analyse"><td class="stitle">Bruce Simmons</td><td>Journalist</td><td>Screen Rant; TSCC-These 2008</td><td>Screen Rant 17.12.2008</td><td><span class="badge high">A</span></td><td><a class="srcpill" href="https://screenrant.com/sarah-connor-chronicles-california-drones-mystery/">Screen Rant ↗</a></td></tr>
+<tr data-cat="analyse"><td class="stitle">Josh Friedman</td><td>Showrunner</td><td>TSCC; dementiert Viral Marketing</td><td>Screen Rant Update 24.12.2008</td><td><span class="badge high">A</span></td><td><a class="srcpill" href="https://screenrant.com/sarah-connor-chronicles-california-drones-mystery/">Screen Rant ↗</a></td></tr>
+<tr data-cat="analyse"><td class="stitle">Nick Pelling</td><td>Historiker</td><td>Cipher Mysteries; Scanner-Forensik 2023</td><td>JPEGSnoop; HP-Scanjet-3570c; blaue Linie</td><td><span class="badge high">A</span></td><td><a class="srcpill" href="https://ciphermysteries.com/2023/07/22/in-search-of-isaac">Cipher Mysteries ↗</a></td></tr>
+<tr data-cat="analyse"><td class="stitle">J Reuben</td><td>Medium-Autor</td><td>„Best evidence of a UFO!!“</td><td>Medium 2026; pro-real, keine neuen Belege</td><td><span class="badge high">A</span></td><td><a class="srcpill" href="https://medium.com/@badwayz4life/best-evidence-of-a-ufo-15c8ecd4cae8">Medium ↗</a></td></tr>
+<tr data-cat="analyse"><td class="stitle">Margaret Gel (icze4r)</td><td>Künstlerin/Claimant</td><td>behauptet LAP-Artwork/Schrift</td><td>Gel-Artikel 2023; keine Originale</td><td><span class="badge low">D</span></td><td><a class="srcpill" href="https://margaretgel.com/the-isaac-caret-hoax/">Gel ↗</a></td></tr>
+<tr data-cat="analyse"><td class="stitle">Kris Avery („Saladfingers“)</td><td>CGI-Künstler</td><td>CGI-Rekreationen; „Strange Craft“; Schattenanalyse</td><td>Kaptive/YouTube; DroneHoax</td><td><span class="badge high">A</span></td><td><a class="srcpill" href="https://web.archive.org/web/2008/http://www.dronehoax.com/analysis/kris.htm">Kris-Analyse ↗</a></td></tr>
+<tr data-cat="analyse"><td class="stitle">Bill Hamilton</td><td>UFO-Forscher</td><td>UFOUpdates; verbreitete Reichmuth-Mail</td><td>DroneHoax/MUFON-Kontext</td><td><span class="badge mid">C</span></td><td><a class="srcpill" href="https://web.archive.org/web/2008/http://www.dronehoax.com/analysis/mufon_murillo_reichmuth.htm">MUFON-Q&amp;A ↗</a></td></tr>
+<tr class="grouprow"><td colspan="6">Foren, Archive und Handles</td></tr>
+<tr data-cat="forum"><td class="stitle">„Bren“ / OMF-Admin</td><td>Handle</td><td>OMF-Admin; FAQ/American Chronicle</td><td>OMF-Forum 2007; FAQ</td><td><span class="badge high">B</span></td><td><a class="srcpill" href="https://web.archive.org/web/2008/http://lucianarchy.proboards21.com/">OMF ↗</a></td></tr>
+<tr data-cat="forum"><td class="stitle">Leviathan6</td><td>Handle</td><td>behauptete „Chad and Raj same IP“</td><td>OMF-Thread 1183087408</td><td><span class="badge high">B</span></td><td><a class="srcpill" href="https://web.archive.org/web/20070921052455/http://lucianarchy.proboards21.com/index.cgi?board=cali1&amp;action=display&amp;thread=1183087408">OMF ↗</a></td></tr>
+<tr data-cat="forum"><td class="stitle">jimkrypto</td><td>Handle</td><td>startete Todd-Schwartz-Thread</td><td>OMF 1183670836</td><td><span class="badge high">B</span></td><td><a class="srcpill" href="https://web.archive.org/web/20070820034957/http://lucianarchy.proboards21.com/index.cgi?board=cali1&amp;action=display&amp;thread=1183670836">OMF ↗</a></td></tr>
+<tr data-cat="forum"><td class="stitle">elevenaugust</td><td>Handle</td><td>fand Stephens Bohlman-Road-Ort</td><td>OMF 2194</td><td><span class="badge high">B</span></td><td><a class="srcpill" href="https://web.archive.org/web/2008/http://lucianarchy.proboards21.com/index.cgi?board=cali1&amp;action=display&amp;thread=2194">OMF ↗</a></td></tr>
+<tr data-cat="forum"><td class="stitle">MarsAve</td><td>Handle</td><td>Aviation-Fotograf; lokalisierte Chad/Stephen</td><td>DroneHoax/OMF 2008</td><td><span class="badge high">B</span></td><td><a class="srcpill" href="https://web.archive.org/web/2008/http://www.dronehoax.com/">DroneHoax ↗</a></td></tr>
+<tr data-cat="forum"><td class="stitle">„Tom“ (PG&amp;E)</td><td>Vorname/Handle</td><td>ehem. PG&amp;E-Meterleser; fand Stephen-Ort</td><td>OMF 2194</td><td><span class="badge high">B</span></td><td><a class="srcpill" href="https://web.archive.org/web/2008/http://lucianarchy.proboards21.com/index.cgi?board=cali1&amp;action=display&amp;thread=2194">OMF ↗</a></td></tr>
+<tr data-cat="forum"><td class="stitle">Outrageo</td><td>Handle</td><td>OMF-Übersetzer/Analyst; isaaccaret-Kommentar</td><td>OMF; isaaccaret.com 2007</td><td><span class="badge high">B</span></td><td><a class="srcpill" href="#personen">Dossier ↗</a></td></tr>
+<tr data-cat="forum"><td class="stitle">digitalsea</td><td>Handle</td><td>isaaccaret-Kommentator; evtl. „digitalseance“</td><td>Joomla-Archiv; Blog</td><td><span class="badge mid">C</span></td><td><a class="srcpill" href="#personen">Dossier ↗</a></td></tr>
+<tr data-cat="forum"><td class="stitle">av8erboy</td><td>Handle</td><td>früher Gläubiger; Kommentar</td><td>Joomla-Archiv 2007</td><td><span class="badge mid">C</span></td><td><a class="srcpill" href="#personen">Dossier ↗</a></td></tr>
+<tr data-cat="forum"><td class="stitle">mannysplace</td><td>Handle</td><td>früher Skeptiker; kritisierte Expertenbriefe</td><td>Joomla-Kommentar 24.07.2007</td><td><span class="badge high">B</span></td><td><a class="srcpill" href="#personen">Dossier ↗</a></td></tr>
+<tr data-cat="forum"><td class="stitle">jack / fsjk01</td><td>Handle</td><td>Kommentator; Buchautor/Ufologe</td><td>Joomla 2008</td><td><span class="badge mid">C</span></td><td><a class="srcpill" href="#personen">Dossier ↗</a></td></tr>
+<tr data-cat="forum"><td class="stitle">goobermaster</td><td>Handle</td><td>hochauflösendes LAP-Composite; 3D-Modell</td><td>OMF 1183057365</td><td><span class="badge high">B</span></td><td><a class="srcpill" href="https://web.archive.org/web/2007/http://lucianarchy.proboards21.com/index.cgi?board=cali1&amp;action=display&amp;thread=1183057365">OMF ↗</a></td></tr>
+<tr data-cat="forum"><td class="stitle">onthefence</td><td>Handle</td><td>SVG-Symbolset</td><td>OMF 2007</td><td><span class="badge high">B</span></td><td><a class="srcpill" href="https://web.archive.org/web/2007/http://lucianarchy.proboards21.com/">OMF ↗</a></td></tr>
+<tr data-cat="forum"><td class="stitle">cage1978</td><td>Handle</td><td>erstellte Isaac-Font</td><td>OMF 2007</td><td><span class="badge high">B</span></td><td><a class="srcpill" href="https://web.archive.org/web/2007/http://lucianarchy.proboards21.com/">OMF ↗</a></td></tr>
+<tr data-cat="forum"><td class="stitle">Johnmacg</td><td>Handle</td><td>Bildbearbeiter; SlicesGroupName „Johnmacg copy 5“</td><td>Asset-Metadaten</td><td><span class="badge mid">C</span></td><td><a class="srcpill" href="index.html#tiefe">Hauptdossier ↗</a></td></tr>
+<tr data-cat="forum"><td class="stitle">„Kalama“</td><td>Handle</td><td>Baldur’s-Gate-Thread 2003; evtl. Todd</td><td>Google Groups; nicht bewiesen</td><td><span class="badge mid">C</span></td><td><a class="srcpill" href="https://groups.google.com/g/alt.games.baldurs-gate/c/KArR_ZfMXck">Google Groups ↗</a></td></tr>
+<tr data-cat="forum"><td class="stitle">PsykoOps</td><td>Handle</td><td>ATS; fand h2owind/Todd/Softwired</td><td>ATS 107/108</td><td><span class="badge high">B</span></td><td><a class="srcpill" href="https://web.archive.org/web/20070818220249/http://www.abovetopsecret.com/forum/thread289007/pg107">ATS ↗</a></td></tr>
+<tr data-cat="forum"><td class="stitle">unixoid</td><td>Handle</td><td>ATS; fand Softwired-WHOIS</td><td>ATS 104</td><td><span class="badge high">B</span></td><td><a class="srcpill" href="https://web.archive.org/web/20070818054233/http://www.abovetopsecret.com/forum/thread289007/pg104">ATS ↗</a></td></tr>
+<tr data-cat="forum"><td class="stitle">moonking</td><td>Handle</td><td>ATS; fand isaaccaret@gmail.com</td><td>ATS 111</td><td><span class="badge high">B</span></td><td><a class="srcpill" href="https://web.archive.org/web/20181215145807/http://www.abovetopsecret.com/forum/thread289007/pg111">ATS ↗</a></td></tr>
+<tr data-cat="forum"><td class="stitle">pjslug / jimbo999 / eaglewingz</td><td>Handles</td><td>ATS-Diskutanten; Widersprüche/Quellen</td><td>ATS 2007</td><td><span class="badge mid">C</span></td><td><a class="srcpill" href="https://www.abovetopsecret.com/forum/thread289007/pg1">ATS ↗</a></td></tr>
+<tr data-cat="forum"><td class="stitle">hiii_8 / Radi / Torvald / Dragonfire / JB / 1111 / jeddyhi</td><td>Handles</td><td>OMF-Analysten; Symbol-/CGI-/Schattenanalyse</td><td>OMF/DroneHoax</td><td><span class="badge mid">C</span></td><td><a class="srcpill" href="https://web.archive.org/web/2008/http://lucianarchy.proboards21.com/">OMF ↗</a></td></tr>
+<tr class="grouprow"><td colspan="6">Institutionen und Medien</td></tr>
+<tr data-cat="institutionen"><td class="stitle">CSB-LLC / Carr Schwartz Butterfield</td><td>Organisation</td><td>Todds Kanzlei; CSB-Design von Softwired</td><td>WHOIS; CSB-Website</td><td><span class="badge high">A</span></td><td><a class="srcpill" href="https://web.archive.org/web/20081230071828/http://cp5.openaccess.org/~csbllc/">CSB-LLC ↗</a></td></tr>
+<tr data-cat="institutionen"><td class="stitle">Softwired</td><td>Organisation</td><td>Tony Sova; Webdesign/Hosting</td><td>Softwired-Website/Portfolio</td><td><span class="badge high">A</span></td><td><a class="srcpill" href="https://www.softwiredweb.com/">Softwired ↗</a></td></tr>
+<tr data-cat="institutionen"><td class="stitle">Open Access / PogoZone</td><td>Organisation</td><td>Hosting 66.114.42.5/196</td><td>ARIN; Common Crawl</td><td><span class="badge high">A</span></td><td><a class="srcpill" href="https://rdap.arin.net/registry/ip/66.114.42.5">ARIN ↗</a></td></tr>
+<tr data-cat="institutionen"><td class="stitle">MUFON</td><td>Organisation</td><td>Reichmuth/D’Antonio/Carrion; Hoax-Befund</td><td>MUFON-E-Mail; DroneHoax</td><td><span class="badge high">A</span></td><td><a class="srcpill" href="https://web.archive.org/web/2008/http://www.dronehoax.com/analysis/mufon_murillo_reichmuth.htm">MUFON-Q&amp;A ↗</a></td></tr>
+<tr data-cat="institutionen"><td class="stitle">Open Minds Forum (OMF)</td><td>Forum</td><td>Todd-/Raj-/Stephen-Threads</td><td>OMF 2007/08</td><td><span class="badge high">A</span></td><td><a class="srcpill" href="https://web.archive.org/web/2008/http://lucianarchy.proboards21.com/">OMF ↗</a></td></tr>
+<tr data-cat="institutionen"><td class="stitle">Drone Research Team (DRT)</td><td>Forum</td><td>Isaac-Archiv; PIs; Bildanalyse</td><td>DRT-Wiki</td><td><span class="badge high">A</span></td><td><a class="srcpill" href="https://web.archive.org/web/2022/http://droneteam.com/history/isaac/">DRT ↗</a></td></tr>
+<tr data-cat="institutionen"><td class="stitle">AboveTopSecret (ATS)</td><td>Forum</td><td>Thread 289007; frühe Identitätsrecherche</td><td>ATS 2007</td><td><span class="badge high">A</span></td><td><a class="srcpill" href="https://www.abovetopsecret.com/forum/thread289007/pg1">ATS ↗</a></td></tr>
+<tr data-cat="institutionen"><td class="stitle">Coast to Coast AM (C2C)</td><td>Medium</td><td>Chad/Ty/Isaac; LMH</td><td>C2C 2007/08</td><td><span class="badge high">A</span></td><td><a class="srcpill" href="https://www.coasttocoastam.com/">C2C ↗</a></td></tr>
+<tr data-cat="institutionen"><td class="stitle">Earthfiles</td><td>Medium</td><td>LMH; Isaac/Ty/Expertenbriefe</td><td>Earthfiles 2007</td><td><span class="badge high">A</span></td><td><a class="srcpill" href="https://www.earthfiles.com/">Earthfiles ↗</a></td></tr>
+<tr data-cat="institutionen"><td class="stitle">Screen Rant</td><td>Medium</td><td>TSCC-These 2008</td><td>Screen Rant</td><td><span class="badge high">A</span></td><td><a class="srcpill" href="https://screenrant.com/sarah-connor-chronicles-california-drones-mystery/">Screen Rant ↗</a></td></tr>
+<tr data-cat="institutionen"><td class="stitle">Cipher Mysteries</td><td>Medium</td><td>Pellings Scanner-Forensik 2023</td><td>Cipher Mysteries</td><td><span class="badge high">A</span></td><td><a class="srcpill" href="https://ciphermysteries.com/2023/07/22/in-search-of-isaac">Cipher ↗</a></td></tr>
+<tr data-cat="institutionen"><td class="stitle">The Paracast</td><td>Medium</td><td>Biedny/Ritzman; frühe Analyse</td><td>Paracast</td><td><span class="badge high">B</span></td><td><a class="srcpill" href="https://www.theparacast.com/">Paracast ↗</a></td></tr>
+<tr data-cat="institutionen"><td class="stitle">DroneHoax.com</td><td>Medium</td><td>Naisbitt/DroneHoax; MUFON-/CGI-Dokumente</td><td>DroneHoax</td><td><span class="badge high">A</span></td><td><a class="srcpill" href="https://web.archive.org/web/2008/http://www.dronehoax.com/">DroneHoax ↗</a></td></tr>
+<tr data-cat="institutionen"><td class="stitle">ovnis-usa.com</td><td>Medium</td><td>Didier de Plaige; französische Rezeption</td><td>ovnis-usa</td><td><span class="badge high">B</span></td><td><a class="srcpill" href="https://web.archive.org/web/2008/http://www.ovnis-usa.com/">ovnis-usa ↗</a></td></tr>
+<tr data-cat="institutionen"><td class="stitle">Unknown Country</td><td>Medium</td><td>Whitley Strieber; Verstärkung</td><td>Unknown Country</td><td><span class="badge high">A</span></td><td><a class="srcpill" href="https://www.unknowncountry.com/">Unknown Country ↗</a></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="small">Nicht enthalten sind rein anonyme Fälle ohne namentliche Person (z. B. „anonymes Paar“ in Michigan/Oregon/Chicago). Sie stehen als Fälle im Hauptdossier; ihre Zahl ist größer als die Zahl der benannten Personen. Die 91 Einträge sind daher <em>Namen, Handles und Institutionen</em>, nicht „91 unabhängige Zeugen“.</p>
+  <h3 class="sub-h">Anonyme Fälle ohne namentliche Person</h3>
+  <p class="small">Diese Fälle gehören zur Fallgeschichte, haben aber keine namentlich bekannte Person. Sie sind hier als <em>Fälle</em> gelistet, nicht als Zeugen – und sie erhöhen die Zahl der „Sichtungen“, nicht die Zahl der unabhängigen Identitäten.</p>
+  <div class="table-wrap">
+    <table class="sources-table detail-table">
+      <thead><tr><th>Fall</th><th>Datum</th><th>Zeugen</th><th>Kern</th><th>Grad</th><th>Quelle</th></tr></thead>
+      <tbody>
+        <tr><td class="stitle">Michigan</td><td>26.07.2002</td><td>anonymes Paar</td><td>Ring über Fluss, rotiert, verschwindet</td><td><span class="badge mid">C</span></td><td><a class="srcpill" href="index.html#faelle">Fall</a></td></tr>
+        <tr><td class="stitle">Oregon</td><td>25.05.2006</td><td>anonymes Paar</td><td>Kreuz-/Ringobjekt an US-97</td><td><span class="badge mid">C</span></td><td><a class="srcpill" href="index.html#faelle">Fall</a></td></tr>
+        <tr><td class="stitle">Chicago</td><td>31.12.2005</td><td>anonymes Paar</td><td>dunkles Objekt, „funkelt“ beim Verschwinden</td><td><span class="badge mid">C</span></td><td><a class="srcpill" href="index.html#faelle">Fall</a></td></tr>
+        <tr><td class="stitle">Hendersonville, TN</td><td>08.04.2008</td><td>anonym</td><td>Ring mit drei Armen und „Krone“</td><td><span class="badge mid">C</span></td><td><a class="srcpill" href="index.html#faelle">Fall</a></td></tr>
+        <tr><td class="stitle">Tomball, TX</td><td>19.07.2007</td><td>anonym</td><td>„umgekehrter Helikopter“, lautlos</td><td><span class="badge mid">C</span></td><td><a class="srcpill" href="index.html#faelle">Fall</a></td></tr>
+        <tr><td class="stitle">Elizabethton, TN</td><td>18.08.2004</td><td>zwei Zeugen</td><td>drohnenartiges Objekt, keine Fotos</td><td><span class="badge mid">C</span></td><td><a class="srcpill" href="index.html#faelle">Fall</a></td></tr>
+        <tr><td class="stitle">Midlothian Turnpike, VA</td><td>1994</td><td>anonym</td><td>DRT-Forum/Sichtung; keine Fotos</td><td><span class="badge mid">C</span></td><td><a class="srcpill" href="index.html#faelle">Fall</a></td></tr>
+        <tr><td class="stitle">Italien</td><td>01.07.1999</td><td>unbekannt</td><td>Ringfoto; keine Verbindung zu 2007</td><td><span class="badge mid">C</span></td><td><a class="srcpill" href="index.html#faelle">Fall</a></td></tr>
+        <tr><td class="stitle">„Spermienförmig“ / „Krabbenförmig“</td><td>2005/2006</td><td>je zwei Zeugen</td><td>DRT-„similar sightings“; rein morphologisch</td><td><span class="badge low">D</span></td><td><a class="srcpill" href="index.html#faelle">Fall</a></td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+<section class="wrap section" id="netzwerk">
+  <div class="section-head">
+    <div class="eyebrow">04 · Netzwerk</div>
+    <h2>Der Fall als Personen- und Beziehungsgraph</h2>
+    <p class="lede">Die entscheidende Struktur: <strong>Todd → h2owind → Neo</strong>, <strong>Todd → CSB → Softwired → Tony</strong>, <strong>Gmail → FortuneCity → Isaac</strong>. Die Zeugenachse ist davon getrennt; Gel und die Medien sind eigene Cluster. Der Graph zeigt 46 identitätsrelevante Knoten – das vollständige Register unten enthält 91 Einträge.</p>
+  </div>
+  <div class="graph-tools">
+    <div class="chips" id="graphFilters"></div>
+    <label class="switch"><input type="checkbox" id="graphCertaintyMode"> <span>Farbe nach Sicherheit</span></label>
+    <label class="switch"><input type="checkbox" id="graphLabels" checked> <span>Labels</span></label>
+    <label class="switch"><input type="checkbox" id="graphOnlySure"> <span>Nur dokumentierte Knoten</span></label>
+    <button class="btn ghost small-btn" id="graphReset">Layout zurücksetzen</button>
+  </div>
+  <div class="graph-searchbar">
+    <input id="graphSearch" type="search" placeholder="Knoten suchen (z. B. Todd, h2owind, Tony, Isaac, Chad …)">
+    <div class="pathfinder">
+      <select id="pathFrom"></select><span>→</span><select id="pathTo"></select>
+      <button class="btn ghost small-btn" id="pathBtn">Pfad finden</button>
+    </div>
+  </div>
+  <div class="graph-layout">
+    <div class="graph-canvas" id="graphCanvas">
+      <svg id="graphSvg" viewBox="0 0 1200 760" role="img" aria-label="Personennetzwerk des Dragonfly/CARET-Falls">
+        <g id="graphEdges"></g><g id="graphNodes"></g>
+      </svg>
+      <div class="graph-hint">Ziehen = Knoten bewegen · Klick = Details · Filter = Kanten</div>
+    </div>
+    <aside class="graph-info" id="graphInfo">
+      <div class="mini-k">Knoten-Info</div>
+      <p class="small">Klicke einen Knoten an. Die Detailkarte zeigt Typ, Sicherheitsgrad, Beschreibung und Quellen.</p>
+      <div id="graphInfoBody"></div>
+      <hr class="gdiv"><div class="mini-k">Legende</div><div id="graphLegend"></div>
+      <hr class="gdiv"><div class="mini-k">Graph-Metriken</div><div id="graphMetrics"></div>
+    </aside>
+  </div>
+  <div class="prose" style="margin-top:18px">
+    <h3>Was der Graph sichtbar macht</h3>
+    <p><strong>Der stärkste Pfad ist Todd → h2owind → Neo.</strong> Er ist kurz, über mehrere Quellen gestützt und erklärt Domain, Kontakt und Admin in einem Zug. <strong>Der zweite Pfad ist Todd → CSB → Softwired → Tony.</strong> Er verbindet Registrant und Webmaster über eine dokumentierte Geschäftsbeziehung. <strong>Der dritte Pfad ist Gmail → FortuneCity → Isaac.</strong> Er trennt den Original-Uploader vom Joomla-Admin.</p>
+    <p><strong>Die Zeugenachse ist schwach verbunden.</strong> Chad, Raj, Stephen, Jenna und Ty hängen an C2C/Earthfiles/MUFON, nicht an Todd oder Tony. Das ist der wichtigste Befund: Die Website-Betreiber und die Foto-Zeugen sind zwei verschiedene Netzwerke – verbunden nur durch das gemeinsame Thema und die Veröffentlichung.</p>
+    <p><strong>Gel ist ein eigener Cluster.</strong> Ihre Behauptungen verbinden LAP/Kunst mit Isaac, aber die Kanten sind „behauptet“, nicht dokumentiert. Der Graph zeigt das visuell: Gel hat keine dokumentierte Kante zu Todd, Tony oder den Zeugen.</p>
+  </div>
+</section>
+
+<section class="wrap section" id="pfade">
+  <div class="section-head">
+    <div class="eyebrow">05 · Pfade</div>
+    <h2>Sechs Wege durch den Fall – jeweils mit dem, was fehlt</h2>
+    <p class="lede">Die folgenden Ketten sind keine Behauptungen, sondern nachvollziehbare Pfade. Jeder endet an einer Lücke; genau dort müsste die nächste Recherche ansetzen.</p>
+  </div>
+  <div class="grid two">
+    <article class="card"><div class="mini-k">Pfad A · Identität</div><h3>Todd → h2owind → „Neo“</h3><div class="flow">
+      <div class="flow-step"><div class="flow-num">1</div><div><b>Domain</b><p>Todd registriert isaaccaret.com am 26.06.2007.</p></div></div>
+      <div class="flow-step"><div class="flow-num">2</div><div><b>E-Mail</b><p>Google Groups 2002/03: h2owind gehört Todd.</p></div></div>
+      <div class="flow-step"><div class="flow-num">3</div><div><b>Admin</b><p>Joomla-Kommentar „Neo“ trägt h2owind; ATS: Seite läuft über h2owind.</p></div></div>
+      <div class="flow-step"><div class="flow-num">4</div><div><b>Kontakt</b><p>ATS: Kontaktformular führt zu „this same lawyer“ – Todd.</p></div></div>
+    </div><p class="small"><strong>Lücke:</strong> Todd hat nie öffentlich bestätigt, „Neo“ zu sein.</p></article>
+    <article class="card"><div class="mini-k">Pfad B · Infrastruktur</div><h3>Todd → CSB → Softwired → Tony</h3><div class="flow">
+      <div class="flow-step"><div class="flow-num">1</div><div><b>Kanzlei</b><p>Todd ist Anwalt bei CSB-LLC in Lake Oswego.</p></div></div>
+      <div class="flow-step"><div class="flow-num">2</div><div><b>Design</b><p>Softwired gestaltet die CSB-LLC-Seite; Footer „Design by Softwired“.</p></div></div>
+      <div class="flow-step"><div class="flow-num">3</div><div><b>Isaac-Seite</b><p>Softwired gestaltet auch isaaccaret.com.</p></div></div>
+      <div class="flow-step"><div class="flow-num">4</div><div><b>Hosting</b><p>CSB-LLC und isaaccaret.com auf 66.114.42.5 (Open Access/PogoZone).</p></div></div>
+    </div><p class="small"><strong>Lücke:</strong> Wer hat wen beauftragt – Todd, CSB oder ein Dritter?</p></article>
+    <article class="card"><div class="mini-k">Pfad C · Content</div><h3>Gmail → FortuneCity → Isaac → Scanner</h3><div class="flow">
+      <div class="flow-step"><div class="flow-num">1</div><div><b>Konto</b><p>FortuneCity-Account isaaccaret läuft über isaaccaret@gmail.com.</p></div></div>
+      <div class="flow-step"><div class="flow-num">2</div><div><b>Upload</b><p>26.06.2007: Brief, LAP, Q3/Q4-Scans.</p></div></div>
+      <div class="flow-step"><div class="flow-num">3</div><div><b>Forensik</b><p>Photoshop, 2550/1768 px, HP-Scanjet-3570c-Hypothese, blaue Linie.</p></div></div>
+      <div class="flow-step"><div class="flow-num">4</div><div><b>Identity?</b><p>Kein Name; Gmail ist projektbezogen, nicht personenbezogen.</p></div></div>
+    </div><p class="small"><strong>Lücke:</strong> Wer kontrollierte das Gmail – und gibt es andere Scans mit demselben Defekt?</p></article>
+    <article class="card"><div class="mini-k">Pfad D · Zeugen</div><h3>Chad → C2C → Raj? → Isaac?</h3><div class="flow">
+      <div class="flow-step"><div class="flow-num">1</div><div><b>Chad</b><p>Erste Bilder an C2C, Mai 2007; kein Interview.</p></div></div>
+      <div class="flow-step"><div class="flow-num">2</div><div><b>Raj</b><p>Capitola/Campbell-Bilder; MUFON behauptet Chad = Raj.</p></div></div>
+      <div class="flow-step"><div class="flow-num">3</div><div><b>Widerspruch</b><p>OMF: unterschiedliche IPs; MUFON: Namen/E-Mails „bogus“.</p></div></div>
+      <div class="flow-step"><div class="flow-num">4</div><div><b>Isaac?</b><p>Gel 2026: Isaac = Chad – unbestätigt.</p></div></div>
+    </div><p class="small"><strong>Lücke:</strong> Keine unabhängige Identitätsbestätigung für Chad, Raj oder Isaac.</p></article>
+    <article class="card"><div class="mini-k">Pfad E · Kunst</div><h3>Gel → LAP → „gestohlenes Artwork“</h3><div class="flow">
+      <div class="flow-step"><div class="flow-num">1</div><div><b>Claim</b><p>Gel behauptet, die Linienkunst/Schrift gemacht zu haben.</p></div></div>
+      <div class="flow-step"><div class="flow-num">2</div><div><b>Stil</b><p>Katakana, Sailor Moon, Marathon/Pfhor, Doom/Dopefish – 1990er-Kultur.</p></div></div>
+      <div class="flow-step"><div class="flow-num">3</div><div><b>Problem</b><p>Keine Originale, keine unabhängige Bestätigung, wechselnde Erinnerung.</p></div></div>
+      <div class="flow-step"><div class="flow-num">4</div><div><b>Folge</b><p>Als Kunstspur interessant, als Identitätsbeweis unbrauchbar.</p></div></div>
+    </div><p class="small"><strong>Lücke:</strong> Originaldateien, Skizzen, Zeugen aus dem Künstlerkreis.</p></article>
+    <article class="card"><div class="mini-k">Pfad F · Rezeption</div><h3>Screen Rant → TSCC → Friedman</h3><div class="flow">
+      <div class="flow-step"><div class="flow-num">1</div><div><b>These</b><p>Simmons 2008: Fox habe die Drohnen als Viral Marketing erfunden.</p></div></div>
+      <div class="flow-step"><div class="flow-num">2</div><div><b>Replicant</b><p>Sein „Replicant“-Hinweis ist nur das Joomla-Template.</p></div></div>
+      <div class="flow-step"><div class="flow-num">3</div><div><b>Dementi</b><p>Friedman: „not viral marketing … Fox knows nothing about them.“</p></div></div>
+      <div class="flow-step"><div class="flow-num">4</div><div><b>Fazit</b><p>Die Serie nahm das Mem auf, sie erzeugte es nicht.</p></div></div>
+    </div><p class="small"><strong>Lücke:</strong> Keine – diese These ist zeitgenössisch widerlegt.</p></article>
+  </div>
+</section>
+
+<section class="wrap section" id="register">
+  <div class="section-head">
+    <div class="eyebrow">06 · Mails &amp; Adressen</div>
+    <h2>Das öffentliche Register – mit Redaktion</h2>
+    <p class="lede">Die folgenden Adressen sind öffentlich, fallrelevant und in Archiven belegt. Wir schreiben keine privaten Wohnadressen, Telefonnummern oder nicht-öffentlichen Witness-Mails aus; die Rohdokumente sind verlinkt, wo sie öffentlich sind.</p>
+  </div>
+  <div class="callout neo-warn">
+    <div><h3>Grenze der Recherche</h3>
+    <p>Diese Akte dokumentiert <strong>öffentliche Projekt-, Geschäfts- und Archivdaten</strong>. Sie enthält keine Passwörter, keine privaten Wohnadressen, keine privaten Telefonnummern und keine Anleitung zur Kontoübernahme. Der 2007er Versuch, über die FortuneCity-Passwort-Erinnerung an ein Konto zu kommen, wird hier nicht wiederholt.</p></div>
+    <span class="badge mid">Public-Interest/OSINT</span>
+  </div>
+
+  <h3 class="sub-h">E-Mail-Register</h3>
+  <div class="table-wrap">
+    <table class="sources-table detail-table mail-table">
+      <thead><tr><th>Adresse</th><th>Rolle</th><th>Beleg</th><th>Status</th><th>Quelle</th></tr></thead>
+      <tbody>
+        <tr><td class="stitle"><code>h2owind@hotmail.com</code></td><td>Todd E. Schwartz / „Neo“ / Site-Kontakt</td><td>Google Groups 2002/03; Joomla 2007; ATS 107/108</td><td><strong>hoch</strong> – Todd zuzuordnen</td><td><a class="srcpill" href="https://groups.google.com/g/microsoft.public.money/search?q=h2owind" target="_blank" rel="noopener">Google Groups ↗</a></td></tr>
+        <tr><td class="stitle"><code>isaaccaret@gmail.com</code></td><td>FortuneCity-Account / Original-Uploader</td><td>ATS 111, 16.07.2007</td><td><strong>offen</strong> – nicht Todd</td><td><a class="srcpill" href="https://web.archive.org/web/20181215145807/http://www.abovetopsecret.com/forum/thread289007/pg111" target="_blank" rel="noopener">ATS 111 ↗</a></td></tr>
+        <tr><td class="stitle"><code>tony.sova@gmail.com</code></td><td>Tony Sova / „Morphius“ / Webmaster</td><td>Joomla-Kommentar 16.07.2007</td><td><strong>dokumentiert</strong></td><td><a class="srcpill" href="https://web.archive.org/web/20071111190714/http://isaaccaret.com/index.php?option=com_content&amp;task=view&amp;id=12&amp;Itemid=9" target="_blank" rel="noopener">Kommentar ↗</a></td></tr>
+        <tr><td class="stitle"><code>tonysova@hotmail.com</code></td><td>Tony Sova / Softwired-WHOIS 2007</td><td>ATS-104-Zitat der WHOIS</td><td><strong>dokumentiert</strong> (öffentliche WHOIS)</td><td><a class="srcpill" href="https://web.archive.org/web/20070818054233/http://www.abovetopsecret.com/forum/thread289007/pg104" target="_blank" rel="noopener">ATS 104 ↗</a></td></tr>
+        <tr><td class="stitle"><code>info@softwiredweb.com</code></td><td>Geschäftskontakt Softwired</td><td>Firmenwebsite 2010/2026</td><td><strong>öffentlich</strong> – Geschäft</td><td><a class="srcpill" href="https://www.softwiredweb.com/about-us/" target="_blank" rel="noopener">Softwired ↗</a></td></tr>
+        <tr><td class="stitle"><code>earthfiles@earthfiles.com</code></td><td>Empfänger der Isaac-Mails 27.06.2007</td><td>Earthfiles/DroneHoax-Transkript</td><td><strong>öffentlich</strong> – Verlagsadresse</td><td><a class="srcpill" href="https://web.archive.org/web/2008/http://www.dronehoax.com/analysis/isaac_additional__caret_isaaac_release_timeline.htm" target="_blank" rel="noopener">Mails ↗</a></td></tr>
+        <tr><td class="stitle">Kommentar-Handles <code>av8erboy</code>, <code>mannysplace</code>, <code>fsjk01</code></td><td>Randfiguren</td><td>Joomla-Roh-HTML 2007</td><td><strong>nicht ausgeschrieben</strong> – Privatdaten</td><td><a class="srcpill" href="https://web.archive.org/web/20100316092952/http://isaaccaret.com/index.php?option=com_content&amp;task=view&amp;id=12&amp;Itemid=1" target="_blank" rel="noopener">Rohseite ↗</a></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="small">Die vollständige Adresse <code>h2owind@hotmail.com</code> ist aus der Joomla-Quelle und den maskierten Google-Groups-/ATS-Zitaten rekonstruiert; Google Groups zeigt heute nur <code>h2o...@hotmail.com</code>.</p>
+
+  <h3 class="sub-h">Geschäftsadressen (keine Wohnadressen)</h3>
+  <div class="table-wrap">
+    <table class="sources-table detail-table">
+      <thead><tr><th>Organisation</th><th>Öffentliche Adresse</th><th>Rolle</th><th>Quelle</th></tr></thead>
+      <tbody>
+        <tr><td class="stitle">Softwired</td><td>Bellingham, WA · aktuell PO Box 4401, 98227 · 2010: 203 W Holly, Suite 221</td><td>Webdesign/Hosting; Tony Sova</td><td><a class="srcpill" href="https://www.softwiredweb.com/about-us/" target="_blank" rel="noopener">About ↗</a></td></tr>
+        <tr><td class="stitle">CSB-LLC / Carr Schwartz Butterfield</td><td>155 B Avenue, Suite 240, Lake Oswego, OR 97034 (historische WHOIS-/Kanzleiadresse 2007)</td><td>Kanzlei von Todd Schwartz</td><td><a class="srcpill" href="https://web.archive.org/web/20070820034957/http://lucianarchy.proboards21.com/index.cgi?board=cali1&action=display&thread=1183670836" target="_blank" rel="noopener">OMF/WHOIS ↗</a></td></tr>
+        <tr><td class="stitle">Open Access / PogoZone</td><td>Bellingham, WA · Netz 66.114.32.0/20</td><td>Hosting von CSB-LLC/isaaccaret.com</td><td><a class="srcpill" href="https://rdap.arin.net/registry/ip/66.114.42.5" target="_blank" rel="noopener">ARIN ↗</a></td></tr>
+        <tr><td class="stitle">Earthfiles</td><td>öffentliche Verlagsadresse (Earthfiles.com)</td><td>Empfänger der Isaac-Mails</td><td><a class="srcpill" href="https://www.earthfiles.com/" target="_blank" rel="noopener">Earthfiles ↗</a></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3 class="sub-h">Originaldokumente und Mails</h3>
+  <div class="grid two">
+    <article class="card"><div class="mini-k">Usenet 2002</div><h3>Todd E. Schwartz – „Off Line Bill Pay???“</h3><p class="small">25.03.2002, <code>microsoft.public.money</code>. Öffentlicher Post; Message-ID im zitierten Header: <code>114101c1d3b4$fecd0e70$3def2ecf@TKMSFTNGXA14…</code>. Der Text ist ein normaler Microsoft-Money-Hilfethread – kein UFO-Bezug. Gerade deshalb ist die Adresse so wertvoll: Sie ist alltäglich und alt.</p><blockquote class="quote">„Hello- Could someone please tell me how to pay bills efficiently? I would like to be able to simply enter all my bills and then submit them to my bank simultaenously. … There must be a more efficient way? TIA. Todd“<span>Todd E. Schwartz, 25.03.2002</span></blockquote><a class="srcpill" href="https://groups.google.com/g/microsoft.public.money/c/VfNuXnxcECs" target="_blank" rel="noopener">Thread öffnen ↗</a></article>
+    <article class="card"><div class="mini-k">Usenet 2003</div><h3>Todd E. Schwartz – Baldur’s Gate</h3><p class="small">29.08.2003, <code>alt.games.baldurs-gate</code>, „Help: -24 Hit Points????“. Todd fragt nach einem Spielfehler; der Thread enthält auch den Nutzer „Kalama“. Die h2owind-Suche führt hierher – ein weiterer Beleg für ein langlebiges Handle, aber kein Beweis für „Kalama = Todd“.</p><blockquote class="quote">„The [CNTRL] + R does not work on the corpse because it is not possible to select him. Is there a way to change hit points for a character? Thanks. Todd“<span>Todd E. Schwartz, 29.08.2003</span></blockquote><a class="srcpill" href="https://groups.google.com/g/alt.games.baldurs-gate/c/KArR_ZfMXck" target="_blank" rel="noopener">Thread öffnen ↗</a></article>
+    <article class="card"><div class="mini-k">Isaac → Earthfiles</div><h3>Zwei Mails vom 27.06.2007</h3><p class="small">Empfangen 1:34 PM und 4:28 PM, „Albuquerque, New Mexico“ = LMH-Empfang, nicht Isaacs Standort. Die veröffentlichte Fassung nennt nur „From: Isaac“, keine Absenderadresse. Inhalt: Klarstellungen zu Drones/CARET; LMH durfte sie teilen.</p><blockquote class="quote">„There are a few misconceptions that I have noticed so far and would like to clear them up, and will also answer your questions:“<span>Isaac an Earthfiles, 27.06.2007</span></blockquote><a class="srcpill" href="https://web.archive.org/web/2008/http://www.dronehoax.com/analysis/isaac_additional__caret_isaaac_release_timeline.htm" target="_blank" rel="noopener">Transkript ↗</a></article>
+    <article class="card"><div class="mini-k">Raj → OMF</div><h3>Drei Mails an OMF-Moderatoren</h3><p class="small">Erst Januar 2008 veröffentlicht; Rajman1977s zwei OMF-Posts und die E-Mails sind bei DroneHoax dokumentiert. Die Rohfassungen enthalten persönliche Angaben; hier werden keine Adressen ausgeschrieben.</p><blockquote class="quote">„This week I was visting my fiance’s parents in Capitola (we were actually there to tell them about our engagement, in fact). We were eating dinner on the back porch when we noticed this ‘object’ sort of hovering in the sky.“<span>Rajman1977, OMF/Craigslist-Text</span></blockquote><a class="srcpill" href="https://web.archive.org/web/2008/http://www.dronehoax.com/blog/2008/12/additional-drone-information-rajman1977.html" target="_blank" rel="noopener">Dokumentation ↗</a></article>
+    <article class="card"><div class="mini-k">Stephen → Listserv</div><h3>„yesterday i was up around big basin“</h3><p class="small">Jenna zitiert Stephens Listenerv-Post vom 06.06.2007: Er sei „around big basin“ für eine Klassenaufgabe gewesen. Der tatsächliche Ort liegt an der Bohlman Road/Saratoga. Das ist eine der klarsten Ortsabweichungen.</p><blockquote class="quote">„yesterday i was up around big basin for my assignment“<span>Stephen F. Jain, via Jenna, 06.06.2007</span></blockquote><a class="srcpill" href="https://web.archive.org/web/2008/http://lucianarchy.proboards21.com/index.cgi?board=cali1&action=display&thread=2194" target="_blank" rel="noopener">OMF-Thread ↗</a></article>
+    <article class="card"><div class="mini-k">Ty → LMH</div><h3>Zwölf Abzüge, ein veröffentlichtes Bild</h3><p class="small">Brief vom 11.06.2007; Ty will am 05.06. mit sieben Radfahrern drei Sichtungen gehabt haben. LMH veröffentlicht nur ein hochauflösendes Bild; die anderen elf bleiben zurück.</p><a class="srcpill" href="https://web.archive.org/web/2007/http://www.earthfiles.com/news.php?ID=1292&amp;category=Environment" target="_blank" rel="noopener">Earthfiles ↗</a></article>
+    <article class="card"><div class="mini-k">Chad → C2C</div><h3>Erste Bilderserie, Mai 2007</h3><p class="small">Chad mailt die Bilder an Coast to Coast AM; die Seite lädt sechs/seven Dateien, C2C komprimiert und bearbeitet sie. Eine vollständige Originalmail ist nicht öffentlich; die Bilddateien sind der Beleg.</p><a class="srcpill" href="https://www.coasttocoastam.com/pages/chad-drone-images/" target="_blank" rel="noopener">C2C-Bilder ↗</a></article>
+    <article class="card"><div class="mini-k">Tony → isaaccaret.com</div><h3>„Morphius“-Kommentar, 16.07.2007</h3><p class="small">Der Kommentar nennt <code>tony.sova@gmail.com</code> und <code>softwiredweb.com</code>. Das ist die direkteste öffentliche Brücke zwischen dem Webmaster-Account und Tony.</p><blockquote class="quote">„Hello all...please be patient as we get this site up and running. New design will be installed within the next 5 days...“<span>„Morphius“, 16.07.2007</span></blockquote><a class="srcpill" href="https://web.archive.org/web/20071111190714/http://isaaccaret.com/index.php?option=com_content&amp;task=view&amp;id=12&amp;Itemid=9" target="_blank" rel="noopener">Kommentar ↗</a></article>
+  </div>
+</section>
+
+<section class="wrap section" id="archive">
+  <div class="section-head">
+    <div class="eyebrow">07 · Archive &amp; Newsgroups</div>
+    <h2>Wie die Spur gefunden wurde – und was die Archive nicht hergeben</h2>
+    <p class="lede">Die entscheidenden Funde kommen nicht von einer einzelnen Seite, sondern aus der Kombination von Google Groups, Wayback, Common Crawl, ATS und dem Joomla-HTML. Diese Tabelle ist ein Rechercheprotokoll.</p>
+  </div>
+  <div class="table-wrap">
+    <table class="sources-table detail-table">
+      <thead><tr><th>Quelle / Query</th><th>Was gefunden wurde</th><th>Was fehlt</th></tr></thead>
+      <tbody>
+        <tr><td class="stitle">Google Groups · <code>microsoft.public.money</code> · <code>h2owind</code></td><td>Todd E. Schwartz, „Off Line Bill Pay???“, 25.03.2002; Adresse maskiert als h2o...@hotmail.com.</td><td>Unmaskierter Header; vollständige Message-ID.</td></tr>
+        <tr><td class="stitle">Google Groups · <code>alt.games.baldurs-gate</code> · <code>h2owind</code></td><td>Thread „Help: -24 Hit Points????“, 29.08.2003; Todd E. Schwartz und „Kalama“.</td><td>Beweis, dass Kalama = Todd ist.</td></tr>
+        <tr><td class="stitle">Google Groups · globale Suche</td><td>Global erfordert Login; per-Gruppen-Suche funktioniert.</td><td>Vollständige Usenet-Indexierung ohne Konto.</td></tr>
+        <tr><td class="stitle">Wayback · isaaccaret.com (2010)</td><td>14 Kommentare gezählt, 6–7 archiviert; h2owind bei „Neo“; früher Skeptiker mannysplace.</td><td>Die fehlenden 7–8 Kommentare; Joomla-DB.</td></tr>
+        <tr><td class="stitle">Common Crawl · CC-MAIN-2009-2010</td><td>isaaccaret.com auf 66.114.42.5, Apache 1.3.41/PHP 5.2.6.</td><td>Account-/cPanel-Logs; frühere IP-Historie.</td></tr>
+        <tr><td class="stitle">Wayback · cp5.openaccess.org/~csbllc</td><td>CSB-LLC-Seite, gleiche Server-Signatur, Footer Design by Softwired.</td><td>Wer den cPanel-Account besaß.</td></tr>
+        <tr><td class="stitle">ATS 289007, Seiten 104/107/108/111</td><td>Softwired-WHOIS, h2owind/Todd, Kontakt zu Todd, isaaccaret@gmail.com.</td><td>Primärbelege für Kontaktformular; Todds Aussage.</td></tr>
+        <tr><td class="stitle">Cipher Mysteries / Hacker News (2023)</td><td>Scanner-Fingerabdruck; HP-Scanjet-3570c-Hypothese; 2550/1768 px.</td><td>Ein Match mit anderen Scans; Identität.</td></tr>
+        <tr><td class="stitle">Screen Rant (2008)</td><td>TSCC-These; Friedman-Dementi; „Replicant“ = Template.</td><td>Nichts – die These ist widerlegt.</td></tr>
+        <tr><td class="stitle">archive.today</td><td>Keine nutzbaren isaaccaret-Snapshots (429/keine Mementos).</td><td>Alternative Kommentar-/Profilseiten.</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="callout">
+    <div><h3>Die wichtigste methodische Lehre</h3>
+    <p>Die Identität von „Neo“ steckte nicht in einem geheimen Dokument, sondern in einer <strong>alltäglichen alten Usenet-Adresse</strong>. Wer nur die UFO-Foren durchsucht, findet sie nicht. Wer die E-Mail in Google Groups sucht, findet Todd – und von dort aus CSB, Softwired, Open Access und die Website.</p></div>
+    <a class="btn ghost" href="#register">Zum Mail-/Adressregister →</a>
+  </div>
+</section>
+
+<section class="wrap section" id="gesamtbild">
+  <div class="section-head">
+    <div class="eyebrow">08 · Gesamtbild</div>
+    <h2>Was heißt das für den ganzen Fall?</h2>
+    <p class="lede">Die neue Identitätskette verändert nicht die technische Hoax-Bewertung. Sie verändert aber die Geschichte darüber, <em>wer</em> den Fall betrieb – und warum die „fünf unabhängigen Zeugen“ so nie existiert haben dürften.</p>
+  </div>
+  <div class="detail-grid three">
+    <article class="card"><div class="mini-k">1 · Betreibernetz</div><p>Die Website war ein <strong>koordiniertes Projekt</strong>: Todd/„Neo“ (Domain, Recht, Kontakt), Tony/„Morphius“ (Design, Hosting), Isaac/Chad (Content). Das ist keine Ansammlung unabhängiger Fans.</p></article>
+    <article class="card"><div class="mini-k">2 · Kein Squatter</div><p>Die Squatter-Erzählung ist fast erledigt. Todd registrierte nicht nur die Domain, sondern war über h2owind und das Kontaktformular der Betreiber. Ein Zufallstreffer sieht anders aus.</p></article>
+    <article class="card"><div class="mini-k">3 · Todd ≠ Isaac</div><p>Todd war Organisator, nicht der technische Autor. Der Isaac-Text passt nicht zum Anwaltsprofil; die Gmail trennt den Uploader vom Admin. Todd kann kuratiert/redigiert haben – mehr ist nicht belegt.</p></article>
+    <article class="card"><div class="mini-k">4 · Tony bleibt offen</div><p>Tony hatte als Softwareentwickler den technischen Hintergrund für Isaac – aber er war der Webmaster. Ob er auch der Autor war, ist eine offene, nicht belegte Hypothese.</p></article>
+    <article class="card"><div class="mini-k">5 · Zeugenachse</div><p>Chad, Raj, Stephen, Jenna und Ty hängen an C2C/Earthfiles/MUFON, nicht an Todd/Tony. Die Website-Betreiber und die Foto-Zeugen sind zwei Netzwerke – verbunden nur durch das Thema.</p></article>
+    <article class="card"><div class="mini-k">6 · Hoax bleibt</div><p>Die Gesamtbewertung bleibt: <strong>Hoax – sehr wahrscheinlich.</strong> Die neue Identitätskette erklärt die Infrastruktur, nicht die Echtheit der Drohnen. Kein Alien-, kein bestätigtes US-Schwarzprojekt.</p></article>
+  </div>
+  <div class="callout warn-callout">
+    <div><h3>Die tiefste mögliche Wahrheit – Stand jetzt</h3>
+    <p><strong>Todd E. Schwartz</strong> war mit hoher Wahrscheinlichkeit der Administrator „Neo“ und der organisatorische Kopf der Website. <strong>Tony Sova</strong> war mit hoher Wahrscheinlichkeit der Webmaster „Morpheus/Morphius“. <strong>„Isaac“</strong> war eine Content-Figur, deren realer Name weiterhin unbekannt ist – möglicherweise Chad, möglicherweise eine dritte Person. Die Website war ein kleines, professionell aufgesetztes Betreibernetz, kein staatliches Leak und kein zufälliger Squatter. Das ist die belastbarste Rekonstruktion, die die Quellen tragen.</p></div>
+    <a class="btn ghost" href="#quellen">Quellen prüfen →</a>
+  </div>
+</section>
+
+<section class="wrap section" id="offen">
+  <div class="section-head">
+    <div class="eyebrow">09 · Offene Fragen</div>
+    <h2>Was würde die letzte Lücke schließen?</h2>
+    <p class="lede">Sechs konkrete Dinge – in absteigender Wahrscheinlichkeit, sie jemals zu bekommen.</p>
+  </div>
+  <div class="detail-grid three">
+    <article class="card"><div class="mini-k">1 · Todd/Tony-Aussage</div><p>Eine kurze, überprüfbare Erklärung von Todd oder Tony: Haben sie die Seite für sich, für Isaac oder für einen Dritten gebaut? Das würde die Betreiberfrage klären.</p></article>
+    <article class="card"><div class="mini-k">2 · Hosting-Logs</div><p>Open-Access-/PogoZone-cPanel-Logs: Welcher Account hielt isaaccaret.com? Wann wurde die Seite auf 66.114.42.5 verschoben? Das würde die Infrastrukturkette schließen.</p></article>
+    <article class="card"><div class="mini-k">3 · FortuneCity/Gmail</div><p>Der Original-Account und die Gmail sind der direkte Weg zu Isaac. Ohne Zugang (und ohne illegale Kontoübernahme) bleibt nur eine öffentliche Aussage des Inhabers.</p></article>
+    <article class="card"><div class="mini-k">4 · Scanner-Match</div><p>Weitere 2550-px-Scans mit der blauen Linie bei x≈752–760. Ein Portfolio, eine Auktionsseite, ein Archiv – irgendetwas, das denselben Scanner benutzte.</p></article>
+    <article class="card"><div class="mini-k">5 · Originaldateien</div><p>Negative, 3D-Modelle, Photoshop-Dateien, Roh-JPEGs mit EXIF. Sie würden die Urheberschaft und die Herstellungskette zeigen.</p></article>
+    <article class="card"><div class="mini-k">6 · Fehlende Kommentare</div><p>Die 7–8 nicht archivierten Joomla-Kommentare von 2007/2010 könnten weitere Namen, IPs oder Hinweise enthalten.</p></article>
+  </div>
+</section>
+
+<section class="wrap section" id="quellen">
+  <div class="section-head">
+    <div class="eyebrow">10 · Quellen</div>
+    <h2>Quellenregister dieser Personenakte</h2>
+    <p class="lede">Alle Quellen sind durchsuchbar und nach Typ filterbar. Öffne die Archivkopie, wenn die Live-Seite tot oder blockiert ist.</p>
+  </div>
+  <div class="graph-searchbar">
+    <input id="srcSearch" type="search" placeholder="Quellen durchsuchen (Titel, Verlag, Notiz …)">
+    <span class="small" id="srcCount"></span>
+  </div>
+  <div class="chips" id="srcFilters"></div>
+  <div class="table-wrap">
+    <table class="sources-table detail-table">
+      <thead><tr><th>Titel / Notiz</th><th>Herausgeber</th><th>Datum</th><th>Typ</th><th>Link</th></tr></thead>
+      <tbody id="srcList"></tbody>
+    </table>
+  </div>
+</section>
+
+<section class="wrap section" id="methodik">
+  <div class="section-head">
+    <div class="eyebrow">11 · Methodik</div>
+    <h2>Wie sicher ist was?</h2>
+    <p class="lede">Die Akte arbeitet mit einem einfachen Gradsystem. Es ist keine Mathematik, sondern eine Lesart der Quellen.</p>
+  </div>
+  <div class="table-wrap">
+    <table class="sources-table detail-table">
+      <thead><tr><th>Grad</th><th>Bedeutung</th><th>Beispiel</th></tr></thead>
+      <tbody>
+        <tr><td class="stitle">A</td><td>Archivalisch belegt, primär oder eindeutig.</td><td>WHOIS 2007; Joomla-HTML; Common-Crawl-IP.</td></tr>
+        <tr><td class="stitle">B+</td><td>Starke Indizienkette, mehrere unabhängige Quellen, kleine Unsicherheit.</td><td>Todd = h2owind = „Neo“; Tony = „Morphius“.</td></tr>
+        <tr><td class="stitle">C</td><td>Dokumentierte Spur, aber Rolle/Identität nicht bewiesen.</td><td>Chad, Raj, Stephen, Ty.</td></tr>
+        <tr><td class="stitle">D</td><td>Pseudonym, unzuverlässige Quelle oder offene Identität.</td><td>Isaac; Gel; „Kalama“ = Todd.</td></tr>
+        <tr><td class="stitle">F</td><td>Keine belastbaren Daten; nur Spekulation.</td><td>Alien-/Black-Project-Behauptungen; 2026er Namen aus zweiter Hand.</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="callout">
+    <div><h3>Ethik und Grenzen</h3>
+    <p>Die Akte nennt öffentliche Namen und öffentliche Projekt-/Geschäftsdaten. Sie enthält <strong>keine privaten Wohnadressen, keine privaten Telefonnummern, keine Passwörter</strong> und keine Anleitung zur Kontoübernahme. Wo Rohdokumente persönliche Daten enthalten, wird auf das öffentliche Archiv verlinkt, statt die Daten auszuschreiben. Das ist keine Zensur, sondern die Grenze zwischen Recherche und Doxxing.</p></div>
+    <a class="btn ghost" href="index.html">Zurück zum Hauptdossier →</a>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footerwrap">
+    <div><span class="brand-mark">◈</span> DRT // PERSONENAKTE · Dragonfly / CARET 2007</div>
+    <div class="small">Stand <span id="stand2"></span> · <a href="#top">nach oben</a> · <a href="index.html">Hauptdossier</a></div>
+  </div>
+</footer>
+
+<script src="neo-data.js"></script>
+<script src="neo-app.js"></script>
+</body>
+</html>
