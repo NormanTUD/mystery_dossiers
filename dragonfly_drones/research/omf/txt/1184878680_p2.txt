@@ -1,0 +1,556 @@
+Open Minds Forum - Isaac diagram analysis
+UFO Alien Disclosure Serpo Seinu Disclosure The Open Minds Forum
+drone ufo, drone, saladfingers, CARET, Isaac X, droneufo, Chad, C2C drone
+UFO Drone - CGI Video
+Open Minds Forum
+« Isaac diagram analysis »
+Welcome Guest.  Please
+Login
+or
+Register
+.
+Oct 18, 2007, 12:39pm
+[Home]
+[Help]
+[Search]
+[Calendar]
+[Login]
+[Register]
+Open Minds Forum
+::
+General
+::
+California Drone Images / CARET Documents.
+:: Isaac diagram analysis
+«
+1
+Page 2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+»
+Author
+Topic: Isaac diagram analysis (Read 12,007 times)
+elevenaugust
+Goldstar Contributer Award
+member is
+online
+Total eclips
+Joined: May 2007
+Gender: Male
+Posts: 277
+Location: France
+Re: Isaac diagram analysis
+« Reply #15 on Jul 22, 2007, 9:18pm »
+4)
+DIFFUSER
+NOTES:
+- Very important Node, by its position in the diagram and the number of its connections with the others nodes.
+It consists of a couple of central symbols, writings black on white, like Heavy State, (both only) with which besides it has another common point: the presence of the symbol
+present three times only in the whole diagram, and these two nodes.
+It is also composed of a circular line of central symbols, of a "crown" decorated with eight circles (four times two different thicknesses), still a mark of the omnipresence of the octal system in the diagram. Lastly, it is surrounded of two orbits with their lines of symbols.
+We can also see a line of "bar-codes" around this node.
+-
+Total number of symbols
+:
+101
+divided in
+20
+ill�gible,
+57
+"letters-symbols" and
+24
+"numbers-symbols" and "framing-symbols"
+- It is connected by two right fine lines with "Heavy State" and "Sub Orbital Child Junction", with which it forms a
+perfect isosceles triangle
+. Then it is also connected by three curves different thicknesses to the three nodes: "Object Y", "Object Z" and "Junction Compound".
+The connection "Diffuser"-"Compound Junction" is most important of the diagram, which can mean that the main part of the capacities of the diagram is (re)directed towards the fcnctions of this node.
+- The function of this node seem to be in an "octal redistribution" of the capacities of the whole diagram, especially directed to "Compound Junction"; it seems to act as a kind of "central distributor" which redistributes the energy of lighting of the diagram given by "Object Y" towards the others nodes.
+«
+Last Edit:
+Jul 30, 2007, 4:06pm by
+elevenaugust
+»
+Link to Post
+-
+Back to Top
+Logged
+suspicioso
+Full Member
+member is offline
+Joined: Jun 2007
+Posts: 48
+Re: Isaac diagram analysis
+« Reply #16 on Jul 22, 2007, 9:35pm »
+One thing has been staring me in the face about these diagrams that I didn't connect before - I work with a lot of people involved in Model Driven Architecture, which is an approach to creating running systems based upon high-level models rather than programmed algorithms - you take a diagram of a system, and then run the diagram directly rather than hand it to some programmers. What makes the diagram "runnable" is, in the work I'm most familiar with, the addition of specially-constructed textual constraints to the diagram forms. This is called OCL- Object Constraint Language. Each OCL statement acts as a control on the properties and relations of instances of the entities and states described in the diagram. Each OCL statement is not an algorithm, but instead a function that can always be evaluated.
+More on OCL here:
+http://www.klasse.nl/ocl/index.html
+More general background here:
+" target="_blank">
+http://en.wikipedia.org/wiki/Executable_UML
+The reason I bring this up is that in our terrestrial MDA we use a combination of a set of model-making conventions (typically graph-like diagrams) combined with a linear constraint syntax, to make runnable models. And this could be one interpretation of the LAP images; the graph and symbols are not a single system at all but two systems at different levels of description layered to create complete executable models.
+(Assuming it isn't just a labyrinth for us to get lost in)
+Link to Post
+-
+Back to Top
+Logged
+elevenaugust
+Goldstar Contributer Award
+member is
+online
+Total eclips
+Joined: May 2007
+Gender: Male
+Posts: 277
+Location: France
+Re: Isaac diagram analysis
+« Reply #17 on Jul 23, 2007, 9:25am »
+@ suspicioso
+It is exactly the direction of my work and one of the ideas on which I work.
+This concept thus exists already in other disciplines and it seems to me suitable capacity to apply it to the diagram.
+I also think, like i said before, that we cannot exclude from our analysis mathematics and geometry. They are amply used in the construction of the diagram, and it's not a chance. The position of each node (as a whole and compared to the others) has its importance and determines, in my opinion, the effects on the others, their implication in such or such action....
+The difficulties are to make them "auto-executable" and to determine what causes this auto-execution: symbols themselves, their fitting, the support, sphere of activities or the whole of all that?
+As said it Isaac, that seems magic....
+Link to Post
+-
+Back to Top
+Logged
+elevenaugust
+Goldstar Contributer Award
+member is
+online
+Total eclips
+Joined: May 2007
+Gender: Male
+Posts: 277
+Location: France
+Re: Isaac diagram analysis
+« Reply #18 on Jul 23, 2007, 2:51pm »
+5)
+"OBJECT Z"
+NOTES:
+- This object is very strange because, like the "object Y", it comprises specific symbols. It consists of a white central part, containing three lines of symbols, surrounded of a "notched" black part of eight "notches", itself surrounded of the line of specific symbols; then two lines of concentric symbols are, separated by 3/4 from formed circles three thicknesses of decreasing lines, then finally an orbital circle with two lines of orbital symbols
+-
+Total number of symbols:
++/-
+162
+, divided in +/-
+75
+illegible and
+97
+readable divided in
+65
+"letters-symbols" and
+32
+"numbers ans framing-symbols".
+- This node is connected by only one thick curved line with "Diffuser"
+- The function of this node is not obvious, all we can say is it's an "Primary Node" with an important function for the operations of the drone, and that it cannot interfere with others nodes, excep maybe "Octal Junction" with which it's connected by the orbits (and by the "octal system", obviously)
+«
+Last Edit:
+Jul 30, 2007, 4:10pm by
+elevenaugust
+»
+Link to Post
+-
+Back to Top
+Logged
+elevenaugust
+Goldstar Contributer Award
+member is
+online
+Total eclips
+Joined: May 2007
+Gender: Male
+Posts: 277
+Location: France
+Re: Isaac diagram analysis
+« Reply #19 on Jul 23, 2007, 4:48pm »
+6) The three "
+CHILD JUNCTION
+"
+«
+Last Edit:
+Jul 23, 2007, 5:28pm by
+elevenaugust
+»
+Link to Post
+-
+Back to Top
+Logged
+elevenaugust
+Goldstar Contributer Award
+member is
+online
+Total eclips
+Joined: May 2007
+Gender: Male
+Posts: 277
+Location: France
+Re: Isaac diagram analysis
+« Reply #20 on Jul 23, 2007, 5:32pm »
+«
+Last Edit:
+Jul 30, 2007, 4:19pm by
+elevenaugust
+»
+Link to Post
+-
+Back to Top
+Logged
+elevenaugust
+Goldstar Contributer Award
+member is
+online
+Total eclips
+Joined: May 2007
+Gender: Male
+Posts: 277
+Location: France
+Re: Isaac diagram analysis
+« Reply #21 on Jul 23, 2007, 10:17pm »
+NOTES
+- Three little nodes built on the same bases: three lines of symbols in the center, surrounded of a line comprising  sections of various thicknesses, and shifting, by twice, of a notch towards outside to each 3/4 of turn; follow-up of three successive lines of "bar codes" whose two last are orbital.
+- Total numbers of symbols: +/-
+264
+, divided in +/-
+100
+illegible and
+164
+readable, also divided in
+108
+"letters-symbols" and
+58
+"numbers and framing-symbols". All the third "Child Junction" (Sub Orbital) is illegible.
+- Child Junction n�1 is related to "Compound Junction" and a "Tri-node" with a a fine straight line, the three forms a
+perfect isosceles triangle
+(another); its principal junction is with "Parent Junction" with a curved line thickness decreasing
+- Child Junction n�2 is only related with the same curved line with also "Parent Junction". This junction gives to both "Child Junction" an
+effect of depth
+, as if it were higher than the remainder of the diagram, compared to the observer.
+- Child Junction n�3 is related to "Diffuser" and "Heavy State triswitch" with a a fine straight line, the three forms a
+perfect isosceles triangle
+; it is also orbits around "Rotary Junction" and is connected  to Octal Switch with a thick curved line.
+- It's difficult to say to what serve these nodes, the only interesting theory is that of Makaligooa:
+that would mean that these nodes are "decoders octal" of others nodes octal.....an idea of research....
+Link to Post
+-
+Back to Top
+Logged
+elevenaugust
+Goldstar Contributer Award
+member is
+online
+Total eclips
+Joined: May 2007
+Gender: Male
+Posts: 277
+Location: France
+Re: Isaac diagram analysis
+« Reply #22 on Jul 23, 2007, 10:42pm »
+7)
+HEAVY STATE TRI SWITCH
+«
+Last Edit:
+Jul 24, 2007, 9:54pm by
+elevenaugust
+»
+Link to Post
+-
+Back to Top
+Logged
+elevenaugust
+Goldstar Contributer Award
+member is
+online
+Total eclips
+Joined: May 2007
+Gender: Male
+Posts: 277
+Location: France
+Re: Isaac diagram analysis
+« Reply #23 on Jul 24, 2007, 9:53pm »
+NOTES:
+- The Heavy Stare Tri Switch consists of an alternation of black and white concentric circles, with a single central symbol and three lines of separate symbols in a transverse way by three "arms" forming of the precise and decorated angles symbols.
+Lastly, this node is surrounded of an orbit with two lines of symbols.
+-
+Total number of symbols:
+181
+divided in
+128
+"letters-symbols" and
+53
+"numbers and framing-symbols"
+- Heavy State Triswitch is connected by two fine straight lines "Diffuser" and "Suborbital Child Junction" (the three forms a
+perfect isosceles triangle
+) and by a line curves thickening with "Junction Compound"
+- The function of this node seem to be the switch of "Compound Junction".
+Another important notice: each arm is separated by a fraction of the circle. If you divide the circle into 8 pieces, then those arms lay onto three division lines very well.
+This means that the arms might be at 0deg 135deg 270deg.
+And also that this node is based too on an "Octal system" (only three switches exist or are used)
+«
+Last Edit:
+Jul 30, 2007, 4:24pm by
+elevenaugust
+»
+Link to Post
+-
+Back to Top
+Logged
+elevenaugust
+Goldstar Contributer Award
+member is
+online
+Total eclips
+Joined: May 2007
+Gender: Male
+Posts: 277
+Location: France
+Re: Isaac diagram analysis
+« Reply #24 on Jul 24, 2007, 10:55pm »
+8)
+ROTARY JUNCTION
+NOTES:
+- This node is constitued by a big black round with one single white symbol surronded by two "bar-code lines" (This black round is notched eight times, which marks the membership of this node to the octal system which governs the diagram), and after by two symbols-lines separated by four big "octal-symbols" delimited by the brackets.
+Then we have one 3/4  circular line various successive thicknesses, and  then an orbital line comprising  "bar-codes" line , a line of orbital symbols and the node "Suborbital Child Junction".
+-
+Total number of symbols:
+114
+divided in
+75
+"letters-symbols" and
+39
+"numbers and framing-symbols"
+- This node is related to Octal Switch with a large thick curve, and indirectly, by "Orbital Sub Child Junction" with "Diffuser" and "Heavy State Tri Switch" by two fine straight lines.
+- Rotary Junction, like "Compound Junction", "Octal Junction" and "Object Z" is a primary node, which is an essential and functional element of the diagram.
+It is very difficult to currently know its function exactly, but what is certain, it is that it should not interfere with the others nodes primary, with which it does not have any direct relation.
+«
+Last Edit:
+Jul 30, 2007, 4:28pm by
+elevenaugust
+»
+Link to Post
+-
+Back to Top
+Logged
+elevenaugust
+Goldstar Contributer Award
+member is
+online
+Total eclips
+Joined: May 2007
+Gender: Male
+Posts: 277
+Location: France
+Re: Isaac diagram analysis
+« Reply #25 on Jul 25, 2007, 2:55pm »
+9)
+COMPOUND JUNCTION
+«
+Last Edit:
+Jul 30, 2007, 4:32pm by
+elevenaugust
+»
+Link to Post
+-
+Back to Top
+Logged
+elevenaugust
+Goldstar Contributer Award
+member is
+online
+Total eclips
+Joined: May 2007
+Gender: Male
+Posts: 277
+Location: France
+Re: Isaac diagram analysis
+« Reply #26 on Jul 25, 2007, 8:56pm »
+NOTES:
+- this node is the largest of all the diagram. it consists of a black central round notched eight times (towards the interior and not towards outside as in �Junction Rotary drill�) decorated of two white central symbols and still of two other symbols smaller, different, and written in white lines of contours.
+There are also two lines of concentric symbols in this central round. and then we have one 4/5 circular line various successive thicknesses then a line of symbols, another circular line variable thickness and still another line of symbols. The whole is overcome by a line of �bar-codes�
+- The total number of symbol here is:
+249
+divided in
+184
+"letters-symbols" and
+65
+"numbers and framing-symbols"
+- Compound Junction is related by two fine straight lines with a node of tri node A-B and one child junction; a fine curved line with "Object Y", an increasing curved line with "Heavy State" and a a broad line curves decorated with a line of symbols with �Diffuser�
+- This node probably has a very important function, perhaps even most important of the diagram. For its application to the drone, it could be a question of the function �propulsion�, for example.
+Link to Post
+-
+Back to Top
+Logged
+elevenaugust
+Goldstar Contributer Award
+member is
+online
+Total eclips
+Joined: May 2007
+Gender: Male
+Posts: 277
+Location: France
+Re: Isaac diagram analysis
+« Reply #27 on Jul 25, 2007, 10:38pm »
+10)
+OCTAL JUNCTION
+NOTES:
+- This node is very different than other primary nodes like "Compound Junction" or "Rotary Junction". He, firstly, contains a central "Octal switch" in a black round, surrounded with three symbol-lines
+This core is surrounded by two double orbital ellipses containing lines of symbols and a simple orbital ellipse; three being equidistant medium.
+The whole is surrounded by an orbital line comprising two lines of symbols.
+-
+Total number of symbols:
+191
+, divided in
+120
+"letters-symbols" and
+71
+"numbers and framing symbols"
+- He's related to "Parent Junction" with a simple curved line.
+Left junction point external of two of the three orbital ellipses (one doubles, the other simple one) leave three straight lines forming the "Tri-node-A-B"
+- This node, which contains a �octal switch� in its center, is a primary node, which perhaps can, contrary to the others, activate itself.
+It would be then a functional system "auto-switches" this node, which contains a �octal switch� in its center, is a primary node, which perhaps can, contrary to the others, to activate itself.
+It would be then a functional system �automatic exchange�
+who uses or produces the function represented by �Tri-node-A-B�
+Note
+: The creators of the diagram �forgot� it seems, a symbol �bracket�
+«
+Last Edit:
+Jul 30, 2007, 4:39pm by
+elevenaugust
+»
+Link to Post
+-
+Back to Top
+Logged
+Dragonfire
+Moderator
+member is offline
+Deceptive Fence-sitter
+Joined: Apr 2006
+Posts: 2,339
+Location: Somewhere in time
+Re: Isaac diagram analysis
+« Reply #28 on Jul 25, 2007, 10:59pm »
+11August, Sorry I'm no good at drawing on these things, but look closely at your octal junction. The end bracket that is missing is also missing from intersecting line (to the left). Could it be that it "wraps" around the corner? So to speak, because there IS an end beginning/bracket there.
+«
+Last Edit:
+Jul 26, 2007, 1:07am by
+Dragonfire
+»
+Link to Post
+-
+Back to Top
+Logged
+Irritating the world, one person at a time.
+elevenaugust
+Goldstar Contributer Award
+member is
+online
+Total eclips
+Joined: May 2007
+Gender: Male
+Posts: 277
+Location: France
+Re: Isaac diagram analysis
+« Reply #29 on Jul 26, 2007, 6:21am »
+Hi DF, as you can see below, there's a pair of brackets here:
+You can also see it on the detail report of symbol-lines on my previous post
+Cheers
+Link to Post
+-
+Back to Top
+Logged
+«
+1
+Page 2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+»
+Forum Jump
+--------------------
+» Home
+--------------------
+» General
+--------------------
+- "Lunar Eclipse UFO" By: Jeromy Staggs
+- California Drone Images / CARET Documents.
+- The Core Story
+- "Show Time"? - Disclosure, Dan Smith
+- Dan Smith's Board
+- UFO/ Alien / Exobiology
+- O'Hare UFO sighting
+- SERPO
+--- SERPO INFORMATION - ARCHIVE
+- Seinu Disclosure
+- Project Camelot
+- Exopolitics
+- The Bonesian Universe
+- John Lear
+- Disclosure, ET, Spiritualism & Religion
+- UFO Flap of 'Fifty-Two / Beyond ALL doubt
+- PSI
+- Paranormal Discussion
+- ENCOUNTERS
+- Progressive Scepticism
+- Recommended watching / listening
+- Polls
+- General Forum discussion
+- General Board Rules Regarding Posting
+--------------------
+» Forum Member Blogs
+--------------------
+- Forum Member Blogs
+--------------------
+» OM Casts
+--------------------
+- OM Cast Information & Announcements
+- OM-Cast archives
+- OM Casts Main Discussion
+--------------------
+» Hosted Video of the moment
+--------------------
+- Current hosted video - Screen 1
+- Current hosted video - Screen 2
+- Current hosted video - Screen 3
+- Current hosted video - Screen 4
+--------------------
+»
+--------------------
+View my Guestmap
+Free Guestmaps by Bravenet.com
+Web
+lucianarchy.proboards21.com
+Click Here To Make This Board Ad-Free
+This Board Hosted For FREE By
+ProBoards
+Get Your Own
+Free Message Board
+!

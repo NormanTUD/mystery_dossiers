@@ -1,0 +1,611 @@
+Open Minds Forum - More EXIF anomalies
+UFO Alien Disclosure Serpo Seinu Disclosure The Open Minds Forum
+drone ufo, drone, saladfingers, CARET, Isaac X, droneufo, Chad, C2C drone
+UFO Drone - CGI Video
+Open Minds Forum
+« More EXIF anomalies »
+Welcome Guest.  Please
+Login
+or
+Register
+.
+Oct 18, 2007, 12:41pm
+[Home]
+[Help]
+[Search]
+[Calendar]
+[Login]
+[Register]
+Open Minds Forum
+::
+General
+::
+California Drone Images / CARET Documents.
+:: More EXIF anomalies
+«
+1
+2
+3
+4
+5
+6
+Page 7
+8
+»
+Author
+Topic: More EXIF anomalies (Read 2,411 times)
+ottoth
+Forum Peer-Group Member
+member is offline
+Interfering with the drone business since 2007
+Joined: Jul 2007
+Gender: Male
+Posts: 193
+Re: More EXIF anomalies
+« Reply #90 on Aug 28, 2007, 4:13pm »
+Aug 28, 2007, 1:07pm
+,
+ottoth
+wrote:
+...
+That leaves the second possibility in my mind.  The pictures may be self-inconsistent with respect to the parameters or they may allow us to compute the true size or position of the drones.  I checked the "lost archives of OMF" last night and there were heated discussions about the very first drones.  Someone here (Jake if I remember correctly) with solid photographic knowledge debunked one of them with depth-of-field, sensitivity and FNumber arguments.
+JTP has established that the motion blur in the Capitola pictures is fake.
+Why did they use motion blur?  For added realism/artistic effect.  But maybe also because they wanted to cover some manipulation.  See how I added motion blur on my fake UFO?  The reason is that the clouds in the background moved a little bit.  Of course I trimmed the edges but that wasn't satisfying enough.
+But then, camera motion induced blur on a picture taken in broad sunlight seems odd; you'd have to use a small aperture to be able to use a slow shutter speed.  But then would we have that much noise?  Leaving out these major picture parameters from the EXIF also makes arguments from knowledgeable photographers more difficult to judge by the laymen.  And that was their aim anyway.  I don't think they believed they could fool experts.  They just wanted to maximize the number of people believing in their hoax.
+I have also noticed the following thing while doing my hoax.  I did it exactly as I said.  I hanged the first difficult to recognize object in my house to a rope at the end of a broomstick.  Yes, I used an actual, genuine broomstick.  I then pictured the object with my humble Powershot A60 on a tripod against the sky.  I then removed the object and took another picture.  Then I blended the two by messing with the alpha channel of the first layer.
+Now as you can see there are clouds in the sky.  These annoying sharp-edged clouds keep moving all the time for some strange reason, and they move fast in fact.
+Hence the clouds on the second picture do not match the clouds on the first.  This means that not only I had to erase the rope and the broomstick, I had to go over the edges of the "UFO" too.  This is error-prone.  Hence it is very much preferable to have a static sky.
+Notice that on the pictures were we see the drone in its entirety, there are almost no clouds running behind the drone.  Also, the Big Basin pictures have a clear, white sky.
+How convenient.
+Also the UFO on my hoax is under the shadow of the surrounding buildings.  Had it been higher, it would be illuminated by the sun.
+Link to Post
+-
+Back to Top
+Logged
+10538
+Goldstar Contributer Award
+member is offline
+Searching for the truth ..... and fighting disinfo
+Joined: Feb 2007
+Gender: Male
+Posts: 920
+Location: California
+Re: More EXIF anomalies
+« Reply #91 on Aug 28, 2007, 6:02pm »
+Ottoth,
+You seemed to be jumping to some conclusions and twisting what some people have posted.
+Jtp never proved the motion blur of the Raj pics to be fake.  He only showed that Image Analyzer showed some weird results.  He drew no conclusions and still had many questions.  OTF showed that for Raj to manufacture the motion blur he would have had to write his own image enhancing software.  BTW, it was Jtp who thought your theories on models hanging from wires were bogus.
+You also bring up Jake Reason and you claim he proved there were depth of field anomalies with the Chad drone.  If you go back and read the actual posts you will see that Jake never did come to a conclusion.  He did say he he thought the pics were fake but never proved why.  In his analysis he made many assumptions but did not know what kind of camera Chad used or what lense or even what aperture setting.
+Link to Post
+-
+Back to Top
+Logged
+Fire on High
+ottoth
+Forum Peer-Group Member
+member is offline
+Interfering with the drone business since 2007
+Joined: Jul 2007
+Gender: Male
+Posts: 193
+Re: More EXIF anomalies
+« Reply #92 on Aug 28, 2007, 6:34pm »
+Aug 28, 2007, 6:02pm
+,
+10538
+wrote:
+Ottoth,
+You seemed to be jumping to some conclusions and twisting what some people have posted.
+I don't jump to conclusions.  Conclusions jump to your face like the bug in Alien with all that mountain of evidence.  I was just screaming about the alien!
+Quote:
+Jtp never proved the motion blur of the Raj pics to be fake.  He only showed that Image Analyzer showed some weird results.
+Yeah, weird.  Like in: the blur comes after the noise - but not with a camera.  Hence fake.
+Quote:
+He drew no conclusions and still had many questions.
+JTP, were you cautious or did you just want to avoid getting flamed by 10358 for stating an opinion?  Whats the point anyway?  He presented lots of data showing that the pictures were messed with.
+Quote:
+OTF showed that for Raj to manufacture the motion blur he would have had to write his own image enhancing software.
+Really?  How did he show that?  What I remember is that Ottoth said that the motion blur produced by a 3D modeler was likely to show harmonics, which are lacking in some pictures.  But a gaussian motion blur won't show harmonics, and you have that in Photoshop.
+Quote:
+BTW, it was Jtp who thought your theories on models hanging from wires were bogus.
+He may have been right for the fishing lines, because ordinary rope will do just fine with a layer of Photoshopping, see my other hoax.  See any wires there?  Nope.
+Quote:
+You also bring up Jake Reason and you claim he proved there were depth of field anomalies with the Chad drone.  If you go back and read the actual posts you will see that Jake never did come to a conclusion.  He did say he he thought the pics were fake but never proved why.
+Well I read those posts yesterday and he made a pretty convincing case.  Of course people get tired of repeating the same arguments when persons like you JUST DONT WANT TO GET IT.
+Quote:
+In his analysis he made many assumptions but did not know what kind of camera Chad used or what lense or even what aperture setting.
+Heh heh, seems like 10358 has attended some sophism classes.
+Of course Jake made many assumptions.  He was analyzing the pictures.
+That's what you do when you analyze something.  You make assumptions.  The trick, 10358, is that you can make assumptions that are mutually exclusive.
+For each such assumption, you try to see what would happen.  Then you can combine these consequences based on the probabilities of the initial assumptions.
+So Jake did not know what parameters were used for the pictures.  So he explored the possibilities, and found the picture to be inconsistent.  In other words, whatever reasonable combination of aperture and focal length was assumed, the picture could not show what they wanted us to see, namely a big floating drone.
+Funny that those same parameters are missing from the Capitola pictures, isn't it?
+«
+Last Edit:
+Aug 28, 2007, 6:35pm by
+ottoth
+»
+Link to Post
+-
+Back to Top
+Logged
+elevenaugust
+Goldstar Contributer Award
+member is offline
+Total eclips
+Joined: May 2007
+Gender: Male
+Posts: 277
+Location: France
+Re: More EXIF anomalies
+« Reply #93 on Aug 28, 2007, 9:54pm »
+There are some questions without answers
+Quote:
+The Capitola image is the second from the left, and rest of the images come from confirmed Minolta DiMAGE X cameras, but not necessarily different cameras (they come from different images though).
+The test should relate to various types of Minolta camera, including old models, as that which Raj affirms to have borrowed from his parents-in-law (
+7 years old
+).
+Otthot: (a precision)
+Quote:
+I have downloaded 20 Minolta DiMAGE X pictures from Flickr. I took care to download the highest resolution available (original size). The URLS are in one of my previous posts. They ALL have Exif data and the fields I talk about.
+Don't you use the auto-resize feature in Flickr Uploadr?
+Otthot:
+Quote:
+The only way out of this would be to find that Photoshop CS2 doesn't update the Software: Exif field AND a legitimate reason explaining why those FNumber and Focal-length are missing and why those other attributes are the way they are (Exif version, etc.). So anyone with CS2 on Windows is welcome to play with some Minolta Pictures and try to make those fields disappear while leaving the others intact...
+Is anyone try to do this test?
+Jtp:
+Quote:
+Raj's photos were taken with a better camera, perhaps a digital SLR, and then downsized to match the resolution of a Minolta DiMAGE X. That would mean that the EXIF data present in the images is false.
+Is this assumption always available?
+Jtp:
+Quote:
+It has been mentioned that Raj's flickr account was broken into after he published the photographs. This leaves room for the possibility that someone other than Raj has tampered with the EXIF data.If this were true, it might be possible that the original pictures were taken with a Konica Minolta DiMAGE X50 or X60 and then downscaled to 1600x1200. That would explain why LMH refers to the camera as Konica Minolta instead of just Minolta, as it was branded until the model X50.
+Is also this assumption always available?
+Jtp:
+Quote:
+The motion blur in Raj's PICT0013 and PICT0017 as well as in Stephen's bigbasin2.jpg is indeed artificial and computer-generated...
+5) ...therefore the image noise is also computer-generated.
+Is there any other artefact that could produce this "artificial" motion blur?
+Why only on these pics?
+Quote:
+Shouldn't the two series of images compared with same motions blur and the same flaws (BB and Capitola) correspond perfectly to conclude that they come from the same source?
+Quote:
+It looks like that a portion of the image noise is blurred as well (perhaps the noise that was present in the original picture), but this wouldn't happen unless the motion blur was artificial.
+Quote:
+If you compare the blurred and non-blurred pictures, you can see that there are streaks in the image noise in the blurred pictures that point to the same direction as the motion blur
+It's not obviously! How can you see the difference between streaks and motion blur in these images?
+Quote:
+These streaks are not caused by clouds, because they are smaller and sharper than any features on the clouds and some of them are also darker than the sky.
+Quote:
+there are obviously lots of tiny insects/spores/molecules/fairy dust/whatever zooming around in those images -- that's what causes the streaks. When the camera is held still they blend to the image noise, but shaking the camera makes them stand out
+Therefore, of which streaks it acts?
+Finally, the comparison does not seem to me conclusive.
+Otthots histogram study
+Quote:
+This strongly suggests that the Capitola pictures were not
+produced by taking the pictures using a Minolta DiMAGE X and saving them from Photoshop
+Quote:
+I believe I said "they seem to be from different cameras". The histograms look different. However, the histogram is not a function of the camera, it's a function of the picture. If the picture has been Photoshopped it will likely change the histograms
+Therefore, this histogram study can't be conclusive, since Photoshop modifies the data. (moreover, you contradict yourself)
+Quote:
+Actually, ottoth did a small favor when he posted his "UFO over Montmartre". In the first version of the image he forgot to replace the EXIF thumbnail image -- an easy omission to make if one is not careful enough
+that shows well that everyone can make errors and that it is not obligatorily necessary to speak about cheating or trickery when data miss. Everyone is not inevitably dishonest person. Raj or its entourage perhaps inopportunely removed the data EXIF by a hazardous handling (realignment or improvement with photoshop....) and involuntary. Then someone else, dishonest person, in a later stage, could handle the data again...
+I find that the hackage Flickr account is, on this subject, more than doubtful...
+I repeat it: we do not know exactly the way which these photographs borrowed before arriving on the Flickr account.
+this speculation is confirmed by Jtp:
+Quote:
+Thus, either the EXIF thumbnails were replaced after saving the images in Photoshop, or the Capitola images weren't created in Photoshop to begin with. According to my tests, flickr doesn't alter the thumbnail image in any way, so the possible replacement of the EXIF thumbnails must have happened before the images were posted to flickr
+Quote:
+The following is pure speculation, but wouldn't a person knowledgeable enough to replace the EXIF thumbnail be competent and careful enough not to accidentally remove crucial EXIF data such as "Focal length", "F-Number" and "Exposure Time" -- unless this was a deliberate decision?.
+If the camera used at the beginning is not Minolta, but a Canon for example and that data EXIF (Canon) was accidentally removed by Raj or its family, this question does not arise any more.
+The question would be rather: who replaced false data EXIF and why?
+Quote:
+An Exif tool that regenerates thumbnails has therefore been applied after.
+OK
+Link to Post
+-
+Back to Top
+Logged
+ottoth
+Forum Peer-Group Member
+member is offline
+Interfering with the drone business since 2007
+Joined: Jul 2007
+Gender: Male
+Posts: 193
+Re: More EXIF anomalies
+« Reply #94 on Aug 28, 2007, 10:12pm »
+Quote:
+Otthots histogram study
+[quote]
+I believe I said "they seem to be from different cameras". The histograms look different. However, the histogram is not a function of the camera, it's a function of the picture. If the picture has been Photoshopped it will likely change the histograms
+Therefore, this histogram study can't be conclusive, since Photoshop modifies the data. (moreover, you contradict yourself)
+The effect of loading and saving from Photoshop is included in the study, since I re-saved each picture with all the available (10 or 12) Photoshop quality settings.  This is why the graph is so big.  As expected, lower quality settings trim higher frequencies.
+Photoshopping is different from innocuously loading and saving from Photoshop.  Photoshopping is manipulation of pictures including things such as compositing different pictures.  If you do unspecified things in Photoshop, the histogram will be unspecified.
+By looking at the graph I have found that pictures from the same camera have similar histograms.
+The Capitola histogram is very different from legitimate Minolta Dimage X histograms and Big Basin histograms.
+Hence it's very probably not a Minolta DiMAGE X picture and not a Rebel XT picture if we assume Big Basin ones have been taken with that.  In fact the histogram looks funny : it has strange high-frequency components not present in other pictures.  I think that is simply the synthetic noise that was added afterwards, corroborating JTP's findings.
+Link to Post
+-
+Back to Top
+Logged
+astrodicted
+Senior Member
+member is offline
+Joined: May 2007
+Posts: 114
+Re: More EXIF anomalies
+« Reply #95 on Aug 29, 2007, 8:40am »
+Aug 28, 2007, 3:56pm
+,
+10538
+wrote:
+Aug 28, 2007, 10:33am
+,
+astrodicted
+wrote:
+Just stay openminded for a good discussion with arguments and filter all the "die hard" drone believers bs out.
+Hmmm.  Stay open minded but filter out the believers?  Don't you think that's a little contradictory?
+Maybe it's the new so called "selective open mindedness".
+Open mindedness is a 2way street and not a dead end.So if some1 wants to stay objective he has to forget/filter all the biased crap(hoax or real).Better now?
+Link to Post
+-
+Back to Top
+Logged
+English?I tried..
+Ignorance isnt bliss,its a problem
+Kris
+Member of Valued Recognition
+member is offline
+:� P
+Joined: May 2007
+Gender: Male
+Posts: 629
+Location: UK
+Re: More EXIF anomalies
+« Reply #96 on Aug 29, 2007, 11:20am »
+Being realistic... how many man hours would you say it would take to create the drones (Raj and chads), and the BB drone? With all the levels of detail. Small fiddly parts. Sourcing the parts, attaching the parts to be so precise (Check the angles).
+Adding all of the stickers for the text, or painting all of the text...
+Also include the time taken to design it, as to create one of these models would require pre planning (if it was a real world model).
+I personally think it is a vast job, and would still take a team of dedicated model makers several weeks (per drone). If not longer. I just don't see the point of going down the model making route.
+edit: Also creating all of the language letters, stickers, designs, getting them printed, applying them precisely. etc
+I'd also add, that to create the parts for the drones, they would have to be created in a computer first, and then printed out using a 3D printer. I say this, because non of the parts are familiar in any way, and many are used repetitively over and over requiring multiple production. So if they had to do this anyway, then why wouldn't they just use the computer model?
+As real as the Raj images look, you have to remember that they are stills. A raw image out of a 3D app won't sit perfectly in a photo. But once it has been worked up in photoshop, and a good amount of time spent blending it in, you wouldn't know. I'm not saying, that's it, ...they are CG, just that it makes more sense for them to be CG if it is a hoax. I don't understand why you are so obsessed about it being a real model. It just defies logic somehow.
+«
+Last Edit:
+Aug 29, 2007, 11:41am by
+Kris
+»
+Link to Post
+-
+Back to Top
+Logged
+The Drone music video is available at last! Make sure you have Divx installed, from
+www.divx.com
+, and then download the video here>>>
+http://www.divshare.com/download/2148905-d71
+and enjoy! Alternative hi-res download here>>>>
+http://stage6.divx.com/user/hazuka/video/1689213/Drone---Strange-Craft-Music-Video
+elevenaugust
+Goldstar Contributer Award
+member is offline
+Total eclips
+Joined: May 2007
+Gender: Male
+Posts: 277
+Location: France
+Re: More EXIF anomalies
+« Reply #97 on Aug 29, 2007, 11:24am »
+Aug 29, 2007, 11:20am
+,
+Kris
+wrote:
+Being realistic... how many man hours would you say it would take to create the drones (Raj and chads), and the BB drone? With all the levels of detail. Small fiddley parts. Sourcing the parts, attaching the parts to be so precise (Check the angles).
+Adding all of the stickers for the text, or painting all of the text...
+Also include the time taken to design it, as to create one of these models would require pre planning (if it was a real world model).
+I personally think it is a vast job, and would still take a team of dedicated model makers several weeks (per drone). If not longer. I just don't see the point of going down the model making route.
+100% Agreed
+Link to Post
+-
+Back to Top
+Logged
+ottoth
+Forum Peer-Group Member
+member is offline
+Interfering with the drone business since 2007
+Joined: Jul 2007
+Gender: Male
+Posts: 193
+Re: More EXIF anomalies
+« Reply #98 on Aug 29, 2007, 12:16pm »
+Aug 29, 2007, 11:20am
+,
+Kris
+wrote:
+Being realistic... how many man hours would you say it would take to create the drones (Raj and chads), and the BB drone? With all the levels of detail. Small fiddly parts. Sourcing the parts, attaching the parts to be so precise (Check the angles).
+Adding all of the stickers for the text, or painting all of the text...
+Also include the time taken to design it, as to create one of these models would require pre planning (if it was a real world model).
+I personally think it is a vast job, and would still take a team of dedicated model makers several weeks (per drone). If not longer. I just don't see the point of going down the model making route.
+edit: Also creating all of the language letters, stickers, designs, getting them printed, applying them precisely. etc
+I'd also add, that to create the parts for the drones, they would have to be created in a computer first, and then printed out using a 3D printer. I say this, because non of the parts are familiar in any way, and many are used repetitively over and over requiring multiple production. So if they had to do this anyway, then why wouldn't they just use the computer model?
+Quote:
+As real as the Raj images look, you have to remember that they are stills. A raw image out of a 3D app won't sit perfectly in a photo. But once it has been worked up in photoshop, and a good amount of time spent blending it in, you wouldn't know. I'm not saying, that's it, ...they are CG, just that it makes more sense for them to be CG if it is a hoax. I don't understand why you are so obsessed about it being a real model. It just defies logic somehow.
+Look, I'm not obsessed with it being a model.  I think Capitola & Big Basin are models.  Not sure about the other drone pictures.  You are right on the
+anti-grav generator and I-beams I think, those could likely be CG.  As they are in black and white, we can't expect to see any chromatic aberration.
+But you never know..
+Why do I think they are models?  Five reasons.
+1) Because one of the arms is broken.  Don't say that it's retractable.  It's not symmetric.  And if I took the time to make a retractable drone, I would sure as hell show it retracting.
+2) Because the inventory picture shows interaction between the drones and the wires (which bend precisely under the craft.)
+3) Because the Big Basin drone swings like its on the end of a rope.
+4) Because it is more difficult to correctly match perspective, illumination, etc. than erase a rope.
+5) Because the objects show various kinds of photographic distortions.
+How do you fit that with CG?
+Now you say that would be very long to make.  This might be true if they made it from scratch, especially for the Big Basin one.  But how do you know they didn't assemble existing parts?
+Anyway, they obviously spent time on the Isaac document or on the drones.  Why couldn't they have some model-making skills?  Why in this computer age can't we imagine that someone could spend hours or days assembling a detailed object?  It certainly can be very satisfying work.
+I don't know how they did the model, the fact is that they did.
+Link to Post
+-
+Back to Top
+Logged
+ottoth
+Forum Peer-Group Member
+member is offline
+Interfering with the drone business since 2007
+Joined: Jul 2007
+Gender: Male
+Posts: 193
+Re: More EXIF anomalies
+« Reply #99 on Aug 29, 2007, 12:31pm »
+Another thing.
+The first drone was a crappy photoshop job.
+The next ones were black silhouettes on very low-quality JPEGs.
+Then we got one allegedly taken with a cell phone camera...  but they forgot the mouse pointer in the trees.
+Then we got one that looked too smooth and too well-rendered with depth of field anomalies.  Jake debunked it.
+Then we get Capitola where they tried to mess with the Exif but failed miserably.
+Next we have Big Basin which has no Exif and shows no tampering...  except that the sky is full white, making it awful easy to erase
+any traces.  Also one arm is broken.  I guess for this one they suspended it with no or minimal Photoshopping.  They learned their lesson
+and stripped all metadata.
+As you can see these dudes are persistent and are getting better and better.  At least they learn from their mistakes.
+They are following the forums and their next pictures will take into account all our criticisms.
+That's why it's wise to not give them too many clues.  I hold some tricks to myself for future debunking.
+Their persistence shows that they are motivated.
+Usually such hoaxes serve to sell things like books and videos to the gullible.
+You can make a decent amount of money with a good hoax.  I'd guess at least $25k.  That'll cover your costs.  Not counting the fun of making it all.
+Reading amusing comments on UFO boards about your hoax could get you going for a few weeks but I think anyone would get bored after two months.
+As they have not talked yet, I guess they are in the money making business.
+They are either signing contracts for books and merchandise, or touring Hollywood producers with their proof-of-concept material.
+I would like as much as anyone here to see a close-up detailed picture of a real alien craft.  But we haven't had that chance, yet.
+Now for the innocent bystanders who want to continue to pretend the drones are real anyway, it's all fine.  You can have imaginary friends, or enemies.  Lots of people do.
+Link to Post
+-
+Back to Top
+Logged
+Kris
+Member of Valued Recognition
+member is offline
+:� P
+Joined: May 2007
+Gender: Male
+Posts: 629
+Location: UK
+Re: More EXIF anomalies
+« Reply #100 on Aug 29, 2007, 12:40pm »
+But we only have a single Hi res BB image. That is not enough evidence to say without doubt that the drone is 'broke'. Just because onr of the struts don't connect to the top ring, doesn't mean to say that this isn't the case for all of the struts. We simply can't see.
+The wires as you call them, are not proven to be wires. They don't actually look like wires. I think it is far more likely to be a mark on the page, or a crease, that just happens to be folded at that particular point on the page. It is not conclusive in any way.
+Actually, I think you are wrong about "Because it is more difficult to correctly match perspective, illumination, etc. than erase a rope".
+That is very easy to say, but come on.. it isn't just 'hanging  amodel from a rope'! It is creating an incredibly complex and delicate model and then hanging it from a rope/wire/etc. All to gain a minute amount of real world lighting and perspective?
+Can you prove the perspective of the BB drone is completely correct? How do you know it is? As for the illumination, again, how do you know that it is correct? It might look correct, but without having your own drone to hang above that precise location, and taking a photo using the same camera, you just can't say how the surfaces would reflect light.
+What are the photographic distortions that can't be recreated?
+Also, I don't think the appearance of banking or pitch are any indication of proof that this is how it was done. It could equally relate to the centre of gravity point on a 3d model. There are any number of reasons.
+Again, not saying it is CG (although my opinion stands), but I just cannot buy the model theory. It is overly complex in every way.
+What do they possibly gain by doing this in the most complex way possible?
+If they would create an anti grav device in CG, as you say you agree with (to some extent), then why not the drones? It clearly shows a high level of proficiency with a 3D package.
+Anyways, there you go. I don't want to attack you, and I'm not trying to be nasty. I just have to air my views, as it seems a crazy way of doing it. Also, if they went to that much trouble to make a model, and make it real.. they would not add motion blur on afterwards!!! They wouldn't do anything to it at all. Why take the risk of being found out? They'd send in the raw photos, with clean exif data, untouched, absolute proof.
+Link to Post
+-
+Back to Top
+Logged
+The Drone music video is available at last! Make sure you have Divx installed, from
+www.divx.com
+, and then download the video here>>>
+http://www.divshare.com/download/2148905-d71
+and enjoy! Alternative hi-res download here>>>>
+http://stage6.divx.com/user/hazuka/video/1689213/Drone---Strange-Craft-Music-Video
+elevenaugust
+Goldstar Contributer Award
+member is offline
+Total eclips
+Joined: May 2007
+Gender: Male
+Posts: 277
+Location: France
+Re: More EXIF anomalies
+« Reply #101 on Aug 29, 2007, 12:51pm »
+Aug 29, 2007, 12:16pm
+,
+ottoth
+wrote:
+1) Because one of the arms is broken.  Don't say that it's retractable.  It's not symmetric.  And if I took the time to make a retractable drone, I would sure as hell show it retracting.
+Quoting SF: (20 Aug)
+Quote:
+This picture could be misleading. That stem might actually represent all of those up beams in that non of them connect with the top ring. It just so happens that this shot shows that particular one. You can't say for sure that this isn't the case. We need more high res scans to determine that.
+Link to Post
+-
+Back to Top
+Logged
+ottoth
+Forum Peer-Group Member
+member is offline
+Interfering with the drone business since 2007
+Joined: Jul 2007
+Gender: Male
+Posts: 193
+Re: More EXIF anomalies
+« Reply #102 on Aug 29, 2007, 1:38pm »
+Aug 29, 2007, 12:40pm
+,
+Kris
+wrote:
+But we only have a single Hi res BB image. That is not enough evidence to say without doubt that the drone is 'broke'. Just because onr of the struts don't connect to the top ring, doesn't mean to say that this isn't the case for all of the struts. We simply can't see.
+I don't have much more to say on this arm thing besides stating my opinion.
+Quote:
+The wires as you call them, are not proven to be wires. They don't actually look like wires. I think it is far more likely to be a mark on the page, or a crease, that just happens to be folded at that particular point on the page. It is not conclusive in any way.
+Please carefully trace the lines in Illustrator or something.  You will see that they are not straight.  They bend two times each, always under the craft.  They don't bend elsewhere.  Am I making this up?
+Quote:
+Actually, I think you are wrong about "Because it is more difficult to correctly match perspective, illumination, etc. than erase a rope".
+That is very easy to say, but come on.. it isn't just 'hanging  amodel from a rope'! It is creating an incredibly complex and delicate model and then hanging it from a rope/wire/etc. All to gain a minute amount of real world lighting and perspective?
+The path you will take depends on your abilities.  If you want to climb a hill,
+you may take a short but steep path if you feel athletic, or a long and flatter
+path if you are 90 years old.  It remains that it is easy for everyone to erase
+a rope.  I think you should spend some time seeing what amateur model builders
+can do.
+Quote:
+Can you prove the perspective of the BB drone is completely correct? How do you know it is? As for the illumination, again, how do you know that it is correct? It might look correct, but without having your own drone to hang above that precise location, and taking a photo using the same camera, you just can't say how the surfaces would reflect light.
+No I can't, that should be checked.  Ordered some books.
+Quote:
+What are the photographic distortions that can't be recreated?
+I'm afraid I can't let you know this, Dave.
+Just kidding.  Different amounts of blur on R, G and B channels, for instance.  Know any software that can do this?  Or do you think this was post-processed
+by hand?
+Quote:
+Also, I don't think the appearance of banking or pitch are any indication of proof that this is how it was done. It could equally relate to the centre of gravity point on a 3d model. There are any number of reasons.
+Agreed banking alone doesn't say much, but I believe I have shown that it was swinging.  Not that you can't do that in CG but you would have to do it on purpose, only to have the motion obfuscated by the different angles the pictures were shot at.
+Quote:
+Again, not saying it is CG (although my opinion stands), but I just cannot buy the model theory. It is overly complex in every way.
+As I said, the complexity is the only valid argument, for CG and for the reality of the affair.  In fact, if you have proof that it's CG it's very welcome;
+again I'm not obsessed with the model explanation but it makes sense for me.
+Quote:
+What do they possibly gain by doing this in the most complex way possible?
+Quote:
+If they would create an anti grav device in CG, as you say you agree with (to some extent), then why not the drones? It clearly shows a high level of proficiency with a 3D package.
+Yep but that came after Big Basin, didn't it?  Maybe someone joined, or their torrent finished downloading
+Quote:
+Anyways, there you go. I don't want to attack you, and I'm not trying to be nasty. I just have to air my views, as it seems a crazy way of doing it.
+It's fine, I appreciate discussing with you.
+Quote:
+Also, if they went to that much trouble to make a model, and make it real.. they would not add motion blur on afterwards!!! They wouldn't do anything to it at all. Why take the risk of being found out? They'd send in the raw photos, with clean exif data, untouched, absolute proof.
+Their technique got better from Capitola to Big Basin.  I think they erased some artifacts in both sets.
+When I did my hoax thing, I noticed the motion of the clouds was creating problems.  It is much easier with a uniform sky.  That way you only have to touch the alpha channel of
+the top layer (the picture with the drone).
+So maybe they added the motion blur in Capitola because the clouds moved and they didn't trust their airbrush job that much.
+Agreed they could have left out the picture but then no one is perfectly rational.
+Link to Post
+-
+Back to Top
+Logged
+Kris
+Member of Valued Recognition
+member is offline
+:� P
+Joined: May 2007
+Gender: Male
+Posts: 629
+Location: UK
+Re: More EXIF anomalies
+« Reply #103 on Aug 29, 2007, 2:02pm »
+Just on the wire thing... I thought I'd take a closer look. You'll have to compare this to your larger version of the image, this is just a guide...
+But I only find one place where the line deviates from its path (in the red circle.. the red line. All of the others are straight. They also dont stop at the ring, and follow straight through.
+There are also other lines on the image that are no where near the rings. I think it would be a far more realistic conclusion, that these marks are not bends in the paper (as they don't go through the rings) but simply marks on the concrete where something has been dragged.
+I mean, if it was suspension wires, then that would be a pretty dumb mistake to make, and after all that effort involved in building the drone models (weeks of work) then why would they leave them in for every one to see?
+These lines have to be scrape marks on the concrete slabs. Like if you use a stone to draw a picture on a slab in your garden. Is that not a more realistic view?
+Link to Post
+-
+Back to Top
+Logged
+The Drone music video is available at last! Make sure you have Divx installed, from
+www.divx.com
+, and then download the video here>>>
+http://www.divshare.com/download/2148905-d71
+and enjoy! Alternative hi-res download here>>>>
+http://stage6.divx.com/user/hazuka/video/1689213/Drone---Strange-Craft-Music-Video
+elevenaugust
+Goldstar Contributer Award
+member is offline
+Total eclips
+Joined: May 2007
+Gender: Male
+Posts: 277
+Location: France
+Re: More EXIF anomalies
+« Reply #104 on Aug 29, 2007, 4:54pm »
+@SF
+And what do you think about tire-tracks on the right corner??
+«
+Last Edit:
+Aug 29, 2007, 4:54pm by
+elevenaugust
+»
+Link to Post
+-
+Back to Top
+Logged
+«
+1
+2
+3
+4
+5
+6
+Page 7
+8
+»
+Forum Jump
+--------------------
+» Home
+--------------------
+» General
+--------------------
+- "Lunar Eclipse UFO" By: Jeromy Staggs
+- California Drone Images / CARET Documents.
+- The Core Story
+- "Show Time"? - Disclosure, Dan Smith
+- Dan Smith's Board
+- UFO/ Alien / Exobiology
+- O'Hare UFO sighting
+- SERPO
+--- SERPO INFORMATION - ARCHIVE
+- Seinu Disclosure
+- Project Camelot
+- Exopolitics
+- The Bonesian Universe
+- John Lear
+- Disclosure, ET, Spiritualism & Religion
+- UFO Flap of 'Fifty-Two / Beyond ALL doubt
+- PSI
+- Paranormal Discussion
+- ENCOUNTERS
+- Progressive Scepticism
+- Recommended watching / listening
+- Polls
+- General Forum discussion
+- General Board Rules Regarding Posting
+--------------------
+» Forum Member Blogs
+--------------------
+- Forum Member Blogs
+--------------------
+» OM Casts
+--------------------
+- OM Cast Information & Announcements
+- OM-Cast archives
+- OM Casts Main Discussion
+--------------------
+» Hosted Video of the moment
+--------------------
+- Current hosted video - Screen 1
+- Current hosted video - Screen 2
+- Current hosted video - Screen 3
+- Current hosted video - Screen 4
+--------------------
+»
+--------------------
+View my Guestmap
+Free Guestmaps by Bravenet.com
+Web
+lucianarchy.proboards21.com
+Click Here To Make This Board Ad-Free
+This Board Hosted For FREE By
+ProBoards
+Get Your Own
+Free Message Board
+!

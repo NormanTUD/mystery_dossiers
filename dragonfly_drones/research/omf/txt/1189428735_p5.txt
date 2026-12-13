@@ -1,0 +1,274 @@
+Open Minds Forum - Detecting differences between photographs and CGIs
+UFO Alien Disclosure Serpo Seinu Disclosure The Open Minds Forum
+drone ufo, drone, saladfingers, CARET, Isaac X, droneufo, Chad, C2C drone
+UFO Drone - CGI Video
+Open Minds Forum
+« Detecting differences between photographs and CGIs »
+Welcome Guest.  Please
+Login
+or
+Register
+.
+Oct 18, 2007, 12:38pm
+[Home]
+[Help]
+[Search]
+[Calendar]
+[Login]
+[Register]
+Open Minds Forum
+::
+General
+::
+California Drone Images / CARET Documents.
+:: Detecting differences between photographs and CGIs
+«
+1
+2
+3
+4
+Page 5
+Author
+Topic: Detecting differences between photographs and CGIs (Read 2,366 times)
+peejaybee
+Full Member
+member is offline
+"Where you goin', city boy?"
+Joined: May 2007
+Gender: Male
+Posts: 90
+Location: McHenry, IL
+Re: Detecting differences between photographs and
+« Reply #60 on Oct 8, 2007, 4:51am »
+Oct 7, 2007, 7:29pm
+,
+sergetinland
+wrote:
+Hi,
+You know this software of analysis of image?
+Conclusion of the week dedicated to the computer security, Las Vegas: Black Hat and Defcon 2k7.
+Discovered marvellous world of the image with a presentation of Doctor Neal Krawetz. This researcher created a software which makes it possible to determine whether a digital image were modified, edulcorated or having sudden “pirate” additions. In its presentation carried out in Black Hat (82 pages) it showed how certain images had been modified and how it was possible to discover it via its analysis.
+HERE:
+http://www.zataz.com/images/images_news/news/111333350446b79773eb9fb.txt
+Best Regards,
+Serge
+I've been in contact with Dr. Krawetz.  While he categorically refuses to analyze UFO photos, he has given me some pointers.
+The results have been inconclusive -- so far, I find that I cannot detect known alterations in images with this technique, and in my application of it, it produces many false positives.
+For example, I pasted a drone into a photo of my own backyard.  It turned out that the drone, the trees, and any other object of interest, showed the high error rates Dr. Krawetz associates with alterations, even though the only change was adding the drone.
+I would like to revisit this technique some other time, but for now, I haven't got the time.
+Link to Post
+-
+Back to Top
+Logged
+elevenaugust
+Goldstar Contributer Award
+member is
+online
+Total eclips
+Joined: May 2007
+Gender: Male
+Posts: 277
+Location: France
+Re: Detecting differences between photographs and
+« Reply #61 on Oct 9, 2007, 10:53am »
+Here's the results that I found with my code about the "Richness "U" of the palette colors" for CGIs
+The mean of "U"is
+0.0188 for the CGI
+0.0320 for the photos
+That's give us a mean for the photos >58.75%, much larger than the proportion given by the researchers (photos>25% than CGIs).
+The values goes from
+0.0545 to 0.0057 for the CGI
+0.0715 to 0.0110 for the photos
+But this little study is obviously not conclusive, we have to train the system with 1000 photos and 1000 CGIs, like the researchers does.
+It would be interesting too to make a test with some photocompositions
+Link to Post
+-
+Back to Top
+Logged
+stevenz
+Full Member
+member is offline
+Joined: Aug 2007
+Posts: 26
+Location: Washington DC
+Re: Detecting differences between photographs and
+« Reply #62 on Oct 9, 2007, 9:34pm »
+Oct 6, 2007, 3:32am
+,
+45letters
+wrote:
+found another site that seems to have some to their own conclusion about this being CGI... its a poor analysis, IMHO, since the second example very clearly is a stock photo that would come from a much better camera.
+http://www.theblackvault.com/ftopict-63939.html
+and if the pixelation is is describing raises any alarm. i can show how i get that type of pixelation on my own 1.2mpx camera froma a raw unedit. in fact, that kind of showed me it *wasnt* a hoax. lol
+they also have their own wiki site on the drone topic..
+http://www.theblackvault.com/wiki/index.php/Location_Unknown_%28April_2007%29
+What's funny about this analysis is that the trees in the background also look like "cut and pasted", but they seem didn't notice.
+So, the right conclusion on their part should be:
+there was a picture of a sky, and then hoaxers pasted drone along with background forest into it. lol
+«
+Last Edit:
+Oct 9, 2007, 9:35pm by
+stevenz
+»
+Link to Post
+-
+Back to Top
+Logged
+elevenaugust
+Goldstar Contributer Award
+member is
+online
+Total eclips
+Joined: May 2007
+Gender: Male
+Posts: 277
+Location: France
+Re: Detecting differences between photographs and
+« Reply #63 on Oct 10, 2007, 8:06pm »
+Here's the results that I found with my code about the "Richness "U" of the palette colors" for the Drones pics
+The mean of "U"is
+0.0188 for the CGI
+0.0320 for the photos
+0.0067 for the drones
+The values goes from
+0.0545 to 0.0057 for the CGI
+0.0715 to 0.0110 for the photos
+0.0312 to 0.0010 for the drones (0.0312 for the Chad's cellphone)
+In general and by comparing them to the others 32 images of the others groups, we can say that
+the richness of the color palette for the drone's pics is very poor.
+Still inconclusive yet....
+Waiting for the others results...
+Link to Post
+-
+Back to Top
+Logged
+elevenaugust
+Goldstar Contributer Award
+member is
+online
+Total eclips
+Joined: May 2007
+Gender: Male
+Posts: 277
+Location: France
+Re: Detecting differences between photographs and
+« Reply #64 on Yesterday at 4:55pm »
+Here the result's for the feature "Saturation"
+For memory
+:
+"
+Photographs contain more unsaturated pixels than CGI. We quantify pixel saturation with the ratio between the number of saturated pixels and the number of unsaturated pixels in a saturation histogram. The number of saturated and unsaturated pixels is obtained by counting the highest bin and the lowest bin in the histogram
+"
+That mean that for (a same number of saturated pixels) the more there are unsaturated pixels, the lower the index �S� is, and the more likely the images are to be photographs.
+- Group "
+photos
+"
+NOTE
+:
+Two of these images do not contain any unsaturated pixel at the lowest  bin, which obliges to me to present the results on 30 images (division by 0 being impossible).
+- Group "
+CGI
+"
+NOTE
+:
+Four of these images do not contain any unsaturated pixel at the lowest  bin, which obliges to me to present the results on 28 images (division by 0 being impossible).
+- Group "
+Drones
+"
+NOTES
+- The images of the drones are, as a whole,  poor in the unsaturated pixels, richest being the photographs of Stephen and to a lesser extent those of Lake Tahoe.
+- However, the results by �witness� are very disparate and different. As follows:
+- The images of Ty are strongly saturated
+- The artifacts of Isaac present an index �S� very high, that is to say a strong saturation and a low non-saturation.
+- The photographs of Raj are almost not exploitable, because they do not present any unsaturated pixel and very few unsaturated pixels.
+- The photographs of Chad are very unequal in saturation (from 0 to 5893).
+The mean of "S" is
+1.962
+for photos
+58.989
+for CGI
+482.89
+for drones
+Values goes from
+0.0008 to 34.81
+for photos
+0 to 800.5
+for CGI
+0 to 5893.54
+for drones
+The results goes in the same direction as the preceding feature �richness of the palette�: there is a perceptible difference in index between the images of the drones, the �real� photographs and CGIs.
+They seem to show that the images of drones are closer to the CGI than photographs.
+These results are, as I already announced, to confirm by the checking of the results of the 2000 image-test.
+Sampling is too weak, there too, to affirm in a final way that the whole images are fake, but....
+Next post: results for the feature "spatial variation of colours"
+PS: I also begin the test for the drone-cut and landscape-cut, results are very interesting, I'll post them as soon as possible (waiting for my french friend Ownimaster about the whole cuts....)
+Link to Post
+-
+Back to Top
+Logged
+«
+1
+2
+3
+4
+Page 5
+Forum Jump
+--------------------
+» Home
+--------------------
+» General
+--------------------
+- "Lunar Eclipse UFO" By: Jeromy Staggs
+- California Drone Images / CARET Documents.
+- The Core Story
+- "Show Time"? - Disclosure, Dan Smith
+- Dan Smith's Board
+- UFO/ Alien / Exobiology
+- O'Hare UFO sighting
+- SERPO
+--- SERPO INFORMATION - ARCHIVE
+- Seinu Disclosure
+- Project Camelot
+- Exopolitics
+- The Bonesian Universe
+- John Lear
+- Disclosure, ET, Spiritualism & Religion
+- UFO Flap of 'Fifty-Two / Beyond ALL doubt
+- PSI
+- Paranormal Discussion
+- ENCOUNTERS
+- Progressive Scepticism
+- Recommended watching / listening
+- Polls
+- General Forum discussion
+- General Board Rules Regarding Posting
+--------------------
+» Forum Member Blogs
+--------------------
+- Forum Member Blogs
+--------------------
+» OM Casts
+--------------------
+- OM Cast Information & Announcements
+- OM-Cast archives
+- OM Casts Main Discussion
+--------------------
+» Hosted Video of the moment
+--------------------
+- Current hosted video - Screen 1
+- Current hosted video - Screen 2
+- Current hosted video - Screen 3
+- Current hosted video - Screen 4
+--------------------
+»
+--------------------
+View my Guestmap
+Free Guestmaps by Bravenet.com
+Web
+lucianarchy.proboards21.com
+Click Here To Make This Board Ad-Free
+This Board Hosted For FREE By
+ProBoards
+Get Your Own
+Free Message Board
+!

@@ -1,0 +1,488 @@
+Open Minds Forum - DRT, quality research?
+UFO Alien Disclosure Serpo Seinu Disclosure The Open Minds Forum
+Open Minds Forum
+« DRT, quality research? »
+Welcome Guest.  Please
+Login
+or
+Register
+.
+Jan 6, 2009, 8:56am
+drone ufo, drone, saladfingers, CARET, Isaac X, droneufo, Chad, C2C drone
+TK Davis Investigations
+Open Minds Forum
+::
+UFO Related Topics
+::
+California Drone Images / CARET Documents.
+:: DRT, quality research?
+«
+Page 3 of
+4
+»
+Jump to page
+0 && (document.getElementById('pageNo1')).value
+Go
+Author
+Topic: DRT, quality research? (Read 1,099 times)
+1111
+Full Member
+member is offline
+Joined: May 2008
+Gender: Male
+Posts: 76
+Karma: 34
+Re: DRT, quality research?
+« Reply #30 on Dec 3, 2008, 6:09am »
+Dec 2, 2008, 8:01pm
+,
+spf33
+wrote:
+so excuse my surprise that 1111 with all his max skills didn't just load up max for himself to discover that a change of 4 days doesn't change the sun alt\az.
+LOL, once again, you are posting false/incorrect information.
+Changing the day + 4 from 16 to 20 raises the Sun altitude 1 max degree, which is a big change. I just got done explaining to you that its called an Analemma.
+Link to Post
+-
+Back to Top
+Logged
+The hoaxers and the die-hards stick out like sore thumbs... lol
+spf33
+Medal of Initiative Award
+member is offline
+Joined: May 2007
+Gender: Male
+Posts: 752
+Karma: 63
+Re: DRT, quality research?
+« Reply #31 on Dec 3, 2008, 1:11pm »
+Dec 3, 2008, 6:03am
+,
+1111
+wrote:
+The point of this thread... to see who is still in the game. Mission accomplished.
+yawn.
+Dec 3, 2008, 6:09am
+,
+1111
+wrote:
+Dec 2, 2008, 8:01pm
+,
+spf33
+wrote:
+so excuse my surprise that 1111 with all his max skills didn't just load up max for himself to discover that a change of 4 days doesn't change the sun alt\az.
+LOL, once again, you are posting false/incorrect information.
+Changing the day + 4 from 16 to 20 raises the Sun altitude 1 max degree, which is a big change. I just got done explaining to you that its called an Analemma.
+no.  i am not posting false info.
+i said inside 3ds max there is no sun alt\az change switching from 5-16 to 5-20.
+Link to Post
+-
+Back to Top
+Logged
+spf33
+Medal of Initiative Award
+member is offline
+Joined: May 2007
+Gender: Male
+Posts: 752
+Karma: 63
+Re: DRT, quality research?
+« Reply #32 on Dec 3, 2008, 1:36pm »
+Dec 3, 2008, 6:03am
+,
+1111
+wrote:
+... I actually did calculations and real research to calculate the date/time based on the image's lighting.
+and come to think of it...why do you reject the exif time and accept the exif date?
+how is it possible for you to determine the time
+and
+date through sun angle calculations only?
+«
+Last Edit:
+Dec 3, 2008, 1:37pm by
+spf33
+»
+Link to Post
+-
+Back to Top
+Logged
+siddreader
+Long term Peer-Group Member
+member is offline
+Joined: Jul 2008
+Gender: Male
+Posts: 331
+Karma: 106
+Re: DRT, quality research?
+« Reply #33 on Dec 3, 2008, 3:24pm »
+You know that the date was published at many places.
+1111's calculation was excellent and he only missed the exact time for about 20 minutes with his calculation. The EXIF data supported his calculation as well, as his calculation showed, that the background was really shot at the time, the EXIF said.
+Don't always try to diminish this. It was you, who had to correct himself later.
+Also don't diminish your own work. As you used to say again and again: Nobody came yet to show, why there should be no shadow. But you and others showed, that it should be there.
+Link to Post
+-
+Back to Top
+Logged
+spf33
+Medal of Initiative Award
+member is offline
+Joined: May 2007
+Gender: Male
+Posts: 752
+Karma: 63
+Re: DRT, quality research?
+« Reply #34 on Dec 3, 2008, 4:51pm »
+Dec 3, 2008, 3:24pm
+,
+siddreader
+wrote:
+You know that the date was published at many places.
+right.
+but where was this date derived from?  the exif data, no?
+did raj ever explicitly say the date?  i don't think so.
+so where is 1111 getting the date from?
+how can anyone be sure of anything other than the sun altitude?
+therefore the date of the photo based solely on the sun altitude could make the photo date march 02 2007 09:07 according the calculator when the sun is at 27.0\123.9.
+Quote:
+1111's calculation was excellent...
+agreed.
+Quote:
+...and he only missed the exact time for about 20 minutes with his calculation.
+yes, he's calculated the sun altitude only while claiming that he doesn't rely on the exif data at all when he clearly does.
+1111 from the ats thread:
+"The picture is documented to be taken May 16th 2007, according to EarthFiles.com, so using this information I can look at the US Navy's Altitude/Azimuth calculator specs: "
+and 1111 from earlier in this thread:
+"You see, instead of doing the lame work like DRT and looking at EXIF data, and leeching information from LMH to get the date/time... I actually did calculations and real research to calculate the date/time based on the image's lighting."
+Quote:
+Nobody came yet to show, why there should be no shadow. But you and others showed, that it should be there.
+yes, but also i'm fairly familiar with how real photographs lie.
+«
+Last Edit:
+Dec 3, 2008, 10:27pm by
+spf33
+»
+Link to Post
+-
+Back to Top
+Logged
+siddreader
+Long term Peer-Group Member
+member is offline
+Joined: Jul 2008
+Gender: Male
+Posts: 331
+Karma: 106
+Re: DRT, quality research?
+« Reply #35 on Dec 3, 2008, 8:58pm »
+Dec 3, 2008, 4:51pm
+,
+spf33
+wrote:
+but where was this date derived from?  the exif data, no?
+did raj ever explicitly say the date?  i don't think so.
+I would have sent you to page 51 at the ATS-thread, but as I see, you quoted it beneath yourself, so you know already.
+Did Raj ever mention this date? I must admit, I did not find it anywhere. I wonder myself, where it was mentioned. Any idea anybody? This would be an important question.
+Quote:
+yes, he's calculated the sun altitude only while claiming that he doesn't rely on the exif data at all when he clearly does.
+Ah, we both know 1111 for some time. I simply interprete this as: I don�t have any EXIF, which was true back than, I think.
+Quote:
+yes, but also i'm fairly familiar with how real photographs lie.
+Still a lot of experts see issues and not one tried to explain the missing shadow, including you.
+Just to stay on topic: I saw that Numbers feels a little high now, that 1111 criticized his compass wrongly and presents his version of the lighting at UCB again. Easy come, easy go.
+Link to Post
+-
+Back to Top
+Logged
+enlightenedseeker
+Founding Contributor
+member is offline
+Free At Last
+Joined: Feb 2008
+Posts: 1,069
+Karma: 67
+Re: DRT, quality research?
+« Reply #36 on Dec 3, 2008, 10:27pm »
+I have a ringside seat to that Siidd, .Marvin had to lay it out for him, and is waiting for him to connect the dots.
+http://ufocasebook.conforums.com/index.c....t=90#1228328430
+But I don't expect much from a one trick pony, especially one that has amnesia, or rather, selective memory. It seems to be rather contagious , People seem to want to repeat their history , rather than learn from it. and have us continually remind them of it.So this is quite predictable.
+Remember what the other said, he is desperate to rekindle topic, after attempting to hoard it for for himself and the DRT. This is now about restarting chatter, not discovery.
+nothing new has been added since the analysts great summaries.
+«
+Last Edit:
+Dec 3, 2008, 10:32pm by
+enlightenedseeker
+»
+Link to Post
+-
+Back to Top
+Logged
+www.Dronehoax.com
+Best Recap of Facts and Inconvenient Truths On the Drones. No application Necessary
+spf33
+Medal of Initiative Award
+member is offline
+Joined: May 2007
+Gender: Male
+Posts: 752
+Karma: 63
+Re: DRT, quality research?
+« Reply #37 on Dec 3, 2008, 10:35pm »
+Dec 3, 2008, 8:58pm
+,
+siddreader
+wrote:
+Ah, we both know 1111 for some time. I simply interprete this as: I don�t have any EXIF, which was true back than, I think.
+sorry, i think he did have access to the exif.
+someone more familiar with the timeline would have a better idea, but the high res rajman flickr photos containing the exif data were made available at the beginning of june 2007, while 1111's ats post at ats is june 29 2007.
+Link to Post
+-
+Back to Top
+Logged
+siddreader
+Long term Peer-Group Member
+member is offline
+Joined: Jul 2008
+Gender: Male
+Posts: 331
+Karma: 106
+Re: DRT, quality research?
+« Reply #38 on Dec 3, 2008, 11:07pm »
+Spf!
+YOU were the one who made the Rajman-pics available at first.
+And YOU were the one who first diminished 1111s credibility, when he thought, that cable-thing was a proof for hoax. Than you jumped in and said: "Neneneneneneee! There are hi res-pics!"
+And he asked you: Where? Please, let me know.
+This all happened on the very same day, 1111 presented his handmade calculations: June 29! Next day YOU presented your counter-graphics with wrong data. (You knew the EXIF then already!)
+Since most people believed you back than and thought 1111 was wrong, they started to laugh about him and attack him, saying, you proved him wrong. In his manner, he said, that this Mickey-Mouse-picture of your's did not proove anything at all.
+Immediately you came back on July 8th and admitted, that there were some mistakes in your data.
+That is what happened.
+You posted the hi res pics at the very same day, 1111 posted his calculation. So what are you trying to say here?
+Link to Post
+-
+Back to Top
+Logged
+siddreader
+Long term Peer-Group Member
+member is offline
+Joined: Jul 2008
+Gender: Male
+Posts: 331
+Karma: 106
+Re: DRT, quality research?
+« Reply #39 on Dec 3, 2008, 11:19pm »
+Dec 3, 2008, 10:27pm
+,
+enlightenedseeker
+wrote:
+This is now about restarting chatter, not discovery.
+nothing new has been added since the analysts great summaries.
+He could have enjoyed the situation,
+but he destroyed his own position.
+*shrug*
+Link to Post
+-
+Back to Top
+Logged
+spf33
+Medal of Initiative Award
+member is offline
+Joined: May 2007
+Gender: Male
+Posts: 752
+Karma: 63
+Re: DRT, quality research?
+« Reply #40 on Dec 4, 2008, 12:09am »
+Dec 3, 2008, 11:07pm
+,
+siddreader
+wrote:
+You posted the hi res pics at the very same day, 1111 posted his calculation. So what are you trying to say here?
+why are you trying to re-write history?:
+june 6 2007 pg. 136 i post links to the high res:
+http://openminds.exopaedia.org/best_yet_backup/
+Link to Post
+-
+Back to Top
+Logged
+siddreader
+Long term Peer-Group Member
+member is offline
+Joined: Jul 2008
+Gender: Male
+Posts: 331
+Karma: 106
+Re: DRT, quality research?
+« Reply #41 on Dec 4, 2008, 12:22am »
+Sorry, Spf,
+could not get anything there anymore. But I was not trying to re-write history at all, but just talking about the history of ATS-1111-SPF33.
+There it happened as I said. What happened elsewhere was not point of the discussion.
+Still I wonder, what you are trying to say.
+Link to Post
+-
+Back to Top
+Logged
+spf33
+Medal of Initiative Award
+member is offline
+Joined: May 2007
+Gender: Male
+Posts: 752
+Karma: 63
+Re: DRT, quality research?
+« Reply #42 on Dec 4, 2008, 12:40am »
+Dec 4, 2008, 12:22am
+,
+siddreader
+wrote:
+Still I wonder, what you are trying to say.
+look sidd, 1111 started this thread to cast doubt on all my research by attempting by highlighting what i know to be an insignificant screenshot mistake on 1 of my several pic16 3d sun studies.
+so in my defense, i explained that mistakes happen, that this one was\is insignificant, then in turn pointed out how 1111 made mistakes also.  and mistakes or misleading statements that are far more questionable than anything i've put out there.
+which then led me to look closer at his research over the past couple days, which then got me wondering how he was able to determine the date of the photos without using the exif data.
+here at omf in this thread he claims superior skills that allow him to determine the time\date without using any exif data.
+while in june 29 2007 at ats he claims he used the date 5-16 obviously from the exif data that was released with the high res on june 6.
+so what am i trying to say?
+guess i am trying to say people in glass houses shouldn't throw stones.  and that i really am curious that with his observational skills how he was able to deduce the date without referencing the exif data like he claims.
+«
+Last Edit:
+Dec 4, 2008, 12:40am by
+spf33
+»
+Link to Post
+-
+Back to Top
+Logged
+1111
+Full Member
+member is offline
+Joined: May 2008
+Gender: Male
+Posts: 76
+Karma: 34
+Re: DRT, quality research?
+« Reply #43 on Dec 4, 2008, 4:01am »
+Dec 3, 2008, 1:11pm
+,
+spf33
+wrote:
+no.  i am not posting false info.
+i said inside 3ds max there is no sun alt\az change switching from 5-16 to 5-20.
+YOU ARE STILL POSTING FALSE INFORMATION!!!
+Why don't YOU open 3DSMax set up the lights, and test it yourself.
+Every single time you add a day to the counter, THE LIGHT SOURCE MOVES UP ABOUT .25 UNITS ON THE Z AXIS. You can visually see the light move.
+When you move the date from 16 to 20, IT MOVES 1 DEGREE.
+Since 3DSMax's lighting control is only showing whole numbers for the altitude, you don't instantly see changes when you change the day. Instead of going from 1, to 1.3, 1.5, 1.7, 2.... it goes from 1 to 2. BUT, you can see the changes when you take note of the x,y,z coordinates of the light source..
+ONCE AGAIN YOU ARE POSTING FALSE INFORMATION.
+For the record, I got the DATE by cross referencing the sun altitude and azimuth with every month of the year 2007.  If you flip through the months of 2007, with your sun altitude at 20, you will see only the month of May has the correct position of the sun.
+So I had the month, and the time, and the sun altitude calculation.  Now all that is left is to cross reference all 3 for every day of the month of May, and you will see, only the 16th has the correct position sun.
+Duh.
+b.t.w. this thread is designed to retrieve information for a select group of people. You, the reader, will see no point of this thread.
+«
+Last Edit:
+Dec 4, 2008, 4:42am by
+1111
+»
+Link to Post
+-
+Back to Top
+Logged
+The hoaxers and the die-hards stick out like sore thumbs... lol
+1111
+Full Member
+member is offline
+Joined: May 2008
+Gender: Male
+Posts: 76
+Karma: 34
+Re: DRT, quality research?
+« Reply #44 on Dec 4, 2008, 4:34am »
+f.y.i. SPF33, the Altitude/Azimuth display doesn't always Auto Update.  Make sure you deselect then reselect the light source so you can see the change in the control panel.
+Altitude changes from 27 to 28.
+Link to Post
+-
+Back to Top
+Logged
+The hoaxers and the die-hards stick out like sore thumbs... lol
+«
+Page 3 of
+4
+»
+Jump to page
+0 && (document.getElementById('pageNo2')).value
+Go
+Forum Jump
+--------------------
+» Home
+--------------------
+» General
+--------------------
+- The 'OMies' - 2008
+- General Discussion
+- General Board Rules Regarding Posting
+- CHAT  (OMF Members Only)
+- VERY Special Announcements!
+- New Members, Welcome to OM
+- Archive
+--- UFO Flap of 'Fifty-Two / Beyond ALL doubt
+--- "Lunar Eclipse UFO" - Jeromy Staggs
+--- O'Hare UFO sighting
+- Polls
+--------------------
+» UFO Related Topics
+--------------------
+- UFO Reports
+- UK 'UFO Wave' 2008
+- Image Analysis
+- UFO News and Articles
+- Texas UFO sightings 2008
+- California Drone Images / CARET Documents.
+- Extraordinary UFO Cases
+--------------------
+» Disclosure Related Topics
+--------------------
+- United Nations Secret UFO Meeting
+- Exopolitics
+- Disclosure Initiative - 2010
+- "Show Time" - Disclosure, The 'Core Story' and Implications
+- Dan Smith's Board
+- SERPO
+--- SERPO INFORMATION - ARCHIVE
+- Seinu Disclosure
+---
+- Project Camelot
+- Ancient Mysteries, ET and the World's Religions
+--------------------
+» Topics Of Special Interest
+--------------------
+- John Lear
+- ENCOUNTERS
+- Paranormal, Crop Circles and Crypto-zoology
+--- Crop Circles
+- Secret Societies, Conspiracies, PTB, and Influence
+- Cutting Edge Science
+- Recommended / Upcoming Media
+- Progressive Scepticism
+- PSI, Personal Development, NDE and Spirituality
+--- Near Death Experiences
+--------------------
+»
+--------------------
+--------------------
+» OM Casts
+--------------------
+- OM Cast Information & Announcements
+- OM-Cast archives
+- OM Casts Main Discussion
+--------------------
+» Forum Member Blogs
+--------------------
+- Forum Member Blogs
+OMF Books and DVD's - CLICK HERE
+View my Guestmap
+Free Guestmaps by Bravenet.com
+www.freedomain.co.nr
+Web
+lucianarchy.proboards21.com
+Click Here To Make This Board Ad-Free
+This Board Hosted For FREE By
+ProBoards
+Get Your Own
+Free Message Board
+!

@@ -1,0 +1,459 @@
+Open Minds Forum - Isaac diagram analysis
+UFO Alien Disclosure Serpo Seinu Disclosure The Open Minds Forum
+drone ufo, drone, saladfingers, CARET, Isaac X, droneufo, Chad, C2C drone
+UFO Drone - CGI Video
+Open Minds Forum
+« Isaac diagram analysis »
+Welcome Guest.  Please
+Login
+or
+Register
+.
+Oct 18, 2007, 12:40pm
+[Home]
+[Help]
+[Search]
+[Calendar]
+[Login]
+[Register]
+Open Minds Forum
+::
+General
+::
+California Drone Images / CARET Documents.
+:: Isaac diagram analysis
+«
+1
+2
+Page 3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+»
+Author
+Topic: Isaac diagram analysis (Read 12,008 times)
+Dragonfire
+Moderator
+member is offline
+Deceptive Fence-sitter
+Joined: Apr 2006
+Posts: 2,339
+Location: Somewhere in time
+Re: Isaac diagram analysis
+« Reply #30 on Jul 26, 2007, 12:46pm »
+11A, OK, I didn't see the far one at top, didn't go out far enough. Thanks.
+Link to Post
+-
+Back to Top
+Logged
+Irritating the world, one person at a time.
+magooollo
+Forum Peer-Group Member
+member is offline
+Joined: May 2007
+Posts: 522
+Re: Isaac diagram analysis
+« Reply #31 on Jul 26, 2007, 1:00pm »
+aye the 3 extending arms have an interesting element
+Link to Post
+-
+Back to Top
+Logged
+Kris
+Member of Valued Recognition
+member is offline
+:� P
+Joined: May 2007
+Gender: Male
+Posts: 629
+Location: UK
+Re: Isaac diagram analysis
+« Reply #32 on Jul 26, 2007, 4:19pm »
+Afternoon all.
+Ok, here it is. I recreated the primer part I used yesterday to show my example of path stroke scaling, or lack of.
+I recreated this in about 45 minutes in Adobe Illustrator.
+The only thing that is slightly out is the writing, as I obviously don't have access to the font used by the hoaxer (allegedly). However, it is a pretty close match, and when I started to overlay my font on the original, I was very surprised at how close it was saying I'd done it by eye.
+Anyway. Hopefully the images below will prove my point. Let's see what you lot make of it. To me, I think it is proof positive of
+A) The primer was created in a recent incarnation of Illustrator
+B) Isaac and the information presented is fake
+Take a look...
+Now a close up....
+And now the point of all this...
+Here is the image from yesterday.. these are from the original Primer...
+In my opinion, this cannot be down to chance. This IS proof of a hoax.
+I open this up to the floor.
+Kris
+Link to Post
+-
+Back to Top
+Logged
+The Drone music video is available at last! Make sure you have Divx installed, from
+www.divx.com
+, and then download the video here>>>
+http://www.divshare.com/download/2148905-d71
+and enjoy! Alternative hi-res download here>>>>
+http://stage6.divx.com/user/hazuka/video/1689213/Drone---Strange-Craft-Music-Video
+ottoth
+Forum Peer-Group Member
+member is offline
+Interfering with the drone business since 2007
+Joined: Jul 2007
+Gender: Male
+Posts: 193
+Re: Isaac diagram analysis
+« Reply #33 on Jul 26, 2007, 4:30pm »
+Very nice work sf!!!
+Concerning Illustrator:  Given a path, can you change the stroke width of segments of that path without breaking it into another objet?  Or did you do it "manually"?
+I also just got an idea for even more proof (as if all this wasn't enough!).
+When placing multiple segments of text around a circle, you tend to press the space bar isn't it?  Then the angular distance between segments of text of same size on a given radius will be a multiple of a common unit.
+Link to Post
+-
+Back to Top
+Logged
+Jeddyhi
+Co-Administrator
+Serpo Forum Co-Founder
+member is offline
+Joined: Feb 2006
+Gender: Male
+Posts: 1,723
+Location: Ohio, USA
+Re: Isaac diagram analysis
+« Reply #34 on Jul 26, 2007, 4:44pm »
+Very good analysis! Stroke width remains the same. And this anomaly is present in the Isaac images. I can only conclude that the Isaac primer images were indeed created in a recent incarnation of Adobe Illustrator. Geometry was scaled, stroke width was not. Is there another explanation?
+Link to Post
+-
+Back to Top
+Logged
+banzai
+Medal of Initiative Award
+member is offline
+Joined: Jun 2007
+Posts: 197
+Re: Isaac diagram analysis
+« Reply #35 on Jul 26, 2007, 5:23pm »
+SF: The reproduction is very impressive. And I think I understand your point that the geometry is identical, without deviation. But I guess what I'm still confused about is how arc's cannot be reproduced manually? Haven't mathematicians since the Greeks come up with ways to scale geometry by hand?
+I guess in order to fully understand your conviction I would need to know how you were able to rule out completely, other methods of scaling geometry. And why this is unique to illustrator only?
+Link to Post
+-
+Back to Top
+Logged
+Kris
+Member of Valued Recognition
+member is offline
+:� P
+Joined: May 2007
+Gender: Male
+Posts: 629
+Location: UK
+Re: Isaac diagram analysis
+« Reply #36 on Jul 26, 2007, 5:28pm »
+I still think you are missing the point B. It is not scaling that is the issue here... It is
+what
+is scaled and what isn't.
+Geometry and font size is... line width isn't.
+Link to Post
+-
+Back to Top
+Logged
+The Drone music video is available at last! Make sure you have Divx installed, from
+www.divx.com
+, and then download the video here>>>
+http://www.divshare.com/download/2148905-d71
+and enjoy! Alternative hi-res download here>>>>
+http://stage6.divx.com/user/hazuka/video/1689213/Drone---Strange-Craft-Music-Video
+elevenaugust
+Goldstar Contributer Award
+member is
+online
+Total eclips
+Joined: May 2007
+Gender: Male
+Posts: 277
+Location: France
+Re: Isaac diagram analysis
+« Reply #37 on Jul 26, 2007, 5:37pm »
+Splendid work SF, it is really very resembling the original.
+the problem is of knowing now if it were possible to carry out the same thing in 1986, with a powerful software as can the Illustrator being.
+Indeed, you proved that Illustrator could nowadays create a diagram such as that one, but however I do not have your insurance and before saying �it is a hoax, I proved it! �, it would have to be known if it were possible in 1986.
+this said, once again, congratulation, it is very beautiful work.
+PS: just a small precision: why you did not reproduce the very small characters in the center of the node of tri-node-A-B?
+«
+Last Edit:
+Jul 26, 2007, 5:41pm by
+elevenaugust
+»
+Link to Post
+-
+Back to Top
+Logged
+Kris
+Member of Valued Recognition
+member is offline
+:� P
+Joined: May 2007
+Gender: Male
+Posts: 629
+Location: UK
+Re: Isaac diagram analysis
+« Reply #38 on Jul 26, 2007, 5:41pm »
+Jul 26, 2007, 4:30pm
+,
+ottoth
+wrote:
+Very nice work sf!!!
+Concerning Illustrator:  Given a path, can you change the stroke width of segments of that path without breaking it into another objet?  Or did you do it "manually"?
+As far as my knowledge goes, you have to split the path up into the segments that you want to alter the width of. There might be a better way, but I don't know it right now.
+Jul 26, 2007, 4:30pm
+,
+ottoth
+wrote:
+I also just got an idea for even more proof (as if all this wasn't enough!).
+When placing multiple segments of text around a circle, you tend to press the space bar isn't it?  Then the angular distance between segments of text of same size on a given radius will be a multiple of a common unit.
+The space will be an angular unit (of a degree) yes. Although, with the font I've made, my space can't be exact to pinpoint this. Maybe through analysis it can be determined. However I'm not sure what that proves. Are you saying to show evidence of a font being used, as opposed to each character being painstakingly placed correctly (as Isaac would have us believe)?
+Kris
+Link to Post
+-
+Back to Top
+Logged
+The Drone music video is available at last! Make sure you have Divx installed, from
+www.divx.com
+, and then download the video here>>>
+http://www.divshare.com/download/2148905-d71
+and enjoy! Alternative hi-res download here>>>>
+http://stage6.divx.com/user/hazuka/video/1689213/Drone---Strange-Craft-Music-Video
+Kris
+Member of Valued Recognition
+member is offline
+:� P
+Joined: May 2007
+Gender: Male
+Posts: 629
+Location: UK
+Re: Isaac diagram analysis
+« Reply #39 on Jul 26, 2007, 5:44pm »
+Jul 26, 2007, 5:37pm
+,
+elevenaugust
+wrote:
+PS: just a small precision: why you did not reproduce the very small characters in the center of the node of tri-node-A-B?
+The what in where? Can yo point them out?
+Cheers.
+Kris.
+P.s. I'll go into more detail later or tomorrow. i gotta go shopping. All the best.
+Link to Post
+-
+Back to Top
+Logged
+The Drone music video is available at last! Make sure you have Divx installed, from
+www.divx.com
+, and then download the video here>>>
+http://www.divshare.com/download/2148905-d71
+and enjoy! Alternative hi-res download here>>>>
+http://stage6.divx.com/user/hazuka/video/1689213/Drone---Strange-Craft-Music-Video
+Nemo492
+Forum Peer-Group Member
+member is offline
+Joined: Feb 2006
+Gender: Male
+Posts: 415
+Location: Paris, France
+Re: Isaac diagram analysis
+« Reply #40 on Jul 26, 2007, 5:52pm »
+Jul 26, 2007, 5:28pm
+,
+Kris
+wrote:
+Geometry and font size is... line width isn't.
+Why would it HAVE to be ?
+Someone had previously theorized that lines width could figure different levels of operation... Or would figure the required amounts of energy.
+Since we don't know how it operates, it is hard to say how it should be drawn.
+Link to Post
+-
+Back to Top
+Logged
+http://ovnis-usa.com
+elevenaugust
+Goldstar Contributer Award
+member is
+online
+Total eclips
+Joined: May 2007
+Gender: Male
+Posts: 277
+Location: France
+Re: Isaac diagram analysis
+« Reply #41 on Jul 26, 2007, 5:54pm »
+Maybe you haven't the time, or it's a missing?
+after this small detail, it will be perfect!!!
+And good shopping!
+Link to Post
+-
+Back to Top
+Logged
+Kris
+Member of Valued Recognition
+member is offline
+:� P
+Joined: May 2007
+Gender: Male
+Posts: 629
+Location: UK
+Re: Isaac diagram analysis
+« Reply #42 on Jul 26, 2007, 5:57pm »
+It is there, but in draft mode, Illustrator turns fine detail into blocks at a distance. That's all.
+When you rasterize the image, they are there in perfect detail.
+Look at the close up, it shows the text you are talking about. That is why I added that image (because illustrator blocked it out in the smaller version).
+Cheers
+Kris
+Link to Post
+-
+Back to Top
+Logged
+The Drone music video is available at last! Make sure you have Divx installed, from
+www.divx.com
+, and then download the video here>>>
+http://www.divshare.com/download/2148905-d71
+and enjoy! Alternative hi-res download here>>>>
+http://stage6.divx.com/user/hazuka/video/1689213/Drone---Strange-Craft-Music-Video
+etherian
+Forum Peer-Group Member
+member is offline
+Open my MIND, Baby!
+Joined: Jul 2007
+Posts: 478
+Re: Isaac diagram analysis
+« Reply #43 on Jul 26, 2007, 6:18pm »
+Great work Saladfingers! So basically it comes down to this, if I'm understanding correctly. 1.The program(illustrator) dictates that the line width remains the same no matter the scaling. 2. If there was not a machine or program in the 80's that also held to this method when scaling, which in most drafting cases is unorthodox, then  3. This was either some pique by Isaacs(alledged) group or it is definite proof of a very good hoax.  Kudos to you man for your hard work!
+Etherian
+Link to Post
+-
+Back to Top
+Logged
+Kris
+Member of Valued Recognition
+member is offline
+:� P
+Joined: May 2007
+Gender: Male
+Posts: 629
+Location: UK
+Re: Isaac diagram analysis
+« Reply #44 on Jul 26, 2007, 6:19pm »
+Jul 26, 2007, 5:52pm
+,
+Nemo492
+wrote:
+Jul 26, 2007, 5:28pm
+,
+Kris
+wrote:
+Geometry and font size is... line width isn't.
+Why would it HAVE to be ?
+Someone had previously theorized that lines width could figure different levels of operation... Or would figure the required amounts of energy.
+Since we don't know how it operates, it is hard to say how it should be drawn.
+So every single line maintains its width?
+If you balance 'Illustrator as the origin of the primer' and 'Aliens creating equal width on all lines', the Illustrator hypothesis is a LOT more likely.
+I don't see why i should try and convince anyone anyways. it's there, and you either see what i see, or don't.
+Link to Post
+-
+Back to Top
+Logged
+The Drone music video is available at last! Make sure you have Divx installed, from
+www.divx.com
+, and then download the video here>>>
+http://www.divshare.com/download/2148905-d71
+and enjoy! Alternative hi-res download here>>>>
+http://stage6.divx.com/user/hazuka/video/1689213/Drone---Strange-Craft-Music-Video
+«
+1
+2
+Page 3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+»
+Forum Jump
+--------------------
+» Home
+--------------------
+» General
+--------------------
+- "Lunar Eclipse UFO" By: Jeromy Staggs
+- California Drone Images / CARET Documents.
+- The Core Story
+- "Show Time"? - Disclosure, Dan Smith
+- Dan Smith's Board
+- UFO/ Alien / Exobiology
+- O'Hare UFO sighting
+- SERPO
+--- SERPO INFORMATION - ARCHIVE
+- Seinu Disclosure
+- Project Camelot
+- Exopolitics
+- The Bonesian Universe
+- John Lear
+- Disclosure, ET, Spiritualism & Religion
+- UFO Flap of 'Fifty-Two / Beyond ALL doubt
+- PSI
+- Paranormal Discussion
+- ENCOUNTERS
+- Progressive Scepticism
+- Recommended watching / listening
+- Polls
+- General Forum discussion
+- General Board Rules Regarding Posting
+--------------------
+» Forum Member Blogs
+--------------------
+- Forum Member Blogs
+--------------------
+» OM Casts
+--------------------
+- OM Cast Information & Announcements
+- OM-Cast archives
+- OM Casts Main Discussion
+--------------------
+» Hosted Video of the moment
+--------------------
+- Current hosted video - Screen 1
+- Current hosted video - Screen 2
+- Current hosted video - Screen 3
+- Current hosted video - Screen 4
+--------------------
+»
+--------------------
+View my Guestmap
+Free Guestmaps by Bravenet.com
+Web
+lucianarchy.proboards21.com
+Click Here To Make This Board Ad-Free
+This Board Hosted For FREE By
+ProBoards
+Get Your Own
+Free Message Board
+!

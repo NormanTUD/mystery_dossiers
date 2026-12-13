@@ -1,0 +1,409 @@
+Open Minds Forum - Spiky UFO Brazil
+UFO Alien Disclosure Serpo Seinu Disclosure The Open Minds Forum
+drone ufo, drone, saladfingers, CARET, Isaac X, droneufo, Chad, C2C drone
+UFO Drone - CGI Video
+Open Minds Forum
+« Spiky UFO Brazil »
+Welcome Guest.  Please
+Login
+or
+Register
+.
+Jan 8, 2008, 8:25am
+[Home]
+[Help]
+[Search]
+[Calendar]
+[Login]
+[Register]
+Open Minds Forum
+::
+General
+::
+California Drone Images / CARET Documents.
+:: Spiky UFO Brazil
+«
+1
+2
+3
+Page 4
+5
+6
+»
+Author
+Topic: Spiky UFO Brazil (Read 2,662 times)
+zenmaster00
+Forum Peer-Group Member
+member is offline
+Joined: Sept 2007
+Posts: 163
+Re: Spiky UFO Brazil
+« Reply #45 on Dec 30, 2007, 3:53am »
+Dec 30, 2007, 3:48am
+,
+nic654
+wrote:
+Then zenmaster you have found us out and should dismiss this and move on.
+Yes, sometimes I am slow to catch on.
+Link to Post
+-
+Back to Top
+Logged
+reader
+Forum Peer-Group Member
+member is offline
+Joined: Jul 2007
+Gender: Male
+Posts: 364
+Location: Here and there and everywhere
+Re: Spiky UFO Brazil
+« Reply #46 on Dec 30, 2007, 3:57am »
+Oh, I understand every single word, nickles!
+You said: This is a larch!
+Link to Post
+-
+Back to Top
+Logged
+Objects in the rear view mirror appear closer than they are.
+nic654
+Senior Member
+member is offline
+Joined: Oct 2007
+Posts: 124
+Re: Spiky UFO Brazil
+« Reply #47 on Dec 30, 2007, 4:35am »
+Then hopefully we have been of aid to you in catching on.  You reader will require further work, maybe a big event that you can experience.  We have told you before how to insure that.  We trust you remember.
+IC
+Link to Post
+-
+Back to Top
+Logged
+hope4mil
+Senior Member
+member is offline
+Joined: Sept 2007
+Gender: Female
+Posts: 102
+Location: KY
+Re: Spiky UFO Brazil
+« Reply #48 on Dec 30, 2007, 5:29am »
+Looking at more screen shots, I noticed some interesting anomolies.  This first one seems to show the top structure and a perpendicular spike on the bottom right side of the lower body.
+The next one shows a strange linear white object to the upper right of the spiky ufo.
+This one shows the top structure, a longer spike on the left side, and a roundish white object to the upper left of the frame.
+Hope
+Link to Post
+-
+Back to Top
+Logged
+hope4mil
+Senior Member
+member is offline
+Joined: Sept 2007
+Gender: Female
+Posts: 102
+Location: KY
+Re: Spiky UFO Brazil
+« Reply #49 on Dec 30, 2007, 5:44am »
+Dec 28, 2007, 3:21pm
+,
+spf33
+wrote:
+[quote author=garuda board=cali1 thread=1198709879 post=1198727246]
+here is the stabilzed full version - 2m30s.  just about every motion track-able frame containing the object  is in there;
+http://youtube.com/watch?v=qB9ivyzxRuM
+spf33 I am guessing that your stabilized version has increased contrast?  Some interesting images from this version.
+And this one is very interesting; is that an internal light, control room?
+Hope
+Link to Post
+-
+Back to Top
+Logged
+hope4mil
+Senior Member
+member is offline
+Joined: Sept 2007
+Gender: Female
+Posts: 102
+Location: KY
+Re: Spiky UFO Brazil
+« Reply #50 on Dec 30, 2007, 5:55am »
+Well, can anyone explain this one?  Notice the sharp edges at the center top and the right side.  Looks like a cut and paste to me.  Is there any other explanation?  If part of the object were behind clouds, cloaking device, poor focus or resolution?  Hate to see it as just another hoax.
+Hope
+Link to Post
+-
+Back to Top
+Logged
+sysconfig
+Forum Peer-Group Member
+member is offline
+what Price Truth
+Joined: Jul 2007
+Gender: Male
+Posts: 401
+Location: South Carolina USA,
+Re: Spiky UFO Brazil
+« Reply #51 on Dec 30, 2007, 6:15am »
+I love it you all are getting really good at screening these aberrations.. there is hope for all the millions getting suckered not only in ufology but other areas of human endeavour via media. good work.
+Between us, even the technically inclined would know no self respecting ET would get caught dead flying one of those pinatas , when they can zoom around in one of Bob Lazars sports models!
+«
+Last Edit:
+Dec 30, 2007, 6:17am by
+sysconfig
+»
+Link to Post
+-
+Back to Top
+Logged
+When You Need A Second Opinion
+zenmaster00
+Forum Peer-Group Member
+member is offline
+Joined: Sept 2007
+Posts: 163
+Re: Spiky UFO Brazil
+« Reply #52 on Dec 30, 2007, 6:25am »
+Dec 30, 2007, 5:55am
+,
+hope4mil
+wrote:
+Well, can anyone explain this one?  Notice the sharp edges at the center top and the right side.  Looks like a cut and paste to me.  Is there any other explanation?
+Here's some:
+o image compression artifacts from the camera's mpeg encoder.
+o possibility of camera's digital zoom being applied at that magnification.
+o youtube uses flash video, which is massively additional compression beyond the camera's native format.
+o snapshot taken of one of the frames and upscaling applied, adding more noise.
+o another layer of compression applied from saving snapshot in jpeg.
+artifacting from scaling:
+1) camera digital zoom (interpolation filter)
+2) youtube downscale/upscale to 480x360 format (interpolation filter)
+3) frame snapshot upscale to 720x560 (interpolation filter)
+artifacting from compression:
+1) camera's native mpeg (if digital) or digitization of analog video
+2) youtube's re-encoding (downsample) to stream rate of 250Kbps
+3) video frame snapshot to compressed jpeg
+So there are at least 6 causes of digital distortion applied to the original video. Now, keep in mind the original video, itself, is distorted due to camera being at maximum zoom and beyond the limits of what's resolvable, given the light gathering and focusing ability of its (small) lens.
+IMHO, with all that digital and analog noise, it's not worth analyzing for "cut and paste" indications.  Many of the things noted could just be random noise.
+edit: possible causes of artifacts and noise.
+«
+Last Edit:
+Dec 30, 2007, 8:21pm by
+zenmaster00
+»
+Link to Post
+-
+Back to Top
+Logged
+spf33
+Medal of Initiative Award
+member is offline
+Joined: May 2007
+Gender: Male
+Posts: 439
+Re: Spiky UFO Brazil
+« Reply #53 on Dec 30, 2007, 6:08pm »
+Dec 30, 2007, 5:44am
+,
+hope4mil
+wrote:
+spf33 I am guessing that your stabilized version has increased contrast?
+yes, contrast adjusted before stabilizing to make it easier for the motion tracking algorithms to track the object.
+other than that, i wouldn't read too much into the artifact-ing, before or after the contrast adjustment.
+zenmaster00 sums up the problems well enough.
+i've contacted youtube user queirozcomz requesting the pre-youtube video, but no reply yet.
+Link to Post
+-
+Back to Top
+Logged
+flint
+Junior Member
+member is offline
+Radar advised they could distinguish UFO from clouds and build-ups.
+Joined: Aug 2007
+Gender: Male
+Posts: 19
+Re: Spiky UFO Brazil
+« Reply #54 on Dec 31, 2007, 4:36pm »
+Dec 30, 2007, 6:25am
+,
+zenmaster00
+wrote:
+snapshot taken of one of the frames.
+Speaking of which, all this tech isn't making it easier: in the old days, you could say a frame was 1/24th of a second, right? But would I be right when saying that the 1/60th of a second (for digital videos) is only "as a matter of speaking"? Because it's really a series of images overlapping and giving the
+impression
+of 60 frames per second?
+It started to trouble me because of
+this
+particular video.
+Link to Post
+-
+Back to Top
+Logged
+10538
+Goldstar Contributer Award
+member is offline
+Searching for the truth ..... and fighting disinfo
+Joined: Feb 2007
+Gender: Male
+Posts: 1,208
+Location: California
+Re: Spiky UFO Brazil
+« Reply #55 on Jan 1, 2008, 12:04am »
+Whitley Streiber now has a blurb up about this "Spiky UFO".
+http://www.unknowncountry.com/news/?id=6615
+He has the drones as happening last July, which is incorrect.  He is leaning toward this object as possibly being a drone.  He says his experts believe the video is legit.
+Link to Post
+-
+Back to Top
+Logged
+Fire on High
+nic654
+Senior Member
+member is offline
+Joined: Oct 2007
+Posts: 124
+Re: Spiky UFO Brazil
+« Reply #56 on Jan 1, 2008, 1:37am »
+A "revised illustration" is available at:
+http://livyatan.blogspot.com/
+This video is real.  The object fits with the general design of the Drones.  No tracking has been used in combining video with CG animation.
+IC
+Link to Post
+-
+Back to Top
+Logged
+Double Nought Spy
+Forum Peer-Group Member
+member is offline
+Joined: May 2007
+Gender: Male
+Posts: 176
+Re: Spiky UFO Brazil
+« Reply #57 on Jan 1, 2008, 4:38am »
+Hmmmm.... Billy Meier's anniversary cake?
+Link to Post
+-
+Back to Top
+Logged
+"I'm not crazy about reality, but it's still the only place to get a decent meal." --Groucho Marx
+nic654
+Senior Member
+member is offline
+Joined: Oct 2007
+Posts: 124
+Re: Spiky UFO Brazil
+« Reply #58 on Jan 1, 2008, 4:52am »
+If you can not discern the difference between the video and the Meier's "hanging models", well...........
+Also we said "illustration".
+IC
+P. S. You will be unhappy with us over the next year, we have so much more to say and show.  Many, many, many things.  To do our job, we have changed.  We are not bound by the bias of a confined life and belief system upon which our complete reason to be exists.  Bound to a leather bag supported by calcium sticks and a small piece of meat controlling the aging mechanism that runs the container.  Watch and learn or go and squat in the grass to await your replacement.  Your choice.
+«
+Last Edit:
+Jan 1, 2008, 5:00am by
+nic654
+»
+Link to Post
+-
+Back to Top
+Logged
+sysconfig
+Forum Peer-Group Member
+member is offline
+what Price Truth
+Joined: Jul 2007
+Gender: Male
+Posts: 401
+Location: South Carolina USA,
+Re: Spiky UFO Brazil
+« Reply #59 on Jan 1, 2008, 5:16am »
+Jan 1, 2008, 12:04am
+,
+10538
+wrote:
+Whitley Streiber now has a blurb up about this "Spiky UFO".
+http://www.unknowncountry.com/news/?id=6615
+He has the drones as happening last July, which is incorrect.  He is leaning toward this object as possibly being a drone.  He says his experts believe the video is legit.
+Numbers this is wonderful..one of his inhouse experts is Arthur Reyes! who was on this story too..this is fantastic..well..then he can get Arthur ( a long time forum member also) or and "other experts there" to comment on both there..at unknown country!
+that should put all the naysayers in their place right guys? and especially Nic..this must be most welcome and gratifying news indeed..its about time! thanx for the headsup numbers!
+«
+Last Edit:
+Jan 1, 2008, 5:18am by
+sysconfig
+»
+Link to Post
+-
+Back to Top
+Logged
+When You Need A Second Opinion
+«
+1
+2
+3
+Page 4
+5
+6
+»
+Forum Jump
+--------------------
+» Home
+--------------------
+» General
+--------------------
+- "Lunar Eclipse UFO" By: Jeromy Staggs
+- California Drone Images / CARET Documents.
+- Extraordinary UFO Cases
+- The Core Story
+- "Show Time"? - Disclosure, Dan Smith
+- Dan Smith's Board
+- UFO/ Alien / Exobiology
+- O'Hare UFO sighting
+- SERPO
+--- SERPO INFORMATION - ARCHIVE
+- Seinu Disclosure
+- Project Camelot
+- Exopolitics
+- The Bonesian Universe
+- John Lear
+- Disclosure, ET, Spiritualism & Religion
+- UFO Flap of 'Fifty-Two / Beyond ALL doubt
+- PSI
+- Paranormal Discussion
+- ENCOUNTERS
+- Progressive Scepticism
+- Recommended watching / listening
+- Polls
+- General Forum discussion
+- General Board Rules Regarding Posting
+- video board - CNN Video Larry King
+- Video Board 2 - CNN Larry King 2
+- Video Board 3 - CNN Larry King 3
+- Video Board 4 - CNN / Larry King 4
+--------------------
+» Forum Member Blogs
+--------------------
+- Forum Member Blogs
+--------------------
+» OM Casts
+--------------------
+- OM Cast Information & Announcements
+- OM-Cast archives
+- OM Casts Main Discussion
+--------------------
+» Hosted Video of the moment
+--------------------
+- Current hosted video - Screen 1
+- Current hosted video - Screen 2
+- Current hosted video - Screen 3
+- Current hosted video - Screen 4
+--------------------
+»
+--------------------
+View my Guestmap
+Free Guestmaps by Bravenet.com
+Web
+lucianarchy.proboards21.com
+Click Here To Make This Board Ad-Free
+This Board Hosted For FREE By
+ProBoards
+Get Your Own
+Free Message Board
+!

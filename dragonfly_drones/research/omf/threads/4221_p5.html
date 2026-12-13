@@ -1,0 +1,638 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<html>
+<head>
+<title>Open Minds Forum - DRONE MODEL by HPO</title>
+<script type="text/javascript" src="http://partner.googleadservices.com/gampad/google_service.js"></script>
+<script type="text/javascript">
+  GS_googleAddAdSenseService("ca-pub-4696585109196199");
+  GS_googleEnableAllServices(); </script>
+<script type="text/javascript">
+  GA_googleAddSlot("ca-pub-4696585109196199", "728x90_ROS");
+  GA_googleAddSlot("ca-pub-4696585109196199", "336x280_ROS");
+  GA_googleAddSlot("ca-pub-4696585109196199", "336x280_2_ROS");
+</script>
+<script type="text/javascript"> GA_googleAddAdSensePageAttr("google_color_border", "000000");
+GA_googleAddAdSensePageAttr("google_color_bg", "272A2F");
+GA_googleAddAdSensePageAttr("google_color_link", "00FFFF");
+GA_googleAddAdSensePageAttr("google_color_url", "00FFFF");
+GA_googleAddAdSensePageAttr("google_color_text", "FFFFFF");
+GA_googleAddAdSensePageAttr("google_ui_features","rc:10");
+GA_googleAddAttr("A", "0");GA_googleAddAttr("C","13");
+GA_googleAddAdSensePageAttr("google_hints", "DRONE MODEL by HPO");
+</script>
+<script type="text/javascript">
+GA_googleFetchAds();
+</script>
+<script language="JavaScript1.2" type="text/javascript">
+<!--
+if(self.location != top.location) top.location = self.location;
+if((navigator.appVersion.substring(0,1) == "5" && navigator.userAgent.indexOf('Gecko') != -1) ||navigator.userAgent.search(/Opera/) != -1)document.write('<META HTTP-EQUIV="pragma" CONTENT="no-cache">');
+function doConfirm(m,u){if(confirm(m)) location.href = u;}
+function popWindow(x){var xWin=window.open("index.cgi?action="+x,"popWindow","directories=0,location=0,menubar=0,resizable=1,scrollbars=1,status=1,toolbar=0,top=100,left=100,width=400,height=275");xWin.focus();}
+function disable(form){for(i=0;i<form.length;i++){if(form.elements[i].type == 'submit')form.elements[i].disabled=true;if(form.elements[i].type == 'reset')form.elements[i].disabled=true;if(form.elements[i].type == 'button')form.elements[i].disabled=true;}}
+var pb_bubble = 0;
+var pb_skinid = 1;
+var pb_username = 'Guest';
+var pb_displayname = 'Guest';
+var pb_adfloat = 1;
+var pb_admovement = "center";
+var pb_adx = 0;
+var pb_VersionNo = 4.5;
+var pb_this = '1';
+// -->
+</script>
+
+<script type="text/javascript">
+
+var removePageSpan = "";
+var pageSpan = document.getElementById('pagedropmenu');
+
+function loadPageSpan(obj,action,b,c) {
+	pageSpan = document.getElementById('pagedropmenu');
+	var curleft = curtop = 0;
+	if (obj.offsetParent) {
+		curleft = obj.offsetLeft;
+		curtop = obj.offsetTop;
+		while (obj = obj.offsetParent) {
+			curleft += obj.offsetLeft;
+			curtop += obj.offsetTop;
+		}
+	}
+
+	pUp = (c <= 3) ? 6 : c + 3;
+	pDown = (b == c) ? c - 4 : c - 2;
+
+	pageSpan.innerHTML = (c != 1) ? '[go to: <a href="/index.cgi?'+action+1+'" onmouseover="showPageSpan();" class="nav">1</a>'+ ((c <= 5) ? " " : " ... ") : '[ go to: ';
+
+	for (z=pDown;z<pUp;z++)
+		if (z != c && z > 1 && z < b)
+			pageSpan.innerHTML+='<a href="/index.cgi?'+action+z+'" onmouseover="showPageSpan();" class="nav">'+z+'</a> ';
+		else if (z == c)
+			pageSpan.innerHTML+='<b>'+z+'</b> ';
+
+	pageSpan.innerHTML += (c != b) ? ((c >= b-3) ? "" : "... ") + '<a href="/index.cgi?'+action+b+'" onmouseover="showPageSpan();" class="nav">'+b+'</a> ]' : ']';
+	pageSpan.style.cssText = "position: absolute; top: "+ (curtop+15) +"px; left: "+curleft+"px; display: ;";
+}
+
+function hidePageSpan (event,a) {
+	x = (navigator.appName=="Microsoft Internet Explorer") ? event.srcElement : event.target;
+
+	if (x.id == 'pagedropmenu' || a == 1)
+		removePageSpan = window.setTimeout('pageSpan.style.display="none";',1500);
+}
+
+function showPageSpan () {
+	pageSpan.style.display="";
+	window.clearTimeout(removePageSpan);
+}
+
+</script>
+
+<style type="text/css"><!--
+body          { font-family: Verdana,Arial;font-size:12px; margin: 0px; padding: 0px; }
+td            { font-family: Verdana,Arial; color: #FFFFFF; font-size:11px; }
+input         { font-family: Verdana,Arial; font-size: 9pt; color: #000000; }
+textarea      { font-family: Verdana,Arial; font-size: 9pt; color: #000000; }
+select        { font-family: Verdana,Arial; font-size: 7pt; color: #000000; }
+optgroup        { font-family: Verdana,Arial; font-size: 7pt; color: #000000; }
+A:link        { text-decoration: none; color: #00FFFF; }
+A:visited     { text-decoration: none; color: #FF3399; }
+A:hover       { text-decoration: underline overline; color: #00FFFF; }
+.nav          { font-size: 10px; text-decoration: none; color: #FFFFFF; }
+.nav:link     { font-size: 10px; text-decoration: none; color: #00FFFF; }
+.nav:visited  { font-size: 10px; text-decoration: none; color: #FF3399; }
+.nav:hover    { font-size: 10px; text-decoration: none; color: #00FFFF;  text-decoration: underline; }
+.windowbg     { background-color: #272A2F; font-size: 11px; color: #FFFFFF; }
+.windowbg2    { background-color: #444444; font-size: 11px; color: #FFFFFF; }
+.titlebg      { background-color: #669999; font-style: normal; font-weight: bold; font-size: 12px; color: #FFFFFF; background-image: url(http://s3.gradients.images.proboards.com/Gradients/66999966999930.gif);}
+.titletext A  { color: #FFFFFF;}
+.popuptitlebg { background-color: #FFB903; font-style: normal; font-weight: bold; font-size: 12px; color: #FFFFFF; }
+.catbg        { background-color: #669999; color: #FFFFFF; font-weight: bold; font-size: 13px; ; }
+.hr           { color: #FFFFFF; background-color: #FFFFFF;}
+.bordercolor  { background-color: #000000; }
+.quote        { font-size: 10px; color: #FFFFFF; background-color: #444444; }
+.code         { font-size: 10px; font-family: Courier New; color: #FFFFFF; background-color: #444444; }
+.menubg       { background-image: url(http://s3.gradients.images.proboards.com/Gradients/66999944444430.gif);}
+#pagedropmenu {border: 1px solid #000000; background-color: #444444; font-family: Verdana; font-size: 11px; padding: 5px; text-align: center;}
+.newstitlebg      { background-color: #669999; font-style: normal; font-weight: bold; font-size: 12px; color: #FFFFFF; background-image: url(http://s3.gradients.images.proboards.com/Gradients/66999966999930.gif);}
+ --></style>
+</head>
+<body text="FFFFFF" bgcolor="000000" link="00FFFF" vlink="FF3399" alink="0099FF">
+
+<script type="text/javascript">
+// Get Forum Time for 'Time limit on deleting/modifying posts' code
+var realTime = document.getElementsByTagName('font')[2].innerHTML.split(':');
+var administrator;
+if(document.getElementsByTagName('td')[5].innerHTML.match(/ion=admin/))
+{
+var administrator = 'yes';
+}
+</script>
+
+
+<center>
+<a href="http://www.openmindsforum.com"><img id="omfheaderimg" name="omfheaderimg" width="960" height="190" border="0" alt="Open Minds Forum"></a>
+</center>
+<script language="javascript" type="text/javascript"><!--
+var getal = Math.round(Math.random()*4);
+switch (getal) {
+	case 1:
+		var myimg = "http://openmindsforum.com/images/OM_header_01.jpg";
+		break;
+	case 2:
+		var myimg = "http://openmindsforum.com/images/OM_header_02.jpg";
+		break;
+	case 3:
+		var myimg = "http://openmindsforum.com/images/OMF_03.jpg";
+		break;
+	case 4:
+		var myimg = "http://openmindsforum.com/images/OMF_04.jpg";
+		break;
+	default:
+		var myimg = "http://openmindsforum.com/images/OMF_03.jpg";
+}
+document.omfheaderimg.src= myimg;
+-->
+</script>
+<head>
+
+<meta name="verify-v1" content="XL3kgXi0xAsS+HO9BiqBn7XHAQIiofSHjUoIpwg8fhk=" />
+
+
+
+<title>UFO Alien Disclosure Serpo Seinu Disclosure The Open Minds Forum</title>
+
+
+</head>
+
+
+
+<body>
+
+<meta name="description" content=" UFO, alien, ufo forum, ufos, texas ufo's, drone, ufo disussion-forum, Serpo, Seinu, ufo Disclosure, UFO alien, disclosure, caret, ufo caret,  alien, aliens, ET, ETs, ET's, flying-saucers, exobiology, exchange, program, exchange-programme, disc, flying-disc, project camelot, bill ryan, ATS, above top secret, paranormal, UFO-disclosure, ufodisclosure, ufo disclosure, reality uncovered, sceptic, skeptic,">
+<meta name="keywords" content="ufo, ufos, ufo's, ,ufoalien, drone, CARET, UFO caret, ufoaliens,alien, aliens,disclosure, aliendisclosure, ufodisclosure,dansmith,ATS, above top secret, reality uncovered, ramproject,UFO,o'hare,o'hareufo, ufo disclosure, ohare,exobiology, exchange-program, , dan, smith, dansmith, flying saucers, project camelot,gordonnovel,ET,serpo,seinu,disclosure,forum,openminds,extraterrestrial,paranormal,skeptic,sceptic">
+
+</body>
+
+</html>
+
+
+
+
+<center>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<br />
+<table width="92%" cellspacing="1" cellpadding="0" border="0" align="center" bgcolor="000000" class="bordercolor">
+<tr>
+<td width="100%">
+<table border="0" width="100%" cellpadding="0" cellspacing="0">
+<tr>
+<td height="50" align="center" class="welcomebg" bgcolor="000000"><font size="+1">Open Minds Forum</font><br />
+<font size="-1">&#171; DRONE MODEL by HPO &#187;</font></td>
+<td class="welcomebg" bgcolor="000000">
+<p><font size="2">
+Welcome Guest.  Please <a href="/index.cgi?action=login">Login</a> or <a href="/index.cgi?action=register">Register</a>.<br/>Jan 6, 2009, 9:04am
+</font><br /></p>
+</td>
+</tr>
+</table>
+</td>
+</tr><tr>
+<td align="center">
+<table width="100%" cellspacing="0" cellpadding="0" align="center">
+<tr>
+<td width="100%" align="center">
+<table border="0" width="100%" cellpadding="3" cellspacing="0" align="center">
+<tr>
+<td class="menubg" valign="middle" bgcolor="272A2F" align="center"><font size="1">
+<a href="/index.cgi"><img src="http://s1.images.proboards.com/menu/home.gif" alt="[Home]" border="0"/></a>&nbsp;<a href="http://help.proboards.com/"><img src="http://s1.images.proboards.com/menu/help.gif" alt="[Help]" border="0"/></a>&nbsp;<a href="/index.cgi?action=search"><img src="http://s1.images.proboards.com/menu/search.gif" alt="[Search]" border="0"/></a>&nbsp;<a href="/index.cgi?action=login"><img src="http://s1.images.proboards.com/menu/login.gif" alt="[Login]" border="0"/></a>&nbsp;<a href="/index.cgi?action=register"><img src="http://s1.images.proboards.com/menu/register.gif" alt="[Register]" border="0"/></a>
+</font></td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+<br />
+
+
+	<center>
+	<script type="text/javascript">
+	GA_googleFillSlot("728x90_ROS");
+	</script>
+	</center><br />
+	
+<br />
+<span id="pagedropmenu" class="nav" style="display: none;" onmouseout="hidePageSpan(event,0);" onmouseover="window.clearTimeout(removePageSpan);"></span>
+drone ufo, drone, saladfingers, CARET, Isaac X, droneufo, Chad, C2C drone
+<center><embed style="width:400px; height:326px;" id="VideoPlayback" type="application/x-shockwave-flash" src="http://video.google.com/googleplayer.swf?docId=-1012673546768303233&hl=en" flashvars=""> </embed>
+
+<br><center><a href="http://tkdavisinvestigations.com/_california_drone_investigation"><b>TK Davis Investigations</b></a><br></center></br>
+
+
+<table width="92%" cellspacing="0" cellpadding="0" align="center">
+  <tr>
+    <td valign="top" width="100%">
+      <br />
+<a href="/index.cgi" class="nav">Open Minds Forum</a> :: <a href="/index.cgi#uforelatedtopics" class="nav">UFO Related Topics</a> :: <a href="/index.cgi?board=cali1" class="nav">California Drone Images / CARET Documents.</a> :: DRONE MODEL by HPO<br/><table border="0" width="100%" cellspacing="0" cellpadding="0" bgcolor="000000" class="bordercolor"><tr><td><table cellpadding="4" cellspacing="1" border="0" width="100%"><tr><td colspan="2" width="100%" class="titlebg" bgcolor="669999"><table cellpadding="0" cellspacing="0" border="0" width="100%"><tr><td width="50%"><font size="1" class="titletext" color="FFFFFF"><a href="/index.cgi?board=cali1&action=display&thread=4221&page=4"><b>&#171;</b></a> <span onmouseover="loadPageSpan(this,'board=cali1&action=display&thread=4221&page=',8,5);" onmouseout="hidePageSpan(event,1);" style="cursor: pointer;" class="pagejump">Page 5 of <a href="/index.cgi?board=cali1&action=display&thread=4221&page=8">8</a></span> <a href="/index.cgi?board=cali1&action=display&thread=4221&page=6"><b>&#187;</b></a> Jump to page&nbsp;&nbsp;<input type="text" size="2" value="5" style="font-size:10px;" name="pageNo1" id="pageNo1" /> <a href="#" onClick="javascript: if ((document.getElementById('pageNo1')).value != '' && (document.getElementById('pageNo1')).value > 0 && (document.getElementById('pageNo1')).value <= 8) {window.location='/index.cgi?board=cali1&action=display&thread=4221&page='+(document.getElementById('pageNo1')).value;} else alert('Invalid page number');" /><b>Go</b></a></font> &nbsp; &nbsp;<a href="javascript:popWindow('searchpopup&board=cali1&thread=4221');"><img src="http://s1.images.proboards.com/search2.gif" alt="[Search This Thread]" border="0"/></a></td><td width="50%" align="right"><a href="/index.cgi?board=cali1&action=sendtopic&thread=4221"><img src="http://s1.images.proboards.com/buttons/sendtopic.gif" alt="[Send Topic To Friend]" border="0"/></a> <a href="/index.cgi?board=cali1&action=print&thread=4221"><img src="http://s1.images.proboards.com/buttons/print.gif" alt="[Print]" border="0"/></a> </td></tr></table></td></tr><tr><td valign="middle" align="left" width="20%" bgcolor="669999" class="catbg"><font size="-1" class="cattext" color="FFFFFF"><img src="http://s1.images.proboards.com/sticky.gif" alt=" " border="0"/> <b>Author</b></font></td><td valign="middle" align="left" bgcolor="669999" class="catbg" width="80%"><font size="-1" class="cattext" color="FFFFFF">Topic: DRONE MODEL by HPO (Read 3,707 times)</font></td></tr><a name="new"></a><tr><td valign="top" align="left" width="20%" bgcolor="272A2F" class="windowbg"><a name="139977"></a>
+<a name="1225591584"></a><b><a href="/index.cgi?action=viewprofile&amp;user=siddreader" class="group0">siddreader</a></b><br/>Long term Peer-Group Member<br/><img src="http://s1.images.proboards.com/starred.gif" alt="*" border="0"/><img src="http://s1.images.proboards.com/starred.gif" alt="*" border="0"/><img src="http://s1.images.proboards.com/starred.gif" alt="*" border="0"/><img src="http://s1.images.proboards.com/starred.gif" alt="*" border="0"/><img src="http://s1.images.proboards.com/starred.gif" alt="*" border="0"/><img src="http://s1.images.proboards.com/starred.gif" alt="*" border="0"/><br/>member is offline<br/><br/><center><img src="http://i236.photobucket.com/albums/ff265/Readers07/hicks.jpg" alt="[avatar]" border="0" width="65" height="65"/><br/><br/><br/></center><br/>Joined: Jul 2008<br/>Gender: Male <img src="http://s1.images.proboards.com/male.gif" alt=" " border="0"/><br/>Posts: 331<br/>Karma: 106</td><td valign="top" align="left" bgcolor="272A2F" class="windowbg" width="80%" height="100%"><table width="100%" height="100%" border="0" cellpadding="2" cellspacing="2"	><tr><td align="left" valign="middle" width="5%"><img src="http://s1.images.proboards.com/xx.gif" alt=" " border="0"/></td><td align="left" valign="middle" width="55%"><font size="2"><b>Re: DRONE MODEL by HPO</b></font><br/><font size="1">&#171; Reply #60 on Nov 2, 2008, 2:06am &#187;</font></td><td align="right" valign="bottom" height="20" width="40%"><font size="-1"></font></td></tr><tr><td colspan="3" valign="top"><hr width="100%" size="1" class="hr"><font size="2">
+<!-- google_ad_section_start -->
+Great work, HPO!<br/><br/>You not only have all the right dimensions in it, but also the writing fits exactly! Thinking, that you only used the fonts of some member here, it is really overwhelming!<br/><br/>Bye for now and for god be the glory!<br/><br/>Sidd
+<!-- google_ad_section_end -->
+</font></td></tr><tr><td valign="bottom" align="left" bgcolor="272A2F" class="windowbg" colspan="3"><table width="100%" border="0"><tr><td align="left"><font size="1"></font></td><td align="right"><font size="1"><a href="/index.cgi?board=cali1&action=display&thread=4221&page=5#139977">Link to Post</a> - <a href="#">Back to Top</a>&nbsp;&nbsp;</font><font size="1"><img src="http://s1.images.proboards.com/ip.gif" alt="IP: " border="0"/> Logged</font></td></tr></table></td></tr></table></td></tr><tr><td valign="top" align="left" width="20%" bgcolor="444444" class="windowbg2"><a name="140032"></a>
+<a name="1225605840"></a><b><a href="/index.cgi?action=viewprofile&amp;user=enlightenedseeker" class="group0">enlightenedseeker</a></b><br/>Founding Contributor<br/><img src="http://s1.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s1.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s1.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s1.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s1.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s1.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s1.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s1.images.proboards.com/starblue.gif" alt="*" border="0"/><br/>member is offline<br/><br/><center><img src="http://i215.photobucket.com/albums/cc191/sys_config/thumbnail46.jpg" alt="[avatar]" border="0" width="100" height="100"/><br/><br/>Free At Last<br/><br/><br/></center><br/>Joined: Feb 2008<br/>Posts: 1,069<br/>Karma: 67</td><td valign="top" align="left" bgcolor="444444" class="windowbg2" width="80%" height="100%"><table width="100%" height="100%" border="0" cellpadding="2" cellspacing="2"	><tr><td align="left" valign="middle" width="5%"><img src="http://s1.images.proboards.com/xx.gif" alt=" " border="0"/></td><td align="left" valign="middle" width="55%"><font size="2"><b>Re: DRONE MODEL by HPO</b></font><br/><font size="1">&#171; Reply #61 on Nov 2, 2008, 6:04am &#187;</font></td><td align="right" valign="bottom" height="20" width="40%"><font size="-1"></font></td></tr><tr><td colspan="3" valign="top"><hr width="100%" size="1" class="hr"><font size="2">
+<!-- google_ad_section_start -->
+Glory be indeed, amazing..he has the eye of a diamond cutter !
+<!-- google_ad_section_end -->
+</font></td></tr><tr><td valign="bottom" align="left" bgcolor="444444" class="windowbg2" colspan="3"><table width="100%" border="0"><tr><td align="left"><font size="1"></font></td><td align="right"><font size="1"><a href="/index.cgi?board=cali1&action=display&thread=4221&page=5#140032">Link to Post</a> - <a href="#">Back to Top</a>&nbsp;&nbsp;</font><font size="1"><img src="http://s1.images.proboards.com/ip.gif" alt="IP: " border="0"/> Logged</font></td></tr></table><font size="1"><hr width="100%" size="1" class="hr"><a href="http://www.Dronehoax.com" target="_blank">www.Dronehoax.com</a> Best Recap of Facts and Inconvenient Truths On the Drones. No application Necessary<br/><img src="http://i137.photobucket.com/albums/q213/DrDil/DroneHoax_com/700px_dh_logo.jpg" alt="[image] " border="0"/></font></td></tr></table></td></tr><tr><td valign="top" align="left" width="20%" bgcolor="272A2F" class="windowbg"><a name="140055"></a>
+<a name="1225629987"></a><b><a href="/index.cgi?action=viewprofile&amp;user=1111" class="group0">1111</a></b><br/>Full Member<br/><img src="http://s1.images.proboards.com/stargreen.gif" alt="*" border="0"/><img src="http://s1.images.proboards.com/stargreen.gif" alt="*" border="0"/><img src="http://s1.images.proboards.com/stargreen.gif" alt="*" border="0"/><br/>member is offline<br/><br/><center><br/><br/><br/></center><br/>Joined: May 2008<br/>Gender: Male <img src="http://s1.images.proboards.com/male.gif" alt=" " border="0"/><br/>Posts: 76<br/>Karma: 34</td><td valign="top" align="left" bgcolor="272A2F" class="windowbg" width="80%" height="100%"><table width="100%" height="100%" border="0" cellpadding="2" cellspacing="2"	><tr><td align="left" valign="middle" width="5%"><img src="http://s1.images.proboards.com/xx.gif" alt=" " border="0"/></td><td align="left" valign="middle" width="55%"><font size="2"><b>Re: DRONE MODEL by HPO</b></font><br/><font size="1">&#171; Reply #62 on Nov 2, 2008, 12:46pm &#187;</font></td><td align="right" valign="bottom" height="20" width="40%"><font size="-1"></font></td></tr><tr><td colspan="3" valign="top"><hr width="100%" size="1" class="hr"><font size="2">
+<!-- google_ad_section_start -->
+I believe HPO's model further proves that the drone is CGI. It highlights the lighting issues even more (when you are an expert with light).<br/><br/>I will try to explain.<br/><br/>As we all know, light reflects. When an object is hit with a strong light, like the Sun, that object then reflects light back. This is why we are able to see the object.<br/><br/>On PICT0016 there is a small shadow under the large arm, close to the main body.<br/> <br/><img src="http://img204.imageshack.us/img204/2164/shadow1ne2.png" alt="[image] " border="0"/><br/><br/>HPO's model doesn't have the small shadow.<br/><br/><img src="http://img219.imageshack.us/img219/3663/noshadow1lz1.png" alt="[image] " border="0"/><br/><br/>The reason HPO's model doesn't have that shadow, is because the light is reflecting off of the main body of the drone, and illuminating the bottom of the arm.<br/><br/><img src="http://img204.imageshack.us/img204/1132/lightrmu3.png" alt="[image] " border="0"/><br/><br/>On the drone in PICT0016, the main body is NOT reflecting this light, <b>BUT IT SHOULD BE</b>. This is a sign of CGI lighting. <br/><br/>In CGI, they call light reflections &quot;bounces&quot;. You can choose how many light bounces you want to render. If you choose 0 bounces during the render, the program will not calculate any light reflections off of objects. The higher you set the bounces in render, the more light will reflect off of objects. Here is an example of a program rendering light, and every pass is adding more bounces:<br/><br/><img src="http://upload.wikimedia.org/wikipedia/commons/f/f2/Radiosity_Progress.png" alt="[image] " border="0"/><br/><br/>The more bounces you add, the more passes are needed, and the longer it takes to render.<br/><br/>My conclusion is that the drone in PICT0016 is a CGI render, which has a very low light bounce/reflection setting, or not enough passes were done during render. Even though the main body of the drone is fully illuminated, it is not reflecting any light where it should, and there is an obvious shadow. This is a sign of fake CGI lighting, and missing light bounces.<br/><br/>A low bounce setting is common, because it cuts down render time, and you can produce images much faster. Also, it would take a super computer to calculate light bounces/reflections and display them like they would be seen in reality. So it is very rare for CGI light reflections to match reality.<br/><br/>Radiosity is the type of light that calculates bounces.<br/><a href="http://en.wikipedia.org/wiki/Radiosity" target="_blank">http://en.wikipedia.org/wiki/Radiosity</a><br/><br/>HPO Model = correct reflections/bounces<br/>PICT0016 = incorrect/missing reflections/bounces<br/><br/>--There is more lighting issues with PICT0016. I will explain later.<br/><br/>The animation below was made by SPF33, and displayed at DRT. I think he forgot to mention he changed the brightness and possibly other settings of HPO's image, so that it better matches PICT0016. These are also the images I used in this post:<br/><br/><img src="http://img291.imageshack.us/img291/2852/pict0016to20081025hpotc1.gif" alt="[image] " border="0"/><br/><br/><br/><br/> <br/><br/>
+<!-- google_ad_section_end -->
+</font></td></tr><tr><td valign="bottom" align="left" bgcolor="272A2F" class="windowbg" colspan="3"><table width="100%" border="0"><tr><td align="left"><font size="1"></font></td><td align="right"><font size="1"><a href="/index.cgi?board=cali1&action=display&thread=4221&page=5#140055">Link to Post</a> - <a href="#">Back to Top</a>&nbsp;&nbsp;</font><font size="1"><img src="http://s1.images.proboards.com/ip.gif" alt="IP: " border="0"/> Logged</font></td></tr></table><font size="1"><hr width="100%" size="1" class="hr">The hoaxers and the die-hards stick out like sore thumbs... lol</font></td></tr></table></td></tr><tr><td valign="top" align="left" width="20%" bgcolor="444444" class="windowbg2"><a name="140062"></a>
+<a name="1225633128"></a><b><a href="/index.cgi?action=viewprofile&amp;user=1111" class="group0">1111</a></b><br/>Full Member<br/><img src="http://s1.images.proboards.com/stargreen.gif" alt="*" border="0"/><img src="http://s1.images.proboards.com/stargreen.gif" alt="*" border="0"/><img src="http://s1.images.proboards.com/stargreen.gif" alt="*" border="0"/><br/>member is offline<br/><br/><center><br/><br/><br/></center><br/>Joined: May 2008<br/>Gender: Male <img src="http://s1.images.proboards.com/male.gif" alt=" " border="0"/><br/>Posts: 76<br/>Karma: 34</td><td valign="top" align="left" bgcolor="444444" class="windowbg2" width="80%" height="100%"><table width="100%" height="100%" border="0" cellpadding="2" cellspacing="2"	><tr><td align="left" valign="middle" width="5%"><img src="http://s1.images.proboards.com/xx.gif" alt=" " border="0"/></td><td align="left" valign="middle" width="55%"><font size="2"><b>Re: DRONE MODEL by HPO</b></font><br/><font size="1">&#171; Reply #63 on Nov 2, 2008, 1:38pm &#187;</font></td><td align="right" valign="bottom" height="20" width="40%"><font size="-1"></font></td></tr><tr><td colspan="3" valign="top"><hr width="100%" size="1" class="hr"><font size="2">
+<!-- google_ad_section_start -->
+There is a very important shadow that is going ignored. Here is the shadow:<br/><br/><img src="http://img136.imageshack.us/img136/2715/importshadbc5.png" alt="[image] " border="0"/><br/><br/>There is only one object that can create this shadow, and it is the large arm. I know this is a shadow because in PICT0017 supposedly taken after PICT0016 doesn't show that shadow:<br/><br/><img src="http://img87.imageshack.us/img87/7326/gonepn9.png" alt="[image] " border="0"/><br/><br/>The shadow is gone, because the drone has tilted.<br/><br/>However, in PICT0015, that shadow is there again:<br/><br/><img src="http://img204.imageshack.us/img204/5210/shad15nq2.png" alt="[image] " border="0"/><br/><br/><br/><b>This proves the shadow is from the drones largest arm/wing!!</b><br/><br/>What this means is, in PICT0016, there is very few directions the light could possibly be, in order to make the shadow of the arm appear in that spot. The image below illustrates the only possible angles of light that would create that shadow:<br/><br/><img src="http://img136.imageshack.us/img136/2415/maxanglene5.png" alt="[image] " border="0"/><br/><br/>Since we know the shadow is from the arm/wing, we can draw lines from the arm to the shadow, and estimate the direction of the light source. The maximum angle of light that would display the shadow there, is the yellow line. This is because it is the end of the arm/wing, and if the angle was more, the arm would not cast a shadow in that spot.  The red lines are other possible light angles that would create that shadow, but they can not be correct because it doesn't match the rest of the image. <br/><br/>This shadow also shows again that the drone has incorrect lighting compared to the telephone pole. There is two different light sources.<br/><br/>Once again, <b>it is a fact that the shadow is created by the arm/wing.</b> That shadow is very important, and missing from HPO's tests.<br/><br/>In PICT0015, the drone appears to be flying level, and the shadow from the arm is showing in the same spot as in PICT0016. This is a clue to the angle of the drone in PICT0016. It appears the light source used on PICT0016 was level with the arm, and the part of the body that is showing the shadow, which is very inconsistent with the light and shadows on the telephone pole.<br/><br/>It's the second smoking gun shadow problem.<br/><br/>
+<!-- google_ad_section_end -->
+</font></td></tr><tr><td valign="bottom" align="left" bgcolor="444444" class="windowbg2" colspan="3"><table width="100%" border="0"><tr><td align="left"><font size="1">&#171; <i>Last Edit:</i> Nov 2, 2008, 1:40pm by <a href="/index.cgi?action=viewprofile&amp;user=1111" class="group0">1111</a> &#187;</font></td><td align="right"><font size="1"><a href="/index.cgi?board=cali1&action=display&thread=4221&page=5#140062">Link to Post</a> - <a href="#">Back to Top</a>&nbsp;&nbsp;</font><font size="1"><img src="http://s1.images.proboards.com/ip.gif" alt="IP: " border="0"/> Logged</font></td></tr></table><font size="1"><hr width="100%" size="1" class="hr">The hoaxers and the die-hards stick out like sore thumbs... lol</font></td></tr></table></td></tr><tr><td valign="top" align="left" width="20%" bgcolor="272A2F" class="windowbg"><a name="140070"></a>
+<a name="1225635692"></a><b><a href="/index.cgi?action=viewprofile&amp;user=1111" class="group0">1111</a></b><br/>Full Member<br/><img src="http://s1.images.proboards.com/stargreen.gif" alt="*" border="0"/><img src="http://s1.images.proboards.com/stargreen.gif" alt="*" border="0"/><img src="http://s1.images.proboards.com/stargreen.gif" alt="*" border="0"/><br/>member is offline<br/><br/><center><br/><br/><br/></center><br/>Joined: May 2008<br/>Gender: Male <img src="http://s1.images.proboards.com/male.gif" alt=" " border="0"/><br/>Posts: 76<br/>Karma: 34</td><td valign="top" align="left" bgcolor="272A2F" class="windowbg" width="80%" height="100%"><table width="100%" height="100%" border="0" cellpadding="2" cellspacing="2"	><tr><td align="left" valign="middle" width="5%"><img src="http://s1.images.proboards.com/xx.gif" alt=" " border="0"/></td><td align="left" valign="middle" width="55%"><font size="2"><b>Re: DRONE MODEL by HPO</b></font><br/><font size="1">&#171; Reply #64 on Nov 2, 2008, 2:21pm &#187;</font></td><td align="right" valign="bottom" height="20" width="40%"><font size="-1"></font></td></tr><tr><td colspan="3" valign="top"><hr width="100%" size="1" class="hr"><font size="2">
+<!-- google_ad_section_start -->
+HPO's model also shows a very long shadow cast by the small fan/nub:<br/><br/><img src="http://img87.imageshack.us/img87/4435/longshadgy4.png" alt="[image] " border="0"/><br/><br/>The above shadow exists because of the angle of the drone to the light. PICT0016 should have something similar, but doesn't. This shows that PICT0016's arm is NOT pointed directly at the light source, which is the only way to get HPO's model to look like PICT0016, and illuminate the body of the drone.<br/><br/>As we all know, PICT0016 has a very large missing shadow under the arm. The only way this is possible, is if the arm is pointed at the Sun. But this would create long shadows off of the fans/nubs like in HPO's model. This proves again, that there is multiple light sources used in PICT0016.<br/><br/><br/><br/>
+<!-- google_ad_section_end -->
+</font></td></tr><tr><td valign="bottom" align="left" bgcolor="272A2F" class="windowbg" colspan="3"><table width="100%" border="0"><tr><td align="left"><font size="1">&#171; <i>Last Edit:</i> Nov 2, 2008, 2:23pm by <a href="/index.cgi?action=viewprofile&amp;user=1111" class="group0">1111</a> &#187;</font></td><td align="right"><font size="1"><a href="/index.cgi?board=cali1&action=display&thread=4221&page=5#140070">Link to Post</a> - <a href="#">Back to Top</a>&nbsp;&nbsp;</font><font size="1"><img src="http://s1.images.proboards.com/ip.gif" alt="IP: " border="0"/> Logged</font></td></tr></table><font size="1"><hr width="100%" size="1" class="hr">The hoaxers and the die-hards stick out like sore thumbs... lol</font></td></tr></table></td></tr><tr><td valign="top" align="left" width="20%" bgcolor="444444" class="windowbg2"><a name="140293"></a>
+<a name="1225703547"></a><b><a href="/index.cgi?action=viewprofile&amp;user=nekitamo" class="group0">nekitamo</a></b><br/>Long term Peer-Group Member<br/><img src="http://s1.images.proboards.com/starred.gif" alt="*" border="0"/><img src="http://s1.images.proboards.com/starred.gif" alt="*" border="0"/><img src="http://s1.images.proboards.com/starred.gif" alt="*" border="0"/><img src="http://s1.images.proboards.com/starred.gif" alt="*" border="0"/><img src="http://s1.images.proboards.com/starred.gif" alt="*" border="0"/><img src="http://s1.images.proboards.com/starred.gif" alt="*" border="0"/><br/>member is offline<br/><br/><center><br/><br/><br/></center><br/>Joined: Jun 2007<br/>Gender: Male <img src="http://s1.images.proboards.com/male.gif" alt=" " border="0"/><br/>Posts: 291<br/>Location: Croatia<br/>Karma: 5</td><td valign="top" align="left" bgcolor="444444" class="windowbg2" width="80%" height="100%"><table width="100%" height="100%" border="0" cellpadding="2" cellspacing="2"	><tr><td align="left" valign="middle" width="5%"><img src="http://s1.images.proboards.com/xx.gif" alt=" " border="0"/></td><td align="left" valign="middle" width="55%"><font size="2"><b>Re: DRONE MODEL by HPO</b></font><br/><font size="1">&#171; Reply #65 on Nov 3, 2008, 9:12am &#187;</font></td><td align="right" valign="bottom" height="20" width="40%"><font size="-1"></font></td></tr><tr><td colspan="3" valign="top"><hr width="100%" size="1" class="hr"><font size="2">
+<!-- google_ad_section_start -->
+Now that you've mentioned it, we have a unique opportunity for an ultimate CG realism test - or rather, HPO has: how about putting Raj's images aside for a while and trying to match the shadows in the above (or some other) model photo by using the same model in 3D software?<br/><br/>I mean, there's a proven, real photograph of an object with an existing, perfectly matching computer 3D model (which could require some additional material and texture adjustments, though) - how better can it get?  If nothing, this could serve as a way to &quot;calibrate&quot; all of the tools in the loop (CG -&gt; scale model -&gt; photo &lt;- photo-realistic render &lt;- CG) for further analysis.<br/><br/>
+<!-- google_ad_section_end -->
+</font></td></tr><tr><td valign="bottom" align="left" bgcolor="444444" class="windowbg2" colspan="3"><table width="100%" border="0"><tr><td align="left"><font size="1">&#171; <i>Last Edit:</i> Nov 3, 2008, 9:25am by <a href="/index.cgi?action=viewprofile&amp;user=nekitamo" class="group0">nekitamo</a> &#187;</font></td><td align="right"><font size="1"><a href="/index.cgi?board=cali1&action=display&thread=4221&page=5#140293">Link to Post</a> - <a href="#">Back to Top</a>&nbsp;&nbsp;</font><font size="1"><img src="http://s1.images.proboards.com/ip.gif" alt="IP: " border="0"/> Logged</font></td></tr></table></td></tr></table></td></tr><tr><td valign="top" align="left" width="20%" bgcolor="272A2F" class="windowbg"><a name="140347"></a>
+<a name="1225728734"></a><b><a href="/index.cgi?action=viewprofile&amp;user=bakosawa" class="group0">Marvin</a></b><br/>Founding Contributor<br/><img src="http://s1.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s1.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s1.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s1.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s1.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s1.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s1.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s1.images.proboards.com/starblue.gif" alt="*" border="0"/><br/>member is offline<br/><br/><center><img src="http://i240.photobucket.com/albums/ff290/instantmartians/Instantmartians1/MarvinHover.gif" alt="[avatar]" border="0" width="100" height="100"/><br/><br/>&quot;To find truth, open your heart.       To find fact, open your mind.&quot;<br/><br/><br/></center><br/>Joined: Oct 2007<br/>Gender: Male <img src="http://s1.images.proboards.com/male.gif" alt=" " border="0"/><br/>Posts: 984<br/>Location: Heart of America<br/>Karma: 103</td><td valign="top" align="left" bgcolor="272A2F" class="windowbg" width="80%" height="100%"><table width="100%" height="100%" border="0" cellpadding="2" cellspacing="2"	><tr><td align="left" valign="middle" width="5%"><img src="http://s1.images.proboards.com/xx.gif" alt=" " border="0"/></td><td align="left" valign="middle" width="55%"><font size="2"><b>Re: DRONE MODEL by HPO</b></font><br/><font size="1">&#171; Reply #66 on Nov 3, 2008, 4:12pm &#187;</font></td><td align="right" valign="bottom" height="20" width="40%"><font size="-1"></font></td></tr><tr><td colspan="3" valign="top"><hr width="100%" size="1" class="hr"><font size="2">
+<!-- google_ad_section_start -->
+<br/><b><a href="/index.cgi?action=gotopost&board=cali1&thread=4221&post=140293">Nov 3, 2008, 9:12am</a>, <a href="/index.cgi?action=viewprofile&amp;user=nekitamo" class="group0">nekitamo</a> wrote:</b><table bgcolor="000000" class="bordercolor" cellspacing="1" width="90%"><tr><td width="100%"><table cellpadding="2" cellspacing="0" class="quote" width="100%"><tr><td width="100%"><font face="Arial,Helvetica" class="quote" size="1">Now that you've mentioned it, we have a unique opportunity for an ultimate CG realism test - or rather, HPO has: how about putting Raj's images aside for a while and trying to match the shadows in the above (or some other) model photo by using the same model in 3D software?<br/><br/>I mean, there's a proven, real photograph of an object with an existing, perfectly matching computer 3D model (which could require some additional material and texture adjustments, though) - how better can it get?  If nothing, this could serve as a way to &quot;calibrate&quot; all of the tools in the loop (CG -&gt; scale model -&gt; photo &lt;- photo-realistic render &lt;- CG) for further analysis.<br/><br/></font></td></tr></table></td></tr></table><br/><br/><br/>Glad to see you posting Nekitamo!<br/><br/>And for your suggestion... I exalt  you.
+<!-- google_ad_section_end -->
+</font></td></tr><tr><td valign="bottom" align="left" bgcolor="272A2F" class="windowbg" colspan="3"><table width="100%" border="0"><tr><td align="left"><font size="1"></font></td><td align="right"><font size="1"><a href="/index.cgi?board=cali1&action=display&thread=4221&page=5#140347">Link to Post</a> - <a href="#">Back to Top</a>&nbsp;&nbsp;</font><font size="1"><img src="http://s1.images.proboards.com/ip.gif" alt="IP: " border="0"/> Logged</font></td></tr></table><font size="1"><hr width="100%" size="1" class="hr">Oh Goody! My Illudiom Pew36 Explosive Space Modulator!<br/><br/><img src="http://i240.photobucket.com/albums/ff290/instantmartians/Instantmartians1/SpaceModulator.gif" alt="[image] " border="0"/><br/><br/>&quot;You naughty earth specimens!&quot;</font></td></tr></table></td></tr><tr><td valign="top" align="left" width="20%" bgcolor="444444" class="windowbg2"><a name="140348"></a>
+<a name="1225728955"></a><b><a href="/index.cgi?action=viewprofile&amp;user=bakosawa" class="group0">Marvin</a></b><br/>Founding Contributor<br/><img src="http://s1.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s1.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s1.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s1.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s1.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s1.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s1.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s1.images.proboards.com/starblue.gif" alt="*" border="0"/><br/>member is offline<br/><br/><center><img src="http://i240.photobucket.com/albums/ff290/instantmartians/Instantmartians1/MarvinHover.gif" alt="[avatar]" border="0" width="100" height="100"/><br/><br/>&quot;To find truth, open your heart.       To find fact, open your mind.&quot;<br/><br/><br/></center><br/>Joined: Oct 2007<br/>Gender: Male <img src="http://s1.images.proboards.com/male.gif" alt=" " border="0"/><br/>Posts: 984<br/>Location: Heart of America<br/>Karma: 103</td><td valign="top" align="left" bgcolor="444444" class="windowbg2" width="80%" height="100%"><table width="100%" height="100%" border="0" cellpadding="2" cellspacing="2"	><tr><td align="left" valign="middle" width="5%"><img src="http://s1.images.proboards.com/xx.gif" alt=" " border="0"/></td><td align="left" valign="middle" width="55%"><font size="2"><b>Re: DRONE MODEL by HPO</b></font><br/><font size="1">&#171; Reply #67 on Nov 3, 2008, 4:15pm &#187;</font></td><td align="right" valign="bottom" height="20" width="40%"><font size="-1"></font></td></tr><tr><td colspan="3" valign="top"><hr width="100%" size="1" class="hr"><font size="2">
+<!-- google_ad_section_start -->
+I like RoH's work over at the DRT (the GIF). <br/><br/>I wish HPO's model was darkened a bit before being &quot;shopped&quot; in with the pole.<br/><br/>RoH, If you reading this... would you post the GIF over here?<br/><br/>Best regards,<br/><br/>Marvin
+<!-- google_ad_section_end -->
+</font></td></tr><tr><td valign="bottom" align="left" bgcolor="444444" class="windowbg2" colspan="3"><table width="100%" border="0"><tr><td align="left"><font size="1"></font></td><td align="right"><font size="1"><a href="/index.cgi?board=cali1&action=display&thread=4221&page=5#140348">Link to Post</a> - <a href="#">Back to Top</a>&nbsp;&nbsp;</font><font size="1"><img src="http://s1.images.proboards.com/ip.gif" alt="IP: " border="0"/> Logged</font></td></tr></table><font size="1"><hr width="100%" size="1" class="hr">Oh Goody! My Illudiom Pew36 Explosive Space Modulator!<br/><br/><img src="http://i240.photobucket.com/albums/ff290/instantmartians/Instantmartians1/SpaceModulator.gif" alt="[image] " border="0"/><br/><br/>&quot;You naughty earth specimens!&quot;</font></td></tr></table></td></tr><tr><td valign="top" align="left" width="20%" bgcolor="272A2F" class="windowbg"><a name="140366"></a>
+<a name="1225733986"></a><b><a href="/index.cgi?action=viewprofile&amp;user=jeddyhi" class="group7">jeddyhi</a></b><br/>Goldstar Contributer Award<br/><img src="http://s1.images.proboards.com/star.gif" alt="*" border="0"/><img src="http://s1.images.proboards.com/star.gif" alt="*" border="0"/><img src="http://s1.images.proboards.com/star.gif" alt="*" border="0"/><img src="http://s1.images.proboards.com/star.gif" alt="*" border="0"/><img src="http://s1.images.proboards.com/star.gif" alt="*" border="0"/><br/>Forum Co-Founder<br/>member is offline<br/><br/><center><img src="http://i83.photobucket.com/albums/j311/jeddyhi/Star-Trek-resized-128.jpg" alt="[avatar]" border="0" width="100" height="100"/><br/><br/><br/></center><br/>Joined: Nov 2008<br/>Gender: Male <img src="http://s1.images.proboards.com/male.gif" alt=" " border="0"/><br/>Posts: 3,417<br/>Location: Ohio, USA<br/>Karma: 13</td><td valign="top" align="left" bgcolor="272A2F" class="windowbg" width="80%" height="100%"><table width="100%" height="100%" border="0" cellpadding="2" cellspacing="2"	><tr><td align="left" valign="middle" width="5%"><img src="http://s1.images.proboards.com/xx.gif" alt=" " border="0"/></td><td align="left" valign="middle" width="55%"><font size="2"><b>Re: DRONE MODEL by HPO</b></font><br/><font size="1">&#171; Reply #68 on Nov 3, 2008, 5:39pm &#187;</font></td><td align="right" valign="bottom" height="20" width="40%"><font size="-1"></font></td></tr><tr><td colspan="3" valign="top"><hr width="100%" size="1" class="hr"><font size="2">
+<!-- google_ad_section_start -->
+<br/><b><a href="/index.cgi?action=gotopost&board=cali1&thread=4221&post=140348">Nov 3, 2008, 4:15pm</a>, <a href="/index.cgi?action=viewprofile&amp;user=bakosawa" class="group0">Marvin</a> wrote:</b><table bgcolor="000000" class="bordercolor" cellspacing="1" width="90%"><tr><td width="100%"><table cellpadding="2" cellspacing="0" class="quote" width="100%"><tr><td width="100%"><font face="Arial,Helvetica" class="quote" size="1">I like RoH's work over at the DRT (the GIF). <br/><br/>I wish HPO's model was darkened a bit before being &quot;shopped&quot; in with the pole.<br/><br/>RoH, If you reading this... would you post the GIF over here?<br/><br/>Best regards,<br/><br/>Marvin</font></td></tr></table></td></tr></table><br/><br/>Here is the link to the gif that RoH has hosted at photobucket.<br/><br/><a href="http://i209.photobucket.com/albums/bb6/RoH_bucket/GIF%20Animasjoner/PICT0016HPOSALAD.gif" target="_blank"> Link</a><br/><br/>It is an excellent gif. Great work!<br/><br/>If RoH has any objection about posting the link, I will promptly remove it.  <img src="http://s1.images.proboards.com/wink.gif" alt=";)" border="0"/>
+<!-- google_ad_section_end -->
+</font></td></tr><tr><td valign="bottom" align="left" bgcolor="272A2F" class="windowbg" colspan="3"><table width="100%" border="0"><tr><td align="left"><font size="1"></font></td><td align="right"><font size="1"><a href="/index.cgi?board=cali1&action=display&thread=4221&page=5#140366">Link to Post</a> - <a href="#">Back to Top</a>&nbsp;&nbsp;</font><font size="1"><img src="http://s1.images.proboards.com/ip.gif" alt="IP: " border="0"/> Logged</font></td></tr></table><font size="1"><hr width="100%" size="1" class="hr">&quot;Some of us want to talk about it, and some of us don't. Some of us want to cry about it once in a while, and some of us won't. But it's all there,&quot;   -Donald George, WWII Veteran at the Jerry L. Pettis Memorial Veterans Medical Center in Loma Linda, California. November, 2008<br/><br/></font></td></tr></table></td></tr><tr><td valign="top" align="left" width="20%" bgcolor="444444" class="windowbg2"><a name="140375"></a>
+<a name="1225735520"></a><b><a href="/index.cgi?action=viewprofile&amp;user=spf33" class="group9">spf33</a></b><br/>Medal of Initiative Award<br/><img src="http://s1.images.proboards.com/star.gif" alt="*" border="0"/><img src="http://s1.images.proboards.com/star.gif" alt="*" border="0"/><img src="http://s1.images.proboards.com/star.gif" alt="*" border="0"/><img src="http://s1.images.proboards.com/star.gif" alt="*" border="0"/><img src="http://s1.images.proboards.com/star.gif" alt="*" border="0"/><br/>member is offline<br/><br/><center><img src="http://img168.imageshack.us/img168/4981/paclomfrv8.gif" alt="[avatar]" border="0" width="99" height="99"/><br/><br/><br/></center><br/>Joined: May 2007<br/>Gender: Male <img src="http://s1.images.proboards.com/male.gif" alt=" " border="0"/><br/>Posts: 752<br/>Karma: 63</td><td valign="top" align="left" bgcolor="444444" class="windowbg2" width="80%" height="100%"><table width="100%" height="100%" border="0" cellpadding="2" cellspacing="2"	><tr><td align="left" valign="middle" width="5%"><img src="http://s1.images.proboards.com/xx.gif" alt=" " border="0"/></td><td align="left" valign="middle" width="55%"><font size="2"><b>Re: DRONE MODEL by HPO</b></font><br/><font size="1">&#171; Reply #69 on Nov 3, 2008, 6:05pm &#187;</font></td><td align="right" valign="bottom" height="20" width="40%"><font size="-1"></font></td></tr><tr><td colspan="3" valign="top"><hr width="100%" size="1" class="hr"><font size="2">
+<!-- google_ad_section_start -->
+<br/><b><a href="/index.cgi?action=gotopost&board=cali1&thread=4221&post=140293">Nov 3, 2008, 9:12am</a>, <a href="/index.cgi?action=viewprofile&amp;user=nekitamo" class="group0">nekitamo</a> wrote:</b><table bgcolor="000000" class="bordercolor" cellspacing="1" width="90%"><tr><td width="100%"><table cellpadding="2" cellspacing="0" class="quote" width="100%"><tr><td width="100%"><font face="Arial,Helvetica" class="quote" size="1">we have a unique opportunity for an ultimate CG realism test - or rather, HPO has: how about putting Raj's images aside for a while and trying to match the shadows in the above (or some other) model photo by using the same model in 3D software?'</font></td></tr></table></td></tr></table><br/><br/>i know kris mentioned wanting to do this a few days back, too.<br/><br/>my curiosity is more abundant than my freetime, but i'd be up for the challenge.<br/><br/>so we would need, at the least,  from hpo:<br/><br/>- an unaltered photograph of the drone model outside in the sun<br/>- exact measurements of the physical drone model<br/>- exif data; camera model, pixel dimensions, focal length, fov, shutter speed, aperture, time\date, etc.<br/>- rough lat\long location of photo<br/>- distance of camera to subject<br/><br/>
+<!-- google_ad_section_end -->
+</font></td></tr><tr><td valign="bottom" align="left" bgcolor="444444" class="windowbg2" colspan="3"><table width="100%" border="0"><tr><td align="left"><font size="1"></font></td><td align="right"><font size="1"><a href="/index.cgi?board=cali1&action=display&thread=4221&page=5#140375">Link to Post</a> - <a href="#">Back to Top</a>&nbsp;&nbsp;</font><font size="1"><img src="http://s1.images.proboards.com/ip.gif" alt="IP: " border="0"/> Logged</font></td></tr></table></td></tr></table></td></tr><tr><td valign="top" align="left" width="20%" bgcolor="272A2F" class="windowbg"><a name="140395"></a>
+<a name="1225740555"></a><b><a href="/index.cgi?action=viewprofile&amp;user=hpo" class="group0">hpo</a></b><br/>Full Member<br/><img src="http://s1.images.proboards.com/stargreen.gif" alt="*" border="0"/><img src="http://s1.images.proboards.com/stargreen.gif" alt="*" border="0"/><img src="http://s1.images.proboards.com/stargreen.gif" alt="*" border="0"/><br/>member is offline<br/><br/><center><img src="http://i329.photobucket.com/albums/l380/HPO_2008/A1-05.gif" alt="[avatar]" border="0" width="100" height="100"/><br/><br/><br/></center><br/>Joined: Jun 2007<br/>Gender: Male <img src="http://s1.images.proboards.com/male.gif" alt=" " border="0"/><br/>Posts: 70<br/>Location: The netherlands<br/>Karma: 17</td><td valign="top" align="left" bgcolor="272A2F" class="windowbg" width="80%" height="100%"><table width="100%" height="100%" border="0" cellpadding="2" cellspacing="2"	><tr><td align="left" valign="middle" width="5%"><img src="http://s1.images.proboards.com/xx.gif" alt=" " border="0"/></td><td align="left" valign="middle" width="55%"><font size="2"><b>Re: DRONE MODEL by HPO</b></font><br/><font size="1">&#171; Reply #70 on Nov 3, 2008, 7:29pm &#187;</font></td><td align="right" valign="bottom" height="20" width="40%"><font size="-1"></font></td></tr><tr><td colspan="3" valign="top"><hr width="100%" size="1" class="hr"><font size="2">
+<!-- google_ad_section_start -->
+<br/><b><a href="/index.cgi?action=gotopost&board=cali1&thread=4221&post=140366">Nov 3, 2008, 5:39pm</a>, <a href="/index.cgi?action=viewprofile&amp;user=jeddyhi" class="group7">jeddyhi</a> wrote:</b><table bgcolor="000000" class="bordercolor" cellspacing="1" width="90%"><tr><td width="100%"><table cellpadding="2" cellspacing="0" class="quote" width="100%"><tr><td width="100%"><font face="Arial,Helvetica" class="quote" size="1"><br/>Here is the link to the gif that RoH has hosted at photobucket.<br/><br/><a href="http://i209.photobucket.com/albums/bb6/RoH_bucket/GIF%20Animasjoner/PICT0016HPOSALAD.gif" target="_blank"> Link</a><br/><br/>It is an excellent gif. Great work!<br/><br/></font></td></tr></table></td></tr></table><br/><br/>It's indeed a great gif !!<br/><br/><br/><b><a href="/index.cgi?action=gotopost&board=cali1&thread=4221&post=140375">Nov 3, 2008, 6:05pm</a>, <a href="/index.cgi?action=viewprofile&amp;user=spf33" class="group9">spf33</a> wrote:</b><table bgcolor="000000" class="bordercolor" cellspacing="1" width="90%"><tr><td width="100%"><table cellpadding="2" cellspacing="0" class="quote" width="100%"><tr><td width="100%"><font face="Arial,Helvetica" class="quote" size="1"><br/><b><a href="/index.cgi?action=gotopost&board=cali1&thread=4221&post=140293">Nov 3, 2008, 9:12am</a>, <a href="/index.cgi?action=viewprofile&amp;user=nekitamo" class="group0">nekitamo</a> wrote:</b><table bgcolor="000000" class="bordercolor" cellspacing="1" width="90%"><tr><td width="100%"><table cellpadding="2" cellspacing="0" class="quote" width="100%"><tr><td width="100%"><font face="Arial,Helvetica" class="quote" size="1">we have a unique opportunity for an ultimate CG realism test - or rather, HPO has: how about putting Raj's images aside for a while and trying to match the shadows in the above (or some other) model photo by using the same model in 3D software?'</font></td></tr></table></td></tr></table><br/><br/>i know kris mentioned wanting to do this a few days back, too.<br/><br/>my curiosity is more abundant than my freetime, but i'd be up for the challenge.<br/><br/>so we would need, at the least,  from hpo:<br/><br/>- an unaltered photograph of the drone model outside in the sun<br/>- exact measurements of the physical drone model<br/>- exif data; camera model, pixel dimensions, focal length, fov, shutter speed, aperture, time\date, etc.<br/>- rough lat\long location of photo<br/>- distance of camera to subject<br/><br/></font></td></tr></table></td></tr></table><br/><br/>I think Kris wants to have the hole scene, but the things you mentioned I can give you.<br/>Except the exact lat/long, I want to keep our privacy if you don't mind, the rough lat/long are <img src="http://i329.photobucket.com/albums/l380/HPO_2008/lat_long.jpg" alt="[image] " border="0"/><br/><br/>The picture below is made with a program named sunspot.<br/><br/><a href="http://www.spoorzoeker.nu/software/sunspot/sunspot.zip" target="_blank">http://www.spoorzoeker.nu/software/sunspot/sunspot.zip</a><br/><br/>It's in Dutch, but the things you have to fill in the ini file are -&gt; date, time difference from GMT , Long/Lat, and DeltaT.<br/><br/>Then you get the picture below without the red lines and characters but that is the way you must read it.<br/><br/>The 25th of October was the last day of the European daylight saving time so it was GMT +2<br/><br/><img src="http://i329.photobucket.com/albums/l380/HPO_2008/20081025_1727.jpg" alt="[image] " border="0"/><br/><br/>The picture below is the spot the picture is taken with the correct angle in relation to the North.<br/><br/><img src="http://i329.photobucket.com/albums/l380/HPO_2008/Googleearth_company.jpg" alt="[image] " border="0"/><br/><br/>The Exif from the Old Sony Cybershot DSC-F717 , this is a different camera then the camera used for the pictures in the first page of this  topic, because the sony has a tilting screen this way I can hold the camera at ground level while looking at the screen.<br/><br/><font color="Red">ImageDescription - <br/>Make - SONY<br/>Model - CYBERSHOT<br/>Orientation - Top left<br/>XResolution - 72<br/>YResolution - 72<br/>ResolutionUnit - Inch<br/>DateTime - 2008:10:25 17:27:26<br/>YCbCrPositioning - Co-Sited<br/>ExifOffset - 232<br/>ExposureTime - 1/500 seconds<br/>FNumber - 4.00<br/>ExposureProgram - Normal program<br/>ISOSpeedRatings - 100<br/>ExifVersion - 0220<br/>DateTimeOriginal - 2008:10:25 17:27:26<br/>DateTimeDigitized - 2008:10:25 17:27:26<br/>ComponentsConfiguration - YCbCr<br/>CompressedBitsPerPixel - 2 (bits/pixel)<br/>ExposureBiasValue - 0.00<br/>MaxApertureValue - F 2.04<br/>MeteringMode - Multi-segment<br/>LightSource - Auto<br/>Flash - Not fired<br/>FocalLength - 9.70 mm<br/>FlashPixVersion - 0100<br/>ColorSpace - sRGB<br/>ExifImageWidth - 2560<br/>ExifImageHeight - 1920<br/>InteroperabilityOffset - 650<br/>FileSource - DSC - Digital still camera<br/>SceneType - A directly photographed image<br/>CustomRendered - Normal process<br/>ExposureMode - Auto<br/>White Balance - Auto<br/>SceneCaptureType - Standard<br/><br/>Thumbnail: - <br/>Compression - 6 (JPG)<br/>Make - SONY<br/>Model - CYBERSHOT<br/>Orientation - Top left<br/>XResolution - 72<br/>YResolution - 72<br/>ResolutionUnit - Inch<br/>DateTime - 2008:10:25 17:27:26<br/>JpegIFOffset - 873<br/>JpegIFByteCount - 1839<br/></font><br/><br/>The exact lenght of the drone is 68 cm from tip to tip, and the distance from camera to object is 120 cm<br/><br/>The original picture (with a little bit more compression for uploading to photobucket):<br/><br/><img src="http://i329.photobucket.com/albums/l380/HPO_2008/DSC09989.jpg" alt="[image] " border="0"/><br/><br/>
+<!-- google_ad_section_end -->
+</font></td></tr><tr><td valign="bottom" align="left" bgcolor="272A2F" class="windowbg" colspan="3"><table width="100%" border="0"><tr><td align="left"><font size="1"></font></td><td align="right"><font size="1"><a href="/index.cgi?board=cali1&action=display&thread=4221&page=5#140395">Link to Post</a> - <a href="#">Back to Top</a>&nbsp;&nbsp;</font><font size="1"><img src="http://s1.images.proboards.com/ip.gif" alt="IP: " border="0"/> Logged</font></td></tr></table></td></tr></table></td></tr><tr><td valign="top" align="left" width="20%" bgcolor="444444" class="windowbg2"><a name="140399"></a>
+<a name="1225741851"></a><b><a href="/index.cgi?action=viewprofile&amp;user=dragonfire" class="group4">Dragonfire</a></b><br/>Moderator<br/><img src="http://s1.images.proboards.com/star.gif" alt="*" border="0"/><img src="http://s1.images.proboards.com/star.gif" alt="*" border="0"/><img src="http://s1.images.proboards.com/star.gif" alt="*" border="0"/><img src="http://s1.images.proboards.com/star.gif" alt="*" border="0"/><img src="http://s1.images.proboards.com/star.gif" alt="*" border="0"/><img src="http://s1.images.proboards.com/star.gif" alt="*" border="0"/><br/>member is offline<br/><br/><center><img src="http://i109.photobucket.com/albums/n77/jjohnston1_2006/Dragonphyr005.jpg" alt="[avatar]" border="0" width="100" height="100"/><br/><br/>Keep your C10H12N2O flowing<br/><br/><br/></center><br/>Joined: Apr 2006<br/>Posts: 3,535<br/>Location: Closer than you think<br/>Karma: 31</td><td valign="top" align="left" bgcolor="444444" class="windowbg2" width="80%" height="100%"><table width="100%" height="100%" border="0" cellpadding="2" cellspacing="2"	><tr><td align="left" valign="middle" width="5%"><img src="http://s1.images.proboards.com/xx.gif" alt=" " border="0"/></td><td align="left" valign="middle" width="55%"><font size="2"><b>Re: DRONE MODEL by HPO</b></font><br/><font size="1">&#171; Reply #71 on Nov 3, 2008, 7:50pm &#187;</font></td><td align="right" valign="bottom" height="20" width="40%"><font size="-1"></font></td></tr><tr><td colspan="3" valign="top"><hr width="100%" size="1" class="hr"><font size="2">
+<!-- google_ad_section_start -->
+HPO,<br/>I may have missed it, but how much time did you actually put into making your model?<br/><br/>
+<!-- google_ad_section_end -->
+</font></td></tr><tr><td valign="bottom" align="left" bgcolor="444444" class="windowbg2" colspan="3"><table width="100%" border="0"><tr><td align="left"><font size="1"></font></td><td align="right"><font size="1"><a href="/index.cgi?board=cali1&action=display&thread=4221&page=5#140399">Link to Post</a> - <a href="#">Back to Top</a>&nbsp;&nbsp;</font><font size="1"><img src="http://s1.images.proboards.com/ip.gif" alt="IP: " border="0"/> Logged</font></td></tr></table><font size="1"><hr width="100%" size="1" class="hr">If your not part of the solution, Your part of the precipitate.</font></td></tr></table></td></tr><tr><td valign="top" align="left" width="20%" bgcolor="272A2F" class="windowbg"><a name="140400"></a>
+<a name="1225742003"></a><b><a href="/index.cgi?action=viewprofile&amp;user=enlightenedseeker" class="group0">enlightenedseeker</a></b><br/>Founding Contributor<br/><img src="http://s1.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s1.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s1.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s1.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s1.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s1.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s1.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s1.images.proboards.com/starblue.gif" alt="*" border="0"/><br/>member is offline<br/><br/><center><img src="http://i215.photobucket.com/albums/cc191/sys_config/thumbnail46.jpg" alt="[avatar]" border="0" width="100" height="100"/><br/><br/>Free At Last<br/><br/><br/></center><br/>Joined: Feb 2008<br/>Posts: 1,069<br/>Karma: 67</td><td valign="top" align="left" bgcolor="272A2F" class="windowbg" width="80%" height="100%"><table width="100%" height="100%" border="0" cellpadding="2" cellspacing="2"	><tr><td align="left" valign="middle" width="5%"><img src="http://s1.images.proboards.com/xx.gif" alt=" " border="0"/></td><td align="left" valign="middle" width="55%"><font size="2"><b>Re: DRONE MODEL by HPO</b></font><br/><font size="1">&#171; Reply #72 on Nov 3, 2008, 7:53pm &#187;</font></td><td align="right" valign="bottom" height="20" width="40%"><font size="-1"></font></td></tr><tr><td colspan="3" valign="top"><hr width="100%" size="1" class="hr"><font size="2">
+<!-- google_ad_section_start -->
+so can someone  run by us again what the purpose and goal would be <br/>for this excercise. I do not think that nice as HPOs model is, that we are talking about <br/>neutral parties, both are DRT centric, and we already have seen how exif data has been manipulated, and  <br/>gracious as spf33 gesture is, that also is not an unbiased either, if the past record is any indicator.<br/>So again , we put ourselves in the waiting mode..  <br/>.arent the results of what we see with the model sufficient?<br/>I would like therefore to know what the goal would be..other than keeping<br/>the buzz alive that makes it worthwhile waiting for or make this less a hoax. I just want to be on the same page..<br/>Thanx<br/><br/><br/><br/><br/>
+<!-- google_ad_section_end -->
+</font></td></tr><tr><td valign="bottom" align="left" bgcolor="272A2F" class="windowbg" colspan="3"><table width="100%" border="0"><tr><td align="left"><font size="1">&#171; <i>Last Edit:</i> Nov 3, 2008, 7:57pm by <a href="/index.cgi?action=viewprofile&amp;user=enlightenedseeker" class="group0">enlightenedseeker</a> &#187;</font></td><td align="right"><font size="1"><a href="/index.cgi?board=cali1&action=display&thread=4221&page=5#140400">Link to Post</a> - <a href="#">Back to Top</a>&nbsp;&nbsp;</font><font size="1"><img src="http://s1.images.proboards.com/ip.gif" alt="IP: " border="0"/> Logged</font></td></tr></table><font size="1"><hr width="100%" size="1" class="hr"><a href="http://www.Dronehoax.com" target="_blank">www.Dronehoax.com</a> Best Recap of Facts and Inconvenient Truths On the Drones. No application Necessary<br/><img src="http://i137.photobucket.com/albums/q213/DrDil/DroneHoax_com/700px_dh_logo.jpg" alt="[image] " border="0"/></font></td></tr></table></td></tr><tr><td valign="top" align="left" width="20%" bgcolor="444444" class="windowbg2"><a name="140401"></a>
+<a name="1225742638"></a><b><a href="/index.cgi?action=viewprofile&amp;user=spf33" class="group9">spf33</a></b><br/>Medal of Initiative Award<br/><img src="http://s1.images.proboards.com/star.gif" alt="*" border="0"/><img src="http://s1.images.proboards.com/star.gif" alt="*" border="0"/><img src="http://s1.images.proboards.com/star.gif" alt="*" border="0"/><img src="http://s1.images.proboards.com/star.gif" alt="*" border="0"/><img src="http://s1.images.proboards.com/star.gif" alt="*" border="0"/><br/>member is offline<br/><br/><center><img src="http://img168.imageshack.us/img168/4981/paclomfrv8.gif" alt="[avatar]" border="0" width="99" height="99"/><br/><br/><br/></center><br/>Joined: May 2007<br/>Gender: Male <img src="http://s1.images.proboards.com/male.gif" alt=" " border="0"/><br/>Posts: 752<br/>Karma: 63</td><td valign="top" align="left" bgcolor="444444" class="windowbg2" width="80%" height="100%"><table width="100%" height="100%" border="0" cellpadding="2" cellspacing="2"	><tr><td align="left" valign="middle" width="5%"><img src="http://s1.images.proboards.com/xx.gif" alt=" " border="0"/></td><td align="left" valign="middle" width="55%"><font size="2"><b>Re: DRONE MODEL by HPO</b></font><br/><font size="1">&#171; Reply #73 on Nov 3, 2008, 8:03pm &#187;</font></td><td align="right" valign="bottom" height="20" width="40%"><font size="-1"></font></td></tr><tr><td colspan="3" valign="top"><hr width="100%" size="1" class="hr"><font size="2">
+<!-- google_ad_section_start -->
+<br/><b><a href="/index.cgi?action=gotopost&board=cali1&thread=4221&post=140395">Nov 3, 2008, 7:29pm</a>, <a href="/index.cgi?action=viewprofile&amp;user=hpo" class="group0">hpo</a> wrote:</b><table bgcolor="000000" class="bordercolor" cellspacing="1" width="90%"><tr><td width="100%"><table cellpadding="2" cellspacing="0" class="quote" width="100%"><tr><td width="100%"><font face="Arial,Helvetica" class="quote" size="1"><br/>The exact lenght of the drone is 68 cm from tip to tip, and the distance from camera to object is 120 cm<br/></font></td></tr></table></td></tr></table><br/><br/>excellent, thanks for the info hpo.<br/><br/>ok, even just quickly throwing together a new scene with the provided specs, i can tell most recent version of your 3d model that i am using has changed a bit from the model used in the photo.<br/><br/>the most recent version i have of your model is dated 6-9-2008 11:24pm.<br/><br/>can you supply the most recent mesh?<br/><br/><br/>
+<!-- google_ad_section_end -->
+</font></td></tr><tr><td valign="bottom" align="left" bgcolor="444444" class="windowbg2" colspan="3"><table width="100%" border="0"><tr><td align="left"><font size="1">&#171; <i>Last Edit:</i> Nov 3, 2008, 8:04pm by <a href="/index.cgi?action=viewprofile&amp;user=spf33" class="group9">spf33</a> &#187;</font></td><td align="right"><font size="1"><a href="/index.cgi?board=cali1&action=display&thread=4221&page=5#140401">Link to Post</a> - <a href="#">Back to Top</a>&nbsp;&nbsp;</font><font size="1"><img src="http://s1.images.proboards.com/ip.gif" alt="IP: " border="0"/> Logged</font></td></tr></table></td></tr></table></td></tr><tr><td valign="top" align="left" width="20%" bgcolor="272A2F" class="windowbg"><a name="140403"></a>
+<a name="1225742915"></a><b><a href="/index.cgi?action=viewprofile&amp;user=dragonfire" class="group4">Dragonfire</a></b><br/>Moderator<br/><img src="http://s1.images.proboards.com/star.gif" alt="*" border="0"/><img src="http://s1.images.proboards.com/star.gif" alt="*" border="0"/><img src="http://s1.images.proboards.com/star.gif" alt="*" border="0"/><img src="http://s1.images.proboards.com/star.gif" alt="*" border="0"/><img src="http://s1.images.proboards.com/star.gif" alt="*" border="0"/><img src="http://s1.images.proboards.com/star.gif" alt="*" border="0"/><br/>member is offline<br/><br/><center><img src="http://i109.photobucket.com/albums/n77/jjohnston1_2006/Dragonphyr005.jpg" alt="[avatar]" border="0" width="100" height="100"/><br/><br/>Keep your C10H12N2O flowing<br/><br/><br/></center><br/>Joined: Apr 2006<br/>Posts: 3,535<br/>Location: Closer than you think<br/>Karma: 31</td><td valign="top" align="left" bgcolor="272A2F" class="windowbg" width="80%" height="100%"><table width="100%" height="100%" border="0" cellpadding="2" cellspacing="2"	><tr><td align="left" valign="middle" width="5%"><img src="http://s1.images.proboards.com/xx.gif" alt=" " border="0"/></td><td align="left" valign="middle" width="55%"><font size="2"><b>Re: DRONE MODEL by HPO</b></font><br/><font size="1">&#171; Reply #74 on Nov 3, 2008, 8:08pm &#187;</font></td><td align="right" valign="bottom" height="20" width="40%"><font size="-1"></font></td></tr><tr><td colspan="3" valign="top"><hr width="100%" size="1" class="hr"><font size="2">
+<!-- google_ad_section_start -->
+<br/><b><a href="/index.cgi?action=gotopost&board=cali1&thread=4221&post=140400">Nov 3, 2008, 7:53pm</a>, <a href="/index.cgi?action=viewprofile&amp;user=enlightenedseeker" class="group0">enlightenedseeker</a> wrote:</b><table bgcolor="000000" class="bordercolor" cellspacing="1" width="90%"><tr><td width="100%"><table cellpadding="2" cellspacing="0" class="quote" width="100%"><tr><td width="100%"><font face="Arial,Helvetica" class="quote" size="1">so can someone  run by us again what the purpose and goal would be <br/>for this excercise. I do not think that nice as HPOs model is, that we are talking about <br/>neutral parties, both are DRT centric, and we already have seen how exif data has been manipulated, and  <br/>gracious as spf33 gesture is, that also is not an unbiased either, if the past record is any indicator.<br/>So again , we put ourselves in the waiting mode..  <br/>.arent the results of what we see with the model sufficient?<br/>I would like therefore to know what the goal would be..other than keeping<br/>the buzz alive that makes it worthwhile waiting for or make this less a hoax. I just want to be on the same page..<br/>Thanx </font></td></tr></table></td></tr></table><br/><br/>Verification, one way or the other  <img src="http://s1.images.proboards.com/wink.gif" alt=";)" border="0"/>  <img src="http://s1.images.proboards.com/grin.gif" alt=";D" border="0"/><br/>
+<!-- google_ad_section_end -->
+</font></td></tr><tr><td valign="bottom" align="left" bgcolor="272A2F" class="windowbg" colspan="3"><table width="100%" border="0"><tr><td align="left"><font size="1"></font></td><td align="right"><font size="1"><a href="/index.cgi?board=cali1&action=display&thread=4221&page=5#140403">Link to Post</a> - <a href="#">Back to Top</a>&nbsp;&nbsp;</font><font size="1"><img src="http://s1.images.proboards.com/ip.gif" alt="IP: " border="0"/> Logged</font></td></tr></table><font size="1"><hr width="100%" size="1" class="hr">If your not part of the solution, Your part of the precipitate.</font></td></tr></table></td></tr><tr><td colspan="2" width="100%" class="titlebg" bgcolor="669999"><table cellpadding="0" cellspacing="0" border="0" width="100%"><tr><td width="50%"><font size="1" class="titletext" color="FFFFFF"><a href="/index.cgi?board=cali1&action=display&thread=4221&page=4"><b>&#171;</b></a> <span onmouseover="loadPageSpan(this,'board=cali1&action=display&thread=4221&page=',8,5);" onmouseout="hidePageSpan(event,1);" style="cursor: pointer;" class="pagejump">Page 5 of <a href="/index.cgi?board=cali1&action=display&thread=4221&page=8">8</a></span> <a href="/index.cgi?board=cali1&action=display&thread=4221&page=6"><b>&#187;</b></a> Jump to page&nbsp;&nbsp;<input type="text" size="2" value="5" style="font-size:10px;" name="pageNo2" id="pageNo2" /> <a href="#" onClick="javascript: if ((document.getElementById('pageNo2')).value != '' && (document.getElementById('pageNo2')).value > 0 && (document.getElementById('pageNo2')).value <= 8) {window.location='/index.cgi?board=cali1&action=display&thread=4221&page='+(document.getElementById('pageNo2')).value;} else alert('Invalid page number');" /><b>Go</b></a> </font> &nbsp; &nbsp;<a href="javascript:popWindow('searchpopup&board=cali1&thread=4221');"><img src="http://s1.images.proboards.com/search2.gif" alt="[Search This Thread]" border="0"/></a></td><td width="50%" align="right"><a href="/index.cgi?board=cali1&action=sendtopic&thread=4221"><img src="http://s1.images.proboards.com/buttons/sendtopic.gif" alt="[Send Topic To Friend]" border="0"/></a> <a href="/index.cgi?board=cali1&action=print&thread=4221"><img src="http://s1.images.proboards.com/buttons/print.gif" alt="[Print]" border="0"/></a> </td></tr></table></td></tr></table></td></tr></table>       <table width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td align="right"><select id="forumjump" onchange="if(this.options[this.selectedIndex].value) window.location=this.options[this.selectedIndex].value;"><option value="">Forum Jump</option><option value="">--------------------</option><option value="/index.cgi">&#187; Home</option><option value="">--------------------</option><option value="/index.cgi#general">&#187; General</option><option value="">--------------------</option><option value="/index.cgi?board=omies">- The 'OMies' - 2008</option><option value="/index.cgi?board=general">- General Discussion</option><option value="/index.cgi?board=rules">- General Board Rules Regarding Posting</option><option value="/index.cgi?board=chat">- CHAT  (OMF Members Only)</option><option value="/index.cgi?board=specann">- VERY Special Announcements!</option><option value="/index.cgi?board=newmembers">- New Members, Welcome to OM</option><option value="/index.cgi?board=vault">- Archive</option><option value="/index.cgi?board=flap52"> --- UFO Flap of 'Fifty-Two / Beyond ALL doubt</option><option value="/index.cgi?board=staggs"> --- "Lunar Eclipse UFO" - Jeromy Staggs</option><option value="/index.cgi?board=0hare"> --- O'Hare UFO sighting</option><option value="/index.cgi?board=polls">- Polls</option><option value="">--------------------</option><option value="/index.cgi#uforelatedtopics">&#187; UFO Related Topics</option><option value="">--------------------</option><option value="/index.cgi?board=uforeports">- UFO Reports</option><option value="/index.cgi?board=ukufo08">- UK 'UFO Wave' 2008</option><option value="/index.cgi?board=analysis">- Image Analysis</option><option value="/index.cgi?board=ufosandextraterrestrial">- UFO News and Articles</option><option value="/index.cgi?board=ufotexas">- Texas UFO sightings 2008</option><option value="/index.cgi?board=cali1">- California Drone Images / CARET Documents.</option><option value="/index.cgi?board=information">- Extraordinary UFO Cases</option><option value="">--------------------</option><option value="/index.cgi#disclosure">&#187; Disclosure Related Topics</option><option value="">--------------------</option><option value="/index.cgi?board=unitednations">- United Nations Secret UFO Meeting</option><option value="/index.cgi?board=futuretalk">- Exopolitics</option><option value="/index.cgi?board=initiative">- Disclosure Initiative - 2010</option><option value="/index.cgi?board=dansmith">- "Show Time" - Disclosure, The 'Core Story' and Implications</option><option value="/index.cgi?board=dansmithsom">- Dan Smith's Board</option><option value="/index.cgi?board=projectserpo">- SERPO</option><option value="/index.cgi?board=links"> --- SERPO INFORMATION - ARCHIVE</option><option value="/index.cgi?board=othernonserpodisclosures">- Seinu Disclosure </option><option value="/index.cgi?board=discussion"> --- </option><option value="/index.cgi?board=talk">- Project Camelot</option><option value="/index.cgi?board=philosophical">- Ancient Mysteries, ET and the World's Religions</option><option value="">--------------------</option><option value="/index.cgi#other">&#187; Topics Of Special Interest</option><option value="">--------------------</option><option value="/index.cgi?board=johnlear">- John Lear</option><option value="/index.cgi?board=research">- ENCOUNTERS</option><option value="/index.cgi?board=Paranormal">- Paranormal, Crop Circles and Crypto-zoology </option><option value="/index.cgi?board=crops"> --- Crop Circles</option><option value="/index.cgi?board=powers">- Secret Societies, Conspiracies, PTB, and Influence</option><option value="/index.cgi?board=bones">- Cutting Edge Science</option><option value="/index.cgi?board=clickonmedialinks">- Recommended / Upcoming Media</option><option value="/index.cgi?board=scepticism">- Progressive Scepticism</option><option value="/index.cgi?board=PSI">- PSI, Personal Development, NDE and Spirituality</option><option value="/index.cgi?board=ndi"> --- Near Death Experiences</option><option value="">--------------------</option><option value="/index.cgi#Psirelateddiscussion">&#187; </option><option value="">--------------------</option><option value="">--------------------</option><option value="/index.cgi#board">&#187; OM Casts</option><option value="">--------------------</option><option value="/index.cgi?board=info">- OM Cast Information & Announcements</option><option value="/index.cgi?board=omcast">- OM-Cast archives</option><option value="/index.cgi?board=feedback">- OM Casts Main Discussion</option><option value="">--------------------</option><option value="/index.cgi#bogs">&#187; Forum Member Blogs</option><option value="">--------------------</option><option value="/index.cgi?board=blogs">- Forum Member Blogs</option></select></td></tr></table>
+    </td>
+  </tr>
+</table>
+<br />
+
+<br/><script type="text/javascript">
+<!--
+/* remove smite link by california */
+var link=document.getElementsByTagName("a");
+if(location.href.match(/on=(displ|search2|viewpr|pmv|(user)?rece|cal\w+iew)/)){
+    for(i=0;i<link.length;i++){
+        if(link[i].href.match(/action=karma.+type=2$/)){
+            link[i].style.display="none";
+            var mp=link[i].parentNode;
+            mp.innerHTML=mp.innerHTML.replace(' | ','');
+        }
+    }
+}
+// -->
+</script> 
+
+
+<script type="text/javascript">
+<!--
+/*
+Time limit on deleting/modifying posts
+by Todge (Todge-@ntlworld.com)
+Global or board footer
+Copyright © 2005
+Please keep this header intact
+*/
+
+// How many minutes should modifying/deleting be allowed? (Up to 1440 minutes (24 hours))
+var modDelTime = 30;
+
+// Check for admin or Guest
+if(pb_username != 'Guest' && administrator != 'yes' )
+{
+
+// Set variables
+var postTime;
+var postHr;
+var postMin;
+
+var realHr = parseInt(realTime[0].split(' ')[realTime[0].split(' ').length-1]);
+var realMin = parseInt(realTime[1].split(/(p|a)/)[0]);
+
+// Get forum time and convert to minutes
+if(realTime[1].match('p') && realHr != 12)
+{
+realHr = realHr+12;
+}
+else if(realTime[1].match('a') && realHr == 12)
+{
+realHr = 0;
+}
+realHr = realHr+24;
+realTime = realHr*60+realMin;
+
+// Check mini profiles and get post times, convert to minutes
+var td=document.getElementsByTagName('td');
+for(t=0; t<td.length; t++)
+{
+if(td[t].className.match('windowbg') && td[t].width=='20%' && td[t].vAlign=='top' && td[t].align=='left' && td[t].innerHTML.match(pb_username))
+{
+postTime = td[t+3].innerHTML.split('«')[1].split('»')[0];
+
+if(postTime.match('day'))
+{
+postTime = postTime.split(':');
+postMin = parseInt(postTime[1].split(/(p|a)/)[0]);
+postHr = parseInt(postTime[0].split(' ')[postTime[0].split(' ').length-1]);
+if(postTime[1].match('p') && postHr != 12)
+{
+postHr = postHr+12;
+}
+else if(postTime[1].match('a') && postHr == 12)
+{
+postHr = 0;
+}
+if(postTime[0].match('Today'))
+{
+postHr = postHr+24;
+}
+postTime = postHr*60+postMin;
+
+// Remove modify and delete buttons if time has expired
+if(realTime-postTime > modDelTime)
+{
+td[t+4].innerHTML = '<a'+td[t+4].innerHTML.split(/<a/i)[1];
+}}
+else
+{
+td[t+4].innerHTML = '<a'+td[t+4].innerHTML.split(/<a/i)[1];
+}}}}
+
+// -->
+</script>
+
+
+<script type='text/javascript'>
+/* Hide 'delete' button from none staff members
+created by CrAzY_J
+do not redistribute this code without the creator's permission*/
+
+if( this.location.href.match(/display&/) )
+{
+   var StaffCheck = false;
+   var Admin = /Admin\sFunctions:\s/;
+   var Delete = /deletepost&thread=/;
+   var TD = document.body.getElementsByTagName('td');
+   for( var t = TD.length-1 ; t > 0 ; t -- )
+   {
+      if( TD[t].colSpan == '2' && TD[t].vAlign == 'middle' && TD[t].align == 'left' && Admin.test( TD[t].firstChild.innerHTML ) )
+         StaffCheck = true;
+      if( !StaffCheck && TD[t].width == '40%' && TD[t].vAlign == 'bottom' && TD[t].align == 'right' && Delete.test( TD[t].firstChild.lastChild))
+         TD[t].firstChild.lastChild.style.display = 'none';
+   }
+}
+</script>
+
+<script>
+//Ignore Members v1.0 [CB]
+//Revised for Proboards 4.5 - Eton
+//Copyright 01-02-2006 ~Wonder
+//May be reposted anywhere as long as this header remains in tact
+
+
+//Place in Global Footer
+
+//Enter the group number of member groups people cannot ignore separated with a comma. 1=admin, 2=gmod, 3=mod, 4+=custom. To find this number, in the member group pulldown menu in their profile, starting from the dotted line, count down until you hit their member group.
+
+cannotIgnore="1,3,4,21,";
+
+//Enter the URLs to the images you want for the ignore/unignore icons
+ignoreIconUrl="http://www.proboards.com/v4images/lipsrsealed.gif";
+unignoreIconUrl="http://www.proboards.com/v4images/cheesy.gif";
+
+if(location.href.match(/action=(display|goto|viewprofile|pmview|(user)?recent|calendarview)/))
+{
+  usersToIgnore=((document.cookie.match(/\bignore\=([^;]+)/))?RegExp.$1:"");
+
+  td=document.getElementsByTagName("td");
+  for(i=0;i<td.length;i++)
+  {
+    if(td[i].width=="20%" && td[i].className.match(/windowbg/))
+    {
+      a=td[i].getElementsByTagName("a");
+      if(a.length>1)
+      {
+        temp=a[0].href.match(/user\=/)?1:2;
+        user=(a[temp].href.match(/user\=\w+/))[0].split("=")[1];
+        group=0;
+        if(a[temp].className.match(/group(\d+)/)) group=parseInt(RegExp.$1,10);
+        if(!(","+cannotIgnore+",").match(","+group+","))
+        {
+          if(String(","+usersToIgnore+",").match(","+user+","))
+          {
+            td[i].getElementsByTagName("center")[0].innerHTML+='<a href=javascript:unignore("'+user+'")><img src="'+unignoreIconUrl+'" border=0 alt="[Ignored: Click to unignore]"></a>';
+            if(!location.href.match(/action\=viewprofile/ ))
+            {
+              td[i].nextSibling.firstChild.style.display="none";
+              td[i].nextSibling.vAlign="middle";
+              c=document.createElement("center" );
+              c.innerHTML="You have chosen to ignore "+a[temp].innerHTML+".";
+              td[i].nextSibling.insertBefore(c,td[i].nextSibling.firstChild);
+            }
+          }
+          else
+          {
+            td[i].getElementsByTagName("center")[0].innerHTML+='<a href=javascript:ignore("'+user+'")><img src="'+ignoreIconUrl+'" border=0 alt="[Click to ignore]"></a>';
+          }
+        }
+      }
+    }
+  }
+}
+
+function ignore(user)
+{
+  document.cookie="ignore="+String(user+","+usersToIgnore).replace(/(^,)|(,$)|(,{2,})/g,"")+"; expires=Monday, 04-Apr-2025 05:00:00 GMT";
+  location.reload(true);
+}
+
+function unignore(user)
+{
+  document.cookie="ignore="+(","+usersToIgnore+",").replace(","+user+",", ",").replace(/(^,+)|(,+$)|(,{2,})/g,"")+"; expires=Monday, 04-Apr-2025 05:00:00 GMT";
+  location.reload(true);
+}
+</script>
+
+
+
+<script type="text/javascript" src="http://iycatacombs.com/socal/resources/scripts/imageuploader.js">
+/* ImageShack Uploader in Posting Area by california
+Special thanks to Alex Levin of ImageShack®
+© 2006 SoCal Codes, [url]http://socal.proboards26.com[/url] */
+</script>
+
+
+
+<center>
+
+
+
+<!-- a href="http://www.gogadgetshop.com"><img src="http://i34.tinypic.com/5e8rw2.gif"></a --><p>
+
+<a href="http://astore.amazon.com/opeminfor-20">OMF Books and DVD's - CLICK HERE</a><p>
+
+<a href="http://www.omeft.com/"><img src="http://i25.tinypic.com/2cmp6wh.jpg" ></a><p>
+
+
+<!--  Start Bravenet.Com Service Code -->
+<div style="line-height: 13px;color:white;padding:10px;">
+<a href="javascript:void();" style="float: left; margin-right: 10px;color:white" onclick="javascript:window.open('http://pub29.bravenet.com/guestmap/show.php?usernum=2487552374&lightmap=0&icons=0&entrylist=0&zoom=0&welcome=1','bnetguestmap','toolbar=0,location=0,directories=0,status=0,menubar=0,scrollbars=0,resizable=0,width=720,height=470,top=110,left=110');"><img src="http://assets.bravenet.com/common/images/cpcode/dark-color-guestmap.gif" width="32" height="32" alt="Put a Pin on the Map" border="0"></a>
+<a href="javascript:void();" style="font-size: 12px; font-weight: bold; color:white" onclick="javascript:window.open('http://pub29.bravenet.com/guestmap/show.php?usernum=2487552374&lightmap=0&icons=0&entrylist=0&zoom=0&welcome=1','bnetguestmap','toolbar=0,location=0,directories=0,status=0,menubar=0,scrollbars=0,resizable=0,width=720,height=470,top=110,left=110');">View my Guestmap</a><br>
+<a href="http://www.bravenet.com/webtools/guestmap/" style="font-size: 10px; color:white;">Free Guestmaps by Bravenet.com</a>
+<br style="clear: left;">
+</div>
+<!-- End Bravenet.Com Service Code -->
+
+
+
+
+
+<a href="http://starstreamresearch.com/index.html"><img src="http://i2.tinypic.com/4tkrpxk.jpg" border="0" alt="Image and video hosting by TinyPic"></a><p>
+
+<a href="http://www.freedomain.co.nr/" target="_blank">www.freedomain.co.nr
+                                                                                      </a></center>
+
+
+
+
+
+
+
+
+<!-- Start Bravenet.com Service Code -->
+<script language="JavaScript" type="text/javascript" src="http://pub32.bravenet.com/counter/code.php?id=395574&usernum=2725782523&cpv=2"></script>
+<!-- End Bravenet.com Service Code -->
+
+<script type="text/javascript">
+<!--
+/*
+Modify image size to fit forum
+By Todge
+Please keep this header intact
+*/
+
+var picWidth = '700'; //Maximum image width..
+var picHeight = '700'; //Maximum image height..
+
+var pics = document.images;
+
+window.onload = imageSize;
+function imageSize()
+{
+
+var p=pics.length-1;
+while(p>-1)
+{
+if(pics[p].alt=='[image] ')
+{
+if(pics[p].width>picWidth || pics[p].height>picHeight)
+{
+var thisPicWidth = picWidth;
+if(pics[p].height/(pics[p].width/picWidth)>picHeight)
+{
+thisPicWidth = pics[p].width/(pics[p].height/picHeight)
+}
+var newWidth = 100-parseInt(thisPicWidth/pics[p].width*100);
+var picLoaded = document.createElement('A');
+picLoaded.setAttribute('href',pics[p].src);
+picLoaded.setAttribute('target','_blank');
+picLoaded.innerHTML = '<font size="0">This image is reduced by '+newWidth+'%, click it to view full size.</font><br><img src="'+pics[p].src+'" width="'+thisPicWidth+'" border="0">';
+pics[p].parentNode.replaceChild(picLoaded,pics[p]);
+}}
+p--;
+}}
+// -->
+</script>
+
+
+
+
+
+<center><form method="get" action="http://www.google.com/custom" target="_top"><table border="0"><tr><td nowrap="nowrap" valign="top" align="left" height="32"><a href="http://www.google.com/"><img src="http://www.google.com/logos/Logo_25wht.gif" border="0" alt="Google"></img></a></td><td nowrap="nowrap"><input type="hidden" name="domains" value="lucianarchy.proboards21.com"></input><input type="text" name="q" size="31" maxlength="255" value=""></input> <input type="submit" name="sa" value="Search"></input></td></tr><tr><td> </td><td nowrap="nowrap"><table><tr><td><input type="radio" name="sitesearch" value="" checked="checked"></input><font size="-1" color="#000000">Web</font></td><td><input type="radio" name="sitesearch" value="lucianarchy.proboards21.com"></input><font size="-1" color="#000000">lucianarchy.proboards21.com</font></td></tr></table><input type="hidden" name="client" value="pub-4696585109196199"></input><input type="hidden" name="forid" value="1"></input><input type="hidden" name="ie" value="ISO-8859-1"></input><input type="hidden" name="oe" value="ISO-8859-1"></input><input type="hidden" name="safe" value="active"></input><input type="hidden" name="cof" value="GALT:#008000;GL:1;DIV:#336699;VLC:663399;AH:center;BGC:FFFFFF;LBGC:336699;ALC:0000FF;LC:0000FF;T:000000;GFNT:0000FF;GIMP:0000FF;FORID:1;"></input><input type="hidden" name="hl" value="en"></input></td></tr></table></form></center>
+<center><a href="http://www.proboards.com/credit-purchase.cgi?lucianarchy.proboards.com">Click Here To Make This Board Ad-Free</a></center><br />
+<center>
+
+<script type="text/javascript"><!--
+google_ad_client = "pub-4696585109196199";
+google_ad_width = 728;
+google_ad_height = 15;
+google_ad_format = "728x15_0ads_al";
+google_ad_channel ="7644498539";
+google_color_border = "000000";
+google_color_bg = "444444";
+google_color_link = "00FFFF";
+google_color_url = "00FFFF";
+google_color_text = "FFFFFF";
+//--></script>
+<script type="text/javascript"
+  src="http://pagead2.googlesyndication.com/pagead/show_ads.js">
+</script>
+<br/>
+</center>
+<br/><center><font face="Verdana,Arial" size="-2">This Board Hosted For FREE By <a href="http://www.proboards.com/" target="_blank">ProBoards</a><br/>Get Your Own <a href="http://www.proboards.com/" target="_blank">Free Message Board</a>!</font></center>
+</body>
+</html>
+

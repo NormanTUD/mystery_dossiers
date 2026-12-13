@@ -1,0 +1,253 @@
+Open Minds Forum - How I see the drone affair, 15 months later
+UFO Alien Disclosure Serpo Seinu Disclosure The Open Minds Forum
+Open Minds Forum
+« How I see the drone affair, 15 months later »
+Welcome Guest.  Please
+Login
+or
+Register
+.
+Jan 6, 2009, 8:52am
+drone ufo, drone, saladfingers, CARET, Isaac X, droneufo, Chad, C2C drone
+TK Davis Investigations
+Open Minds Forum
+::
+UFO Related Topics
+::
+California Drone Images / CARET Documents.
+:: How I see the drone affair, 15 months later
+Author
+Topic: How I see the drone affair, 15 months later (Read 444 times)
+ottoth
+Forum Peer-Group Member
+member is offline
+Interfering with the drone business since 2007
+Joined: Jul 2007
+Gender: Male
+Posts: 200
+Karma: 2
+How I see the drone affair, 15 months later
+« Thread Started on Oct 19, 2008, 5:32pm »
+Hello all!
+After about one year and a half I decided to came back and check how the drone hoax was doing.
+I see that there has been some kind of internal split between Nemo & co. and the rest of the board, and that they have created their own board at DRT.  In spite of a lot of new elements and new analysis, the same core group still insistingly believes in the drones.  That's their right.
+Those elements include :
+- HPO's amazing physical 3D model drone.  Now, one of the few arguments pointing to the reality of the drones was that the model was deemed too complex to build.  Well,
+HPO's work shows that it is perfectly possible with modern equipment and an amateur budget.
+Concerning the complexity argument, given that I have shown the CARET report to be more or less undergrad bullcrap w.r.t. computer science, that only leaves the nice extra-terrestrial alphabet and circly diagram...  which of course shows talent, but no one said the hoaxters weren't talented.
+- Some people, continuing spf33's shadow path, have made amazingly accurate 3D models of the drone and the pole to check for the shadows (I'm thinking of Torvalds).  Again showing that the illumination on the drone does not match what would be expected from the sun.
+- The EXIF
+tampering
+, which was enough of an argument for me, apparently still did not sink in some people.  So let me repeat.  The file metadata on some pictures (Capitola, Big Basin if I remember correctly) has been
+maliciously tampered
+with.  The tampering includes : removal of critical parameters (exposure, focal length) and a failed attempt to pass a Photoshopped image as genuinely taken by the camera.  Some persons at DRT have even found proof that the pictures were edited, and not just imported to Photoshop and then saved.
+- The location where Chad's pictures were taken was found.  Next to a busy highway and to a restaurant.  Not compatible with a daytime sight of a supposedly giant drone. The picture was also horizontally flipped, a good sign of deception.
+- Finally, as I always suspected, it seems that the suspended drone theory is still the one that best explains how the hoax was perpetrated (save for the early and crapty Lake Tahoe and Alabama "sightings").  The reason is that the pictures are "optically kosher", .  The various analyses I and others performed uncovered lots of artifacts showing that the pictures were taken with a camera.
+- Now we have a contradiction here...  I said that signs of tampering and of Photoshopping were evident in the JPEG files, yet that analysis indicated that the pictures were taken with a camera.  How come?  Well, here is the explanation:
+Basically, the Caret hoax was done using minimal composition of real pictures of real
+objects - drone models.  Putting the pole lines line in front of the drone makes us perceive
+the models behind the pole, and therefore we automatically deduce that it must be big
+and floating in the air.
+This is why no one has managed to reproduce convincing CG drones and this is also
+why perspective measurements on the pictures are misleading - since there is no physically connected rrefence point; and this is also why there are shadow problems.
+«
+Last Edit:
+Oct 19, 2008, 6:50pm by
+ottoth
+»
+Link to Post
+-
+Back to Top
+Logged
+Katterfelto
+Full Member
+member is offline
+Joined: Aug 2008
+Posts: 65
+Karma: 12
+Re: How I see the drone affair, 15 months later
+« Reply #1 on Oct 19, 2008, 5:49pm »
+Interesting idea but I'm not so sure about it explaining the shadows.
+This could be easily tested with most any object and a nearby pole.
+Thinking about this a bit ... is the lens depth of field possible with a close small model? I'd think it would have to be a wide angle lens stopped down quite a bit. Don't know if the camera used has that capability.
+«
+Last Edit:
+Oct 20, 2008, 11:36pm by
+Katterfelto
+»
+Link to Post
+-
+Back to Top
+Logged
+Just when you think you know the answer, they change the question.
+kovax
+New Member
+member is offline
+Joined: Oct 2008
+Gender: Male
+Posts: 1
+Karma: 0
+Re: How I see the drone affair, 15 months later
+« Reply #2 on Oct 23, 2008, 3:51pm »
+I think the model theory is the best one.  It also explains why CG experts could come close but not quite duplicate it the same.  I think with the present tools available now, any pictures or video can be hoaxed so well, as to fool most people.  The new footage from Turkey, while interesting, could easily be a hoax.
+Kovax
+Link to Post
+-
+Back to Top
+Logged
+jeddyhi
+Goldstar Contributer Award
+Forum Co-Founder
+member is offline
+Joined: Nov 2008
+Gender: Male
+Posts: 3,417
+Location: Ohio, USA
+Karma: 13
+Re: How I see the drone affair, 15 months later
+« Reply #3 on Oct 23, 2008, 7:02pm »
+I think the above theory by Ottoth should be tested using Hpo's model.  Wouldn't be hard to replicate each step and a model is handy. Maybe the DRT can check it out and see if the results are similar to the Raj picture.
+«
+Last Edit:
+Oct 24, 2008, 12:05am by
+jeddyhi
+»
+Link to Post
+-
+Back to Top
+Logged
+"Some of us want to talk about it, and some of us don't. Some of us want to cry about it once in a while, and some of us won't. But it's all there,"   -Donald George, WWII Veteran at the Jerry L. Pettis Memorial Veterans Medical Center in Loma Linda, California. November, 2008
+45letters
+Member of Renown
+member is offline
+Joined: Sept 2007
+Gender: Male
+Posts: 484
+Location: Pacific NW
+Karma: 16
+Re: How I see the drone affair, 15 months later
+« Reply #4 on Nov 4, 2008, 6:42am »
+why use a stick to suspend the model? You could just shoot the model on green-screen and then match up the shadow angles (properly) to the telephone pole with an overlay.
+Unless of course you made this hoax back in 1985..
+you would use a darkroom instead of a computer.
+Link to Post
+-
+Back to Top
+Logged
+Patents Pending.
+ottoth
+Forum Peer-Group Member
+member is offline
+Interfering with the drone business since 2007
+Joined: Jul 2007
+Gender: Male
+Posts: 200
+Karma: 2
+Re: How I see the drone affair, 15 months later
+« Reply #5 on Nov 7, 2008, 11:41am »
+Nov 4, 2008, 6:42am
+,
+45letters
+wrote:
+why use a stick to suspend the model?
+You could just shoot the model on green-screen and then match up the shadow angles (properly) to the telephone pole with an overlay.
+Not impossible, but you have a lot more opportunities for error that way.  You can easily mismatch perspective or lighting angle.  You also need to have satisfactory blending with the background.  Chromakey edges are difficult to get right and I think it would have shown up.
+Using the method I described, you automatically get correct perspective and consistent lighting.  It's really very easy to do.  You just need a tripod.
+Link to Post
+-
+Back to Top
+Logged
+Katterfelto
+Full Member
+member is offline
+Joined: Aug 2008
+Posts: 65
+Karma: 12
+Re: How I see the drone affair, 15 months later
+« Reply #6 on Nov 7, 2008, 12:24pm »
+I'm still stuck with this being possible with a long focal length. How are you going to have both a small model up close be in focus with a far away pole?
+I wish I still had my 35mm gear to try this but only have an older digital which has limited adjustments. At a minimum, I think you'd need a digital SLR with good lens and aperture adjustments.
+Link to Post
+-
+Back to Top
+Logged
+Just when you think you know the answer, they change the question.
+Forum Jump
+--------------------
+» Home
+--------------------
+» General
+--------------------
+- The 'OMies' - 2008
+- General Discussion
+- General Board Rules Regarding Posting
+- CHAT  (OMF Members Only)
+- VERY Special Announcements!
+- New Members, Welcome to OM
+- Archive
+--- UFO Flap of 'Fifty-Two / Beyond ALL doubt
+--- "Lunar Eclipse UFO" - Jeromy Staggs
+--- O'Hare UFO sighting
+- Polls
+--------------------
+» UFO Related Topics
+--------------------
+- UFO Reports
+- UK 'UFO Wave' 2008
+- Image Analysis
+- UFO News and Articles
+- Texas UFO sightings 2008
+- California Drone Images / CARET Documents.
+- Extraordinary UFO Cases
+--------------------
+» Disclosure Related Topics
+--------------------
+- United Nations Secret UFO Meeting
+- Exopolitics
+- Disclosure Initiative - 2010
+- "Show Time" - Disclosure, The 'Core Story' and Implications
+- Dan Smith's Board
+- SERPO
+--- SERPO INFORMATION - ARCHIVE
+- Seinu Disclosure
+---
+- Project Camelot
+- Ancient Mysteries, ET and the World's Religions
+--------------------
+» Topics Of Special Interest
+--------------------
+- John Lear
+- ENCOUNTERS
+- Paranormal, Crop Circles and Crypto-zoology
+--- Crop Circles
+- Secret Societies, Conspiracies, PTB, and Influence
+- Cutting Edge Science
+- Recommended / Upcoming Media
+- Progressive Scepticism
+- PSI, Personal Development, NDE and Spirituality
+--- Near Death Experiences
+--------------------
+»
+--------------------
+--------------------
+» OM Casts
+--------------------
+- OM Cast Information & Announcements
+- OM-Cast archives
+- OM Casts Main Discussion
+--------------------
+» Forum Member Blogs
+--------------------
+- Forum Member Blogs
+OMF Books and DVD's - CLICK HERE
+View my Guestmap
+Free Guestmaps by Bravenet.com
+www.freedomain.co.nr
+Web
+lucianarchy.proboards21.com
+Click Here To Make This Board Ad-Free
+This Board Hosted For FREE By
+ProBoards
+Get Your Own
+Free Message Board
+!

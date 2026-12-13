@@ -1,0 +1,559 @@
+Open Minds Forum - More EXIF anomalies
+UFO Alien Disclosure Serpo Seinu Disclosure The Open Minds Forum
+drone ufo, drone, saladfingers, CARET, Isaac X, droneufo, Chad, C2C drone
+UFO Drone - CGI Video
+Open Minds Forum
+« More EXIF anomalies »
+Welcome Guest.  Please
+Login
+or
+Register
+.
+Oct 18, 2007, 12:40pm
+[Home]
+[Help]
+[Search]
+[Calendar]
+[Login]
+[Register]
+Open Minds Forum
+::
+General
+::
+California Drone Images / CARET Documents.
+:: More EXIF anomalies
+«
+1
+2
+Page 3
+4
+5
+6
+7
+8
+»
+Author
+Topic: More EXIF anomalies (Read 2,407 times)
+ivo5000
+Co-Administrator
+member is offline
+Disclosure is inevitable
+Joined: Mar 2006
+Gender: Male
+Posts: 4,078
+Location: Ohio
+Re: More EXIF anomalies
+« Reply #30 on Aug 26, 2007, 1:31am »
+One of the great things about OM (if I may say so myself!) is that we give the opportunity for everyone to put forth their theories and share their knowledge.  We do so in the manner of the scientific community where papers are published espousing a particular theory to explain the heretofore unknown, or to try and give a twist to a previously accepted answer for what is being observed.
+In our case, many different people have put forth their opinions in the forum's equivalent of a scientific paper, the post.  And, as happens in the scientific community, debate starts to form over the ideas and information used to support a particular point of view.  All of which is extremely healthy as we continue to gather data and information in our collective search for the truth.
+What we do all need to remember though is that you can't be so wedded and enamored of your own ideas that you refuse to change them based upon the data brought forth by others.
+Additionally, claims without proof of those claims is merely an opinion.
+So, while the jury is still out, let's remember to keep the debate healthy, which means objective and not personal.
+One more thing, if this is indeed a hoax, it is extremely well thought out and planned, and done with a big budget.  Which also means it may not be a hoax in the truest sense of the word.
+Chew on that for awhile...
+«
+Last Edit:
+Aug 26, 2007, 4:14am by
+ivo5000
+»
+Link to Post
+-
+Back to Top
+Logged
+"True courage is not the brutal force of vulgar heroes, but the firm resolve of virtue and reason." �Alfred North Whitehead
+ottoth
+Forum Peer-Group Member
+member is offline
+Interfering with the drone business since 2007
+Joined: Jul 2007
+Gender: Male
+Posts: 193
+Re: More EXIF anomalies
+« Reply #31 on Aug 26, 2007, 9:18am »
+Aug 26, 2007, 12:40am
+,
+onthefence
+wrote:
+[quote author=ottoth board=cali1 thread=1188040012 post=1188083229]
+Let's see what we have on the hoax side:
+I'll reword that for you:
+Quote:
+Modified EXIF data,
+just like almost every image on Flikr and one brought through PS, and since we don't know the path that this image took, this modification is still unknown.
+[/list]
+No, the EXIF data has been TAMPERED with, UNLIKE images on Flickr EVEN ones that have gone thru Photoshop.
+Quote:
+[*] Focus analysis shows BB drone is small, [color=Yellow]when you said yourself that you didn't have time to prove that.
+I said I didn't have time to carefully explain the whole procedure, but the fact is that I measured the blur amount of the drone and of the trees, the drone is much more in foreground.  That's a tiny little dronelet for you.
+Quote:
+[*] Lack of atmospheric haze suggests drones are small,
+so it was a clear day.
+No, we see a bit of haze in the BB pictures.  But the drone doesn't have much haze;  if it was huge, it would have to be much higher and thus much hazy.
+Quote:
+[*] Precious alien artifacts unlikely to be left on dirty ground
+, even though they travel outdoors all the time in the weather.
+[*] Precious alien artifacts unlikely to be left outdoors when they fly outdoors all the time, yet illumination on inventory pictures suggests cloudy day [color=Yellow]just like many weather conditions
+Oh yes, so just leave the parts outdoors, in the sun and the rain, so they get dirt, mud and whatnot, to make our researchers life easier.
+Link to Post
+-
+Back to Top
+Logged
+jtp
+Full Member
+member is offline
+Joined: Jul 2007
+Posts: 40
+Re: More EXIF anomalies
+« Reply #32 on Aug 26, 2007, 12:57pm »
+Quote:
+Quote:
+* Motion-blurred noise
+Waiting for Jtp answer about the concordance
+Quote:
+* Camera spectral signature inconsistent with claimed model
+I would like to see a demonstration, please
+The camera spectral signature will be easier to demonstrate, so I'll do it first.
+First, here are step-by-step instructions on how to reproduce my findings with the free Image Analyzer software:
+1. Find a photo to examine. It preferably should have a section of sky visible (or any other textureless and featureless area). Also, it is important to be absolutely sure that the photo has not been post-processed, otherwise it might skew the analysis.
+Here are some sites that offer sample photos taken with a Minolta DiMAGE X, straight from the camera:
+http://www.dpreview.com/reviews/MinoltaDimageX/page12.asp
+http://www.imaging-resource.com/PRODS/DX/DXGAL.HTM
+http://www.steves-digicams.com/2002_reviews/dimagex_samples.html
+http://www.dcresource.com/reviews/minolta/dimage_x-review/gallery.html
+http://bug.org/~momo/comp/DiMAGEX.html
+In this demonstration I'll use the following image:
+http://www.imaging-resource.com/PRODS/DX/FULLRES/DXYPICT0011.HTM
+2. Select Edit -> Lock selection H/W ratio... and input 1.
+3. Use the rectangle select tool (F8) to select a 256x256 area of sky. Like this:
+4. Select Image -> Crop (Alt+C)
+5. Select Filters -> Edge detection -> Highpass filter... and use the default settings (Filter strength of 1,00 and both directions). You should get an image like this:
+6. Select Filters -> Statistical image enhancement and use the default setting (k = 0,5). You should get an image like this:
+7. Select Image -> Split color planes... and use the default setting (color model RGB).
+8. For each color:
+8.1. Select Image -> Make map -> Fourier transform
+8.2. Select Map -> Complex representation... (Ctrl+R) and input 1 as the maximum value
+8.3. Select Map -> Make image
+9. Close all images except the ones created in step 8.3.
+10. Select Edit -> Combine images and use the default settings (the program should automatically associate the correct color channel with the correct image)
+You should get the Fourier transform of the image noise, in full color:
+Now, a little test. The following Fourier transforms are all created from images taken with a real Minolta DiMAGE X camera except for one which is from Rajman's PICT0016. Can you tell which one it is?
+EDIT: Before anyone asks, here's a demonstration on how JPEG compression in the Capitola images affects the analysis. The Fourier transform on the left is from an image compressed with the standard compression of a DiMAGE X camera, and the Fourier transform on the right is from the same image, but it has been recompressed in Photoshop using the same settings as in the Capitola images.
+«
+Last Edit:
+Aug 26, 2007, 1:20pm by
+jtp
+»
+Link to Post
+-
+Back to Top
+Logged
+ottoth
+Forum Peer-Group Member
+member is offline
+Interfering with the drone business since 2007
+Joined: Jul 2007
+Gender: Male
+Posts: 193
+Re: More EXIF anomalies
+« Reply #33 on Aug 26, 2007, 2:18pm »
+Quote:
+Now, a little test. The following Fourier transforms are all created from images taken with a real Minolta DiMAGE X camera except for one which is from Rajman's PICT0016. Can you tell which one it is?
+Very nice JTP.  Just to make the argument bullet-proof:  How does the spectral signature change with FNumber and Focal length?
+(I can't check your results, I don't have Windows under hand).
+Link to Post
+-
+Back to Top
+Logged
+onthefence
+Medal of Initiative Award
+member is
+online
+Joined: May 2007
+Gender: Male
+Posts: 563
+Re: More EXIF anomalies
+« Reply #34 on Aug 26, 2007, 2:27pm »
+Aug 26, 2007, 12:57pm
+,
+jtp
+wrote:
+Now, a little test. The following Fourier transforms are all created from images taken with a real Minolta DiMAGE X camera except for one which is from Rajman's PICT0016. Can you tell which one it is?
+Since when did a scientific conclusion depend on guessing?
+Please brief me. I see 5
+completely different
+results, are you saying that the Capitola image is amongst those different results, and that they all come from different cameras?
+Link to Post
+-
+Back to Top
+Logged
+"Only the puny secrets need protecting. Big discoveries are protected by public incredulity." Marshall McLuhan
+onthefence
+Medal of Initiative Award
+member is
+online
+Joined: May 2007
+Gender: Male
+Posts: 563
+Re: More EXIF anomalies
+« Reply #35 on Aug 26, 2007, 3:03pm »
+Aug 26, 2007, 12:57pm
+,
+jtp
+wrote:
+1. Find a photo to examine. It preferably should have a section of sky visible (or any other textureless and featureless area).
+The Raj/Capitola images are not featureless since there are clouds in the sky which would obscure the noise that you are trying to amplify with 'edge' tool.
+Link to Post
+-
+Back to Top
+Logged
+"Only the puny secrets need protecting. Big discoveries are protected by public incredulity." Marshall McLuhan
+10538
+Goldstar Contributer Award
+member is offline
+Searching for the truth ..... and fighting disinfo
+Joined: Feb 2007
+Gender: Male
+Posts: 920
+Location: California
+Re: More EXIF anomalies
+« Reply #36 on Aug 26, 2007, 3:26pm »
+Aug 25, 2007, 11:51pm
+,
+ottoth
+wrote:
+If you draw a vertical line from the drone, I guess it will land
+near here:
+Which means that it's small.
+This is why I was insisting on the size of the drone.  I didn't have the time to finish the analysis.  But JTP is certainly competent to finish it if he likes.
+No.  I disagree.  The bluing and color loss of the drone indicates it is much farther away.  It is farther than the tree line at the top.
+Link to Post
+-
+Back to Top
+Logged
+Fire on High
+jtp
+Full Member
+member is offline
+Joined: Jul 2007
+Posts: 40
+Re: More EXIF anomalies
+« Reply #37 on Aug 26, 2007, 3:28pm »
+Quote:
+How does the spectral signature change with FNumber and Focal length?
+Here are some examples:
+Focal length: 17mm
+Aperture: F3.6
+ISO 100
+Focal length: 15mm
+Aperture: F8.3
+ISO 200
+Focal length: 9mm
+Aperture: F7.1
+ISO 100
+Focal length: 8mm
+Aperture: F7.1
+ISO 100
+Focal length: 7mm
+Aperture: F6.9
+ISO 200
+Focal length: 6mm
+Aperture: F6.6
+ISO 100
+Note that images taken with ISO 200 have a slightly different-looking signature. However, the EXIF data of the Capitola images says they've taken with ISO-100.
+Quote:
+The Raj/Capitola images are not featureless since there are clouds in the sky which would obscure the noise that you are trying to amplify with 'edge' tool.
+The clouds won't affect the analysis, because they are effectively removed by the highpass filter.
+Quote:
+Please brief me. I see 5 completely different results, are you saying that the Capitola image is amongst those different results, and that they all come from different cameras?
+The Capitola image is the second from the left, and rest of the images come from confirmed Minolta DiMAGE X cameras, but not necessarily different cameras (they come from different images though).
+All of the Fourier transforms created from images taken with confirmed Minolta DiMAGE X cameras have a distinct vertical bar going through the center of the Fourier transform image; this is lacking in the Capitola image. Also, the shape of the large bluish halo around the center of the Fourier transform in the Capitola image is circular rather than slightly rectangular.
+If you're still not convinced, have a look at the following review of the Minolta DiMAGE X camera, especially the section concerning the numerous artifacts that the camera produces:
+http://www.dpreview.com/reviews/MinoltaDimageX/page9.asp
+Here's a short quote:
+Quote:
+Overall Image Quality / Specific Issues
+I'll be honest I wasn't overly impressed by the DiMAGE X's image quality. I'm afraid that the whole prism "folded optics" concept simply hasn't come out well. I don't know the physics behind it but the prism is clearly affecting the image quality in a detrimental way, images look blurred and unsharp with a definite 'ghosting' of detail. Colour, metering and overall image balance is good enough but the ability to resolve detail and produce images which look photographic rather than video is sadly lacking.
+Ghosting / Softness
+One thing which immediately struck me about the DiMAGE X images was that they looked very 'video like', soft with some visible ghosting artifacts. This ghosting was apparent as a shifted (similar to a chromatic aberration shift) of highlighted or shadowed detail within the image, a red or blue artifact on either side of a prominent detail. The X's images were overall also quite soft, this is more clearly defined on the next page of this review in the resolution chart comparison.
+Vignetting
+This is something I didn't pick up on in my pre-production review but became very apparent when browsing thumbnails of DiMAGE X images. When an image is reduced in size the vignetting effect (darkened corners) tends to be more visible. This appeared to occur at focal lengths between full wide angle and mid-zoom. In the sample below you can clearly see vignetting in the thumbnail image on the left, to make it more visible I've increased the contrast of the image, now it's really quite visible.
+Can you point out any of these defects in the Capitola images?
+Link to Post
+-
+Back to Top
+Logged
+nekitamo
+Full Member
+member is offline
+Joined: Jun 2007
+Posts: 85
+Re: More EXIF anomalies
+« Reply #38 on Aug 26, 2007, 3:43pm »
+Finally, some sense in ottoth's threads
+I've noticed those missing fields in EXIF data and I agree there's something fishy about it. Also, there are some specific  'DiMAGE  X' flaws which are not present in Raj's images (from
+http://www.dpreview.com
+):
+folded optics produces artifacts, soft images and reduced resolution
+vignetting of images shot between wide and mid-zoom focal lengths
+images have a 'video camera' look
+All this flaws can clearly be identified in given
+test samples
+, though not in Raj's images. Especially the 'video camera' look, I find it the strongest element of DiMAGE X signature.
+However, there are many later revisions of this camera (Xi, Xt, Xg...) for which I haven't seen sample images. Does anyone know if there's some distinction in EXIF data among those various versions?
+Link to Post
+-
+Back to Top
+Logged
+onthefence
+Medal of Initiative Award
+member is
+online
+Joined: May 2007
+Gender: Male
+Posts: 563
+Re: More EXIF anomalies
+« Reply #39 on Aug 26, 2007, 3:51pm »
+Aug 26, 2007, 3:28pm
+,
+jtp
+wrote:
+From
+http://www.dpreview.com/reviews/MinoltaDimageX/page9.asp
+:
+Quote:
+Vignetting
+This is something I didn't pick up on in my pre-production review but became very apparent when browsing thumbnails of DiMAGE X images. When an image is reduced in size the vignetting effect (darkened corners) tends to be more visible. This appeared to occur at focal lengths between full wide angle and mid-zoom. In the sample below you can clearly see vignetting in the thumbnail image on the left, to make it more visible I've increased the contrast of the image, now it's really quite visible.
+Can you point out any of these defects in the Capitola images?
+Yes, I just increased the contrast as suggested and I can also see vignetting in the Capitola images:
+Link to Post
+-
+Back to Top
+Logged
+"Only the puny secrets need protecting. Big discoveries are protected by public incredulity." Marshall McLuhan
+jtp
+Full Member
+member is offline
+Joined: Jul 2007
+Posts: 40
+Re: More EXIF anomalies
+« Reply #40 on Aug 26, 2007, 4:12pm »
+Aug 26, 2007, 3:51pm
+,
+onthefence
+wrote:
+Yes, I just increased the contrast as suggested and I can also see vignetting in the Capitola images:
+However, the difference is that you had to increase the contrast by a much greater amount to see the vignetting than you would have to do with real DiMAGE X images.
+Have a look at the following image -- you can see that the vignetting is much more pronounced on the right side.
+Link to Post
+-
+Back to Top
+Logged
+fore
+Moderator
+Goldstar Contributer Award
+member is offline
+Alien CoIntel
+Joined: Jan 2007
+Gender: Male
+Posts: 2,203
+Location: Blind Spot
+Re: More EXIF anomalies
+« Reply #41 on Aug 26, 2007, 4:13pm »
+Aug 26, 2007, 3:28pm
+,
+jtp
+wrote:
+Quote:
+How does the spectral signature change with FNumber and Focal length?
+Here are some examples:
+Focal length: 17mm
+Aperture: F3.6
+ISO 100
+Focal length: 15mm
+Aperture: F8.3
+ISO 200
+Focal length: 9mm
+Aperture: F7.1
+ISO 100
+Focal length: 8mm
+Aperture: F7.1
+ISO 100
+Focal length: 7mm
+Aperture: F6.9
+ISO 200
+Focal length: 6mm
+Aperture: F6.6
+ISO 100
+Note that images taken with ISO 200 have a slightly different-looking signature. However, the EXIF data of the Capitola images says they've taken with ISO-100.
+The clouds won't affect the analysis, because they are effectively removed by the highpass filter.
+The Capitola image is the second from the left, and rest of the images come from confirmed Minolta DiMAGE X cameras, but not necessarily different cameras (they come from different images though).
+All of the Fourier transforms created from images taken with confirmed Minolta DiMAGE X cameras have a distinct vertical bar going through the center of the Fourier transform image; this is lacking in the Capitola image. Also, the shape of the large bluish halo around the center of the Fourier transform in the Capitola image is circular rather than slightly rectangular.
+If you're still not convinced, have a look at the following review of the Minolta DiMAGE X camera, especially the section concerning the numerous artifacts that the camera produces:
+http://www.dpreview.com/reviews/MinoltaDimageX/page9.asp
+Here's a short quote:
+Quote:
+Overall Image Quality / Specific Issues
+I'll be honest I wasn't overly impressed by the DiMAGE X's image quality. I'm afraid that the whole prism "folded optics" concept simply hasn't come out well. I don't know the physics behind it but the prism is clearly affecting the image quality in a detrimental way, images look blurred and unsharp with a definite 'ghosting' of detail. Colour, metering and overall image balance is good enough but the ability to resolve detail and produce images which look photographic rather than video is sadly lacking.
+Ghosting / Softness
+One thing which immediately struck me about the DiMAGE X images was that they looked very 'video like', soft with some visible ghosting artifacts. This ghosting was apparent as a shifted (similar to a chromatic aberration shift) of highlighted or shadowed detail within the image, a red or blue artifact on either side of a prominent detail. The X's images were overall also quite soft, this is more clearly defined on the next page of this review in the resolution chart comparison.
+Vignetting
+This is something I didn't pick up on in my pre-production review but became very apparent when browsing thumbnails of DiMAGE X images. When an image is reduced in size the vignetting effect (darkened corners) tends to be more visible. This appeared to occur at focal lengths between full wide angle and mid-zoom. In the sample below you can clearly see vignetting in the thumbnail image on the left, to make it more visible I've increased the contrast of the image, now it's really quite visible.
+Can you point out any of these defects in the Capitola images?
+Sounds like you have a well founded case there, JTP. Keep up the good work. I think you may be on to something.
+I have CS2 by the way. Though I don't really know how to use photoshop.
+Link to Post
+-
+Back to Top
+Logged
+Advocates of defeat will be penalized with ten laps around the grounds! In the nude! Ten laps while screaming at the top of your lungs...
+"Green Martians are chasing me!"
+No complaining allowed! --Haruhi Suzumiya
+ottoth
+Forum Peer-Group Member
+member is offline
+Interfering with the drone business since 2007
+Joined: Jul 2007
+Gender: Male
+Posts: 193
+Re: More EXIF anomalies
+« Reply #42 on Aug 26, 2007, 5:01pm »
+Aug 26, 2007, 3:26pm
+,
+10538
+wrote:
+Aug 25, 2007, 11:51pm
+,
+ottoth
+wrote:
+If you draw a vertical line from the drone, I guess it will land
+near here:
+Which means that it's small.
+This is why I was insisting on the size of the drone.  I didn't have the time to finish the analysis.  But JTP is certainly competent to finish it if he likes.
+No.  I disagree.  The bluing and color loss of the drone indicates it is much farther away.  It is farther than the tree line at the top.
+Sorry 10358, the haze on the drone is subjectively comparable to that on the trees.  However I have OBJECTIVELY compared blurring in my depth-from-defocus analysis. And the result tells that the drone is IN FRONT, in fact much nearer to the camera.
+Link to Post
+-
+Back to Top
+Logged
+onthefence
+Medal of Initiative Award
+member is
+online
+Joined: May 2007
+Gender: Male
+Posts: 563
+Re: More EXIF anomalies
+« Reply #43 on Aug 26, 2007, 5:05pm »
+Aug 26, 2007, 9:18am
+,
+ottoth
+wrote:
+No, the EXIF data has been TAMPERED with, UNLIKE images on Flickr EVEN ones that have gone thru Photoshop.
+In English, the use of the word Tampering is a negative connotation that implies playing around with or altering or falsifying, usually secretively or dishonestly.
+The EXIF data may have been modified. That is clear.
+Unless you have proof from the manufacturer of the camera that there is no natural way for that EXIF information to be modified like that from the camera to us through various transfers and through PhotoShop and through Flikr, then you are using absence of evidence to prove evidence of absence.
+Link to Post
+-
+Back to Top
+Logged
+"Only the puny secrets need protecting. Big discoveries are protected by public incredulity." Marshall McLuhan
+ottoth
+Forum Peer-Group Member
+member is offline
+Interfering with the drone business since 2007
+Joined: Jul 2007
+Gender: Male
+Posts: 193
+Re: More EXIF anomalies
+« Reply #44 on Aug 26, 2007, 5:12pm »
+Aug 26, 2007, 5:05pm
+,
+onthefence
+wrote:
+Aug 26, 2007, 9:18am
+,
+ottoth
+wrote:
+No, the EXIF data has been TAMPERED with, UNLIKE images on Flickr EVEN ones that have gone thru Photoshop.
+In English, the use of the word Tampering is a negative connotation that implies playing around with or altering or falsifying, usually secretively or dishonestly.
+The EXIF data may have been modified. That is clear.
+Unless you have proof from the manufacturer of the camera that there is no natural way for that EXIF information to be modified like that from the camera to us through various transfers and through PhotoShop and through Flikr, then you are using absence of evidence to prove evidence of absence.
+Now now now... you're reversing the burden of proof when you feel like.
+Anyway those Photoshop and Flickr arguments have already been dealt with.
+Now (a) we have absolute, irrefutable proof that the images were saved from Photoshop because (1) the quantization tables are those of Photoshop and not those of a Minolta Dimage X (2) the XMP data shows that Photoshop CS2 on Windows was used, and this proof can be derived by any person (b) the missing and modified attributes (FNumber, etc.) CAN NOT be attributed to Photoshop or Flickr -- just try! (c) the attributes were modified in a way to let people think that the pictures were taken with a Minolta Dimage X! however (d) JTP's analysis shows this is not the case. Hence we have deceptive modification, which is also called TAMPERING.
+tampering
+n : the act of altering something secretly or improperly [syn: {meddling}]
+Link to Post
+-
+Back to Top
+Logged
+«
+1
+2
+Page 3
+4
+5
+6
+7
+8
+»
+Forum Jump
+--------------------
+» Home
+--------------------
+» General
+--------------------
+- "Lunar Eclipse UFO" By: Jeromy Staggs
+- California Drone Images / CARET Documents.
+- The Core Story
+- "Show Time"? - Disclosure, Dan Smith
+- Dan Smith's Board
+- UFO/ Alien / Exobiology
+- O'Hare UFO sighting
+- SERPO
+--- SERPO INFORMATION - ARCHIVE
+- Seinu Disclosure
+- Project Camelot
+- Exopolitics
+- The Bonesian Universe
+- John Lear
+- Disclosure, ET, Spiritualism & Religion
+- UFO Flap of 'Fifty-Two / Beyond ALL doubt
+- PSI
+- Paranormal Discussion
+- ENCOUNTERS
+- Progressive Scepticism
+- Recommended watching / listening
+- Polls
+- General Forum discussion
+- General Board Rules Regarding Posting
+--------------------
+» Forum Member Blogs
+--------------------
+- Forum Member Blogs
+--------------------
+» OM Casts
+--------------------
+- OM Cast Information & Announcements
+- OM-Cast archives
+- OM Casts Main Discussion
+--------------------
+» Hosted Video of the moment
+--------------------
+- Current hosted video - Screen 1
+- Current hosted video - Screen 2
+- Current hosted video - Screen 3
+- Current hosted video - Screen 4
+--------------------
+»
+--------------------
+View my Guestmap
+Free Guestmaps by Bravenet.com
+Web
+lucianarchy.proboards21.com
+Click Here To Make This Board Ad-Free
+This Board Hosted For FREE By
+ProBoards
+Get Your Own
+Free Message Board
+!

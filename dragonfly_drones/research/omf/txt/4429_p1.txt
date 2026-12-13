@@ -1,0 +1,380 @@
+Open Minds Forum - Isaac Diagram Analysis - New
+UFO Alien Disclosure Serpo Seinu Disclosure The Open Minds Forum
+Open Minds Forum
+« Isaac Diagram Analysis - New »
+Welcome Guest.  Please
+Login
+or
+Register
+.
+Jan 6, 2009, 8:57am
+drone ufo, drone, saladfingers, CARET, Isaac X, droneufo, Chad, C2C drone
+TK Davis Investigations
+Open Minds Forum
+::
+UFO Related Topics
+::
+California Drone Images / CARET Documents.
+:: Isaac Diagram Analysis - New
+Author
+Topic: Isaac Diagram Analysis - New (Read 540 times)
+iamiamiam
+Junior Member
+member is offline
+Joined: Sept 2007
+Posts: 11
+Karma: 0
+Isaac Diagram Analysis - New
+« Thread Started on Nov 15, 2008, 3:43pm »
+Hi, I have started a new thread because I was not able to add these comments on the previous thread:
+http://lucianarchy.proboards21.com/index....ad=2051&page=22
+I wish to congratulate elevenaugust and the DRT for their excellent analysis to date.
+I have the following comments referring to page 3 of the Isaac Diagram Analysis  pdf and the General Chart.
+Firstly, the open parenthesis [ ( ] is showing but not the close parenthesis [ ) ].  Elevenaugust can you consider updating the General chart to include all known versions of symbol symmetry? That is, can you include in the General Chart the close parenthesis,  the �backward 7� and the related �\� slanting symbols?
+Secondly, I believe the �solid� filled circle (the inverse of the circle shown below, figure 1) is also missing from the General Chart. The use of a solid circle symbol can be seen on the cascade semaphore or object Y. This would fill the gap in the General chart.
+Thirdly, in terms of numerical patterns, it has already been noted that octal numbering is prevalent throughout the diagram. Why? Members may find the following mathematical/physical constructs interesting:
+http://math.ucr.edu/home/baez/numbers/8.pdf
+http://www.valdostamuseum.org/hamsmith/E8GLTSCl8xtnd.html
+Has anyone sent out feelings to the maths or physics forums on the net?
+In terms of patterns, I note that there are either single or double banded circles, and their areas are either filled or not filled. Each �type� has maximum concentric orbital layers not exceeding 2. This gives 8 variations (or if one counted the double banding, 16 different circle diameters) in the LAP diagram. (Note that this ignoring the 1-to-3 level open �wound� circular arcs). As noted by others, these circles are associate by various geometrical means such as by arcs drawn with constant radii.
+There are also 4 x 4 levels of bar graph �height� x  �thickness�. Irrespective of scaling, there are also 4 levels of �circular� curve line thickness, whether in �closed� or �open� ended circular arc form.
+Irrespective of scaling, I believe there are 6 levels of sinusoidal curve thickness in the semaphore cascade, these being either �top� or �bottom� along the main axis. In addition to these 6 line thicknesses, I believe there are 2 �thicker� lines connecting the junctions/switches/objects. Again, this implies 8-order line thickness.
+Perhaps Elevenaugust can represent these different levels in the General chart?
+On page 6 of the Isaac Diagram Analysis pdf, the following limit �dot� is shown as a Raj / Chad source only (figure 2).
+Link to Post
+-
+Back to Top
+Logged
+iamiamiam
+Junior Member
+member is offline
+Joined: Sept 2007
+Posts: 11
+Karma: 0
+Re: Isaac Diagram Analysis - New
+« Reply #1 on Nov 15, 2008, 3:48pm »
+(continued) On page 6 of the Isaac Diagram Analysis pdf, the following limit �dot� is shown as a Raj / Chad source only (figure 2).
+However, please look at
+http://isaaccaret.fortunecity.com/pacl-q486-photo-2-fullsize.jpg
+. The �dot� letter is visible on the I beam.
+For
+http://isaaccaret.fortunecity.com/pacl-q486-photo-3-fullsize.jpg,
+on the left I-beam, note the Lattice Symbol. This can also be partially seen in:
+http://isaaccaret.fortunecity.com/pacl-q486-photo-4-fullsize.jpg
+(figures 3 and 4). Lattice flips on the top two nodes. However, the curved surface makes this difficult to infer with 100% certainty. Note also that the top two nodes lack bold intensity as compared to the other nodes in the lattice/ image.
+For
+http://isaaccaret.fortunecity.com/pacl-q486-photo-2-fullsize.jpg,
+on the left I-beam, note the symbol with a circle. (figures 5 and 6). Has this been noted as the circle with a dot or is this new? Refer to the original image on the I-beam. I believe this is a circle and not a 2-dot, or 4-dot configuration. Referring to the enhanced image, compare the circle to the left of the �number� and compare the �1-dot� in the middle of the �I� on the immediate right of the octal number in question. The light intensity is a closer match to the circle.
+Just as an idea... has anyone considered the AB-type semaphore cascade as a cascaded "Aharonov-Bohm type" effect?
+A study of interest: the �Aharonov-Bohm effect and scattering in the pair of Hilbert spaces�:
+The problem of the scattering of a charged test particle in the gravitational background of axially symmetrical wormhole in the presence of the Aharonov-Bohm type magnetic field is considered. It is shown that the natural mathematical framework appropriate for the problem is the scattering theory...
+http://en.wikipedia.org/wiki/Scattering_theory
+Also, has anyone considered either (a) grouping the symbols by their non, uni, bi, tri- axial symmetries or (b) by classifying the symbols as 1st order, 2nd order, 3rd order rotations per symbol �type� (where a rotation of one symbol type is one permutation and the order type is represented by the number of dashes)?
+Link to Post
+-
+Back to Top
+Logged
+elevenaugust
+Goldstar Contributer Award
+member is offline
+anagram
+Joined: May 2007
+Gender: Male
+Posts: 1,052
+Location: France
+Karma: 132
+Re: Isaac Diagram Analysis - New
+« Reply #2 on Nov 18, 2008, 12:30am »
+Thank you iamiamiam for your interest in my study, and nice work on the symbols!
+Sorry for the late (and short!!) reply but I'am currently VERY busy!!
+However, I'll try to update my PDF including all your remarks and advices and make a longer reply here in a few days.
+Cheers
+Link to Post
+-
+Back to Top
+Logged
+Visit the
+Drone Research Team Website
+, a very friendly place to study the drone case!!
+smallhat
+Guest
+Re: Isaac Diagram Analysis - New
+« Reply #3 on Nov 21, 2008, 11:37pm »
+hi II in August,
+nice to see you again, wondered what it is, that you are so busy about..
+I am sure the community will succeed from what you investigated at your plattform..
+..are you doing Java for good ? - nice!!
+please let us all be part of it..cheers!
+all our target is now: contact - great !!
+Link to Post
+-
+Back to Top
+Logged
+elevenaugust
+Goldstar Contributer Award
+member is offline
+anagram
+Joined: May 2007
+Gender: Male
+Posts: 1,052
+Location: France
+Karma: 132
+Re: Isaac Diagram Analysis - New
+« Reply #4 on Dec 3, 2008, 9:11pm »
+Nov 15, 2008, 3:43pm
+,
+iamiamiam
+wrote:
+I have the following comments referring to page 3 of the Isaac Diagram Analysis  pdf and the General Chart.
+Firstly, the open parenthesis [ ( ] is showing but not the close parenthesis [ ) ].  Elevenaugust can you consider updating the General chart to include all known versions of symbol symmetry? That is, can you include in the General Chart the close parenthesis,  the �backward 7� and the related �\� slanting symbols?
+Okay, firstly let me apologize for the delay to answer you, I'm currently working on several tracks of research with the DRT and the French UFO site in which I'm also a mod.
+You're right and thank you very much for having corrected this, it's probably due to an oversight.
+- The "close parenthesis":
+- The "backward 7", I only saw these two positions:
+If you have noticed somewhere the two others flipped positions, please tell me where and I will correct the general map.
+- The related �\� slanting symbols:
+This one was never observed alone, neither on the drones nor on the LAP.
+Nov 15, 2008, 3:43pm
+,
+iamiamiam
+wrote:
+Secondly, I believe the �solid� filled circle (the inverse of the circle shown below, figure 1) is also missing from the General Chart. The use of a solid circle symbol can be seen on the cascade semaphore or object Y. This would fill the gap in the General chart.
+Here's the update for this section:
+The new symbol is the
+10.5
+Nov 15, 2008, 3:43pm
+,
+iamiamiam
+wrote:
+Thirdly, in terms of numerical patterns, it has already been noted that octal numbering is prevalent throughout the diagram. Why? Members may find the following mathematical/physical constructs interesting:
+http://math.ucr.edu/home/baez/numbers/8.pdf
+http://www.valdostamuseum.org/hamsmith/E8GLTSCl8xtnd.html
+Has anyone sent out feelings to the maths or physics forums on the net?
+Thank you for the links, I will take a look closely and share them with my friends other there at the
+DRT forum
+, especially with
+Onthefence
+.
+Nov 15, 2008, 3:43pm
+,
+iamiamiam
+wrote:
+In terms of patterns, I note that there are either single or double banded circles, and their areas are either filled or not filled. Each �type� has maximum concentric orbital layers not exceeding 2. This gives 8 variations (or if one counted the double banding, 16 different circle diameters) in the LAP diagram. (Note that this ignoring the 1-to-3 level open �wound� circular arcs). As noted by others, these circles are associate by various geometrical means such as by arcs drawn with constant radii.
+There are also 4 x 4 levels of bar graph �height� x  �thickness�. Irrespective of scaling, there are also 4 levels of �circular� curve line thickness, whether in �closed� or �open� ended circular arc form.
+Irrespective of scaling, I believe there are 6 levels of sinusoidal curve thickness in the semaphore cascade, these being either �top� or �bottom� along the main axis. In addition to these 6 line thicknesses, I believe there are 2 �thicker� lines connecting the junctions/switches/objects. Again, this implies 8-order line thickness.
+Perhaps Elevenaugust can represent these different levels in the General chart?
+Surely, let me more time to examine closely your remarks with onthefence.
+However, have you ever seen the "join styles" chart in map 2.2??
+Nov 15, 2008, 3:48pm
+,
+iamiamiam
+wrote:
+On page 6 of the Isaac Diagram Analysis pdf, the following limit �dot� is shown as a Raj / Chad source only (figure 2).
+well, not exactly, please look more closely at the legend of the general map:
+As you can see, P=Isaac photos, i-e the "I beam"
+The mistake I made is in the PDF, writing "only on Raj or Chad's photos" instead of "......and Isaac photos", for the symbol n�9:
+Nov 15, 2008, 3:48pm
+,
+iamiamiam
+wrote:
+For
+http://isaaccaret.fortunecity.com/pacl-q486-photo-3-fullsize.jpg,
+on the left I-beam, note the Lattice Symbol. This can also be partially seen in:
+http://isaaccaret.fortunecity.com/pacl-q486-photo-4-fullsize.jpg
+(figures 3 and 4). Lattice flips on the top two nodes. However, the curved surface makes this difficult to infer with 100% certainty. Note also that the top two nodes lack bold intensity as compared to the other nodes in the lattice/ image.
+Sorry iamiamiam, but can you be more explicit please? Maybe a drawing could help me more to see what you mean, thank you very much.
+Nov 15, 2008, 3:48pm
+,
+iamiamiam
+wrote:
+For
+http://isaaccaret.fortunecity.com/pacl-q486-photo-2-fullsize.jpg,
+on the left I-beam, note the symbol with a circle. (figures 5 and 6). Has this been noted as the circle with a dot or is this new? Refer to the original image on the I-beam. I believe this is a circle and not a 2-dot, or 4-dot configuration. Referring to the enhanced image, compare the circle to the left of the �number� and compare the �1-dot� in the middle of the �I� on the immediate right of the octal number in question. The light intensity is a closer match to the circle.
+You're maybe right, but I must admit that it's hardly visible, with the poor resolution.
+Nov 15, 2008, 3:48pm
+,
+iamiamiam
+wrote:
+Just as an idea... has anyone considered the AB-type semaphore cascade as a cascaded "Aharonov-Bohm type" effect?
+A study of interest: the �Aharonov-Bohm effect and scattering in the pair of Hilbert spaces�:
+The problem of the scattering of a charged test particle in the gravitational background of axially symmetrical wormhole in the presence of the Aharonov-Bohm type magnetic field is considered. It is shown that the natural mathematical framework appropriate for the problem is the scattering theory...
+http://en.wikipedia.org/wiki/Scattering_theory
+Also, has anyone considered either (a) grouping the symbols by their non, uni, bi, tri- axial symmetries or (b) by classifying the symbols as 1st order, 2nd order, 3rd order rotations per symbol �type� (where a rotation of one symbol type is one permutation and the order type is represented by the number of dashes)?
+Lots of good ideas here that we already worked on!!
+Consider it as "work still in progress"
+Link to Post
+-
+Back to Top
+Logged
+Visit the
+Drone Research Team Website
+, a very friendly place to study the drone case!!
+iamiamiam
+Junior Member
+member is offline
+Joined: Sept 2007
+Posts: 11
+Karma: 0
+Re: Isaac Diagram Analysis - New
+« Reply #5 on Dec 19, 2008, 1:59pm »
+Thanks for your detailed response.
+------------
+If you have noticed somewhere the two others flipped positions, please tell me where and I will correct the general map.
+------------
+No, I have only observed the two symbols you have shown in your response above. However, I don�t see these on the General Chart? I meant, by related slanting symbols, there appear to be some slanting characters missing (similar to 16.0). In other words, compare the General Chart to Yodir�s analysis:
+http://lucianarchy.proboards21.com/index....lay&thread=4385
+http://download.openmindsforum.com/table_alphabetique.pdf
+OK.
+With reference to the 8-order line thickness:
+------------
+have you ever seen  the "join styles" chart in map 2.2??
+------------
+Yes, my previous post suggests that you could include the total 8 line thickness for all the sinusoidal curves shown in the primer. I believe the general chart would be more complete with this information presented.
+Now for the 8 x 2 lattice:
+------------
+Can you be more explicit please?
+------------
+Well, I simply found this lattice interesting from a topological standpoint since lattice graphs are extremely relevant to physics and materials science such as in quasicrystals.
+http://arxiv.org/PS_cache/cond-mat/pdf/0605/0605563v2.pdf
+http://en.wikipedia.org/wiki/Penrose_tiling
+Lattice theories are applied to the generation of magnetic monopoles:
+http://www.physics.rutgers.edu/~pchandra/physics681/mpoles_2dspinice.pdf
+Here is an example of some of the math used in understanding crystal planes and types of graphs:
+http://www.math.ucsd.edu/~fan/ron/papers/80_07_harmonious.pdf
+http://arxiv.org/PS_cache/math/pdf/0108/0108150v2.pdf
+http://mathworld.wolfram.com/GridGraph.html
+This is all relevant for designing quasicrystals with unique physical properties, for superconductors, semiconductors,  quantum computation, data storage etc.
+An example of topological quantum computation with Fibonacci anyons e.g. using frustrated magnets:
+http://www.iop.org/EJ/article/1751-8121/....6-7b20fef5e9c c
+http://rockpile.phys.virginia.edu/trieste08.pdf
+An example of a lattice approach to data search:
+http://lear.inrialpes.fr/people/jegou/papers/icassp_qalsh_talk.pdf
+Also for your interest, check out Figure 4. in the following link:
+http://arxiv.org/PS_cache/cond-mat/pdf/0312/0312016v2.pdf
+This shows entangled particles represented in phase space... The graphs are interesting when compared to the CARET primer symbols. Do the symbols represent a physical phenomenon at the heart of quantum physics? What strikes me about the CARET primer symbols is their simple symmetrical beauty. This is an intelligently designed system which seems to hint at mathematical purpose.  In terms of present-day math, the following is an example system used by Sloane at ATT Bell Laboratories, publication 147 for an automorphism group,
+http://www.research.att.com/~njas/doc/pub.html
+:
+http://www.research.att.com/~njas/doc/cheng.1.gif
+Finally, for more information about e8 geometry and its relevance to particle physics and spacetime topology:
+http://www.youtube.com/watch?v=y-Gk_Ddhr0M
+http://www.el-naschie.net/bilder/file/Th....ry%20groups.pdf
+http://en.wikipedia.org/wiki/8-polytope
+I believe that deeper understanding of the e8 geometry (and in particular the insights gained from its relationship to gravity and mass generation) will have revolutionary impact in physics and engineering.
+http://works.bepress.com/cgi/viewcontent.cgi?article=1039&context=ji_huan_he
+http://www.el-naschie.net/bilder/file/Crnjac_From_Arthur_Cayley.pdf
+That�s enough for today!
+Merry Christmas all.
+Link to Post
+-
+Back to Top
+Logged
+iamiamiam
+Junior Member
+member is offline
+Joined: Sept 2007
+Posts: 11
+Karma: 0
+Re: Isaac Diagram Analysis - New
+« Reply #6 on Dec 19, 2008, 8:52pm »
+Oh - one more for the day...
+I thought this analysis might be interesting:
+http://www.sciencemag.org/cgi/content/abstract/1166332
+http://www.sciencemag.org/cgi/data/1166332/DC1/1
+http://www.st-andrews.ac.uk/~ulf/invisibility.html
+Link to Post
+-
+Back to Top
+Logged
+picasso5
+Full Member
+member is offline
+Joined: Mar 2008
+Gender: Male
+Posts: 25
+Karma: 0
+Re: Isaac Diagram Analysis - New
+« Reply #7 on Dec 23, 2008, 12:21am »
+Elevenaugust, what are your thoughts on the primer?  Is this hoaxy material?  It sounds as if you think there is a LOT more to it.
+Link to Post
+-
+Back to Top
+Logged
+Forum Jump
+--------------------
+» Home
+--------------------
+» General
+--------------------
+- The 'OMies' - 2008
+- General Discussion
+- General Board Rules Regarding Posting
+- CHAT  (OMF Members Only)
+- VERY Special Announcements!
+- New Members, Welcome to OM
+- Archive
+--- UFO Flap of 'Fifty-Two / Beyond ALL doubt
+--- "Lunar Eclipse UFO" - Jeromy Staggs
+--- O'Hare UFO sighting
+- Polls
+--------------------
+» UFO Related Topics
+--------------------
+- UFO Reports
+- UK 'UFO Wave' 2008
+- Image Analysis
+- UFO News and Articles
+- Texas UFO sightings 2008
+- California Drone Images / CARET Documents.
+- Extraordinary UFO Cases
+--------------------
+» Disclosure Related Topics
+--------------------
+- United Nations Secret UFO Meeting
+- Exopolitics
+- Disclosure Initiative - 2010
+- "Show Time" - Disclosure, The 'Core Story' and Implications
+- Dan Smith's Board
+- SERPO
+--- SERPO INFORMATION - ARCHIVE
+- Seinu Disclosure
+---
+- Project Camelot
+- Ancient Mysteries, ET and the World's Religions
+--------------------
+» Topics Of Special Interest
+--------------------
+- John Lear
+- ENCOUNTERS
+- Paranormal, Crop Circles and Crypto-zoology
+--- Crop Circles
+- Secret Societies, Conspiracies, PTB, and Influence
+- Cutting Edge Science
+- Recommended / Upcoming Media
+- Progressive Scepticism
+- PSI, Personal Development, NDE and Spirituality
+--- Near Death Experiences
+--------------------
+»
+--------------------
+--------------------
+» OM Casts
+--------------------
+- OM Cast Information & Announcements
+- OM-Cast archives
+- OM Casts Main Discussion
+--------------------
+» Forum Member Blogs
+--------------------
+- Forum Member Blogs
+OMF Books and DVD's - CLICK HERE
+View my Guestmap
+Free Guestmaps by Bravenet.com
+www.freedomain.co.nr
+Web
+lucianarchy.proboards21.com
+Click Here To Make This Board Ad-Free
+This Board Hosted For FREE By
+ProBoards
+Get Your Own
+Free Message Board
+!

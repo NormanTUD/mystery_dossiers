@@ -1,0 +1,555 @@
+Open Minds Forum - DRONE MODEL by HPO
+UFO Alien Disclosure Serpo Seinu Disclosure The Open Minds Forum
+Open Minds Forum
+« DRONE MODEL by HPO »
+Welcome Guest.  Please
+Login
+or
+Register
+.
+Jan 6, 2009, 9:04am
+drone ufo, drone, saladfingers, CARET, Isaac X, droneufo, Chad, C2C drone
+TK Davis Investigations
+Open Minds Forum
+::
+UFO Related Topics
+::
+California Drone Images / CARET Documents.
+:: DRONE MODEL by HPO
+«
+Page 5 of
+8
+»
+Jump to page
+0 && (document.getElementById('pageNo1')).value
+Go
+Author
+Topic: DRONE MODEL by HPO (Read 3,707 times)
+siddreader
+Long term Peer-Group Member
+member is offline
+Joined: Jul 2008
+Gender: Male
+Posts: 331
+Karma: 106
+Re: DRONE MODEL by HPO
+« Reply #60 on Nov 2, 2008, 2:06am »
+Great work, HPO!
+You not only have all the right dimensions in it, but also the writing fits exactly! Thinking, that you only used the fonts of some member here, it is really overwhelming!
+Bye for now and for god be the glory!
+Sidd
+Link to Post
+-
+Back to Top
+Logged
+enlightenedseeker
+Founding Contributor
+member is offline
+Free At Last
+Joined: Feb 2008
+Posts: 1,069
+Karma: 67
+Re: DRONE MODEL by HPO
+« Reply #61 on Nov 2, 2008, 6:04am »
+Glory be indeed, amazing..he has the eye of a diamond cutter !
+Link to Post
+-
+Back to Top
+Logged
+www.Dronehoax.com
+Best Recap of Facts and Inconvenient Truths On the Drones. No application Necessary
+1111
+Full Member
+member is offline
+Joined: May 2008
+Gender: Male
+Posts: 76
+Karma: 34
+Re: DRONE MODEL by HPO
+« Reply #62 on Nov 2, 2008, 12:46pm »
+I believe HPO's model further proves that the drone is CGI. It highlights the lighting issues even more (when you are an expert with light).
+I will try to explain.
+As we all know, light reflects. When an object is hit with a strong light, like the Sun, that object then reflects light back. This is why we are able to see the object.
+On PICT0016 there is a small shadow under the large arm, close to the main body.
+HPO's model doesn't have the small shadow.
+The reason HPO's model doesn't have that shadow, is because the light is reflecting off of the main body of the drone, and illuminating the bottom of the arm.
+On the drone in PICT0016, the main body is NOT reflecting this light,
+BUT IT SHOULD BE
+. This is a sign of CGI lighting.
+In CGI, they call light reflections "bounces". You can choose how many light bounces you want to render. If you choose 0 bounces during the render, the program will not calculate any light reflections off of objects. The higher you set the bounces in render, the more light will reflect off of objects. Here is an example of a program rendering light, and every pass is adding more bounces:
+The more bounces you add, the more passes are needed, and the longer it takes to render.
+My conclusion is that the drone in PICT0016 is a CGI render, which has a very low light bounce/reflection setting, or not enough passes were done during render. Even though the main body of the drone is fully illuminated, it is not reflecting any light where it should, and there is an obvious shadow. This is a sign of fake CGI lighting, and missing light bounces.
+A low bounce setting is common, because it cuts down render time, and you can produce images much faster. Also, it would take a super computer to calculate light bounces/reflections and display them like they would be seen in reality. So it is very rare for CGI light reflections to match reality.
+Radiosity is the type of light that calculates bounces.
+http://en.wikipedia.org/wiki/Radiosity
+HPO Model = correct reflections/bounces
+PICT0016 = incorrect/missing reflections/bounces
+--There is more lighting issues with PICT0016. I will explain later.
+The animation below was made by SPF33, and displayed at DRT. I think he forgot to mention he changed the brightness and possibly other settings of HPO's image, so that it better matches PICT0016. These are also the images I used in this post:
+Link to Post
+-
+Back to Top
+Logged
+The hoaxers and the die-hards stick out like sore thumbs... lol
+1111
+Full Member
+member is offline
+Joined: May 2008
+Gender: Male
+Posts: 76
+Karma: 34
+Re: DRONE MODEL by HPO
+« Reply #63 on Nov 2, 2008, 1:38pm »
+There is a very important shadow that is going ignored. Here is the shadow:
+There is only one object that can create this shadow, and it is the large arm. I know this is a shadow because in PICT0017 supposedly taken after PICT0016 doesn't show that shadow:
+The shadow is gone, because the drone has tilted.
+However, in PICT0015, that shadow is there again:
+This proves the shadow is from the drones largest arm/wing!!
+What this means is, in PICT0016, there is very few directions the light could possibly be, in order to make the shadow of the arm appear in that spot. The image below illustrates the only possible angles of light that would create that shadow:
+Since we know the shadow is from the arm/wing, we can draw lines from the arm to the shadow, and estimate the direction of the light source. The maximum angle of light that would display the shadow there, is the yellow line. This is because it is the end of the arm/wing, and if the angle was more, the arm would not cast a shadow in that spot.  The red lines are other possible light angles that would create that shadow, but they can not be correct because it doesn't match the rest of the image.
+This shadow also shows again that the drone has incorrect lighting compared to the telephone pole. There is two different light sources.
+Once again,
+it is a fact that the shadow is created by the arm/wing.
+That shadow is very important, and missing from HPO's tests.
+In PICT0015, the drone appears to be flying level, and the shadow from the arm is showing in the same spot as in PICT0016. This is a clue to the angle of the drone in PICT0016. It appears the light source used on PICT0016 was level with the arm, and the part of the body that is showing the shadow, which is very inconsistent with the light and shadows on the telephone pole.
+It's the second smoking gun shadow problem.
+«
+Last Edit:
+Nov 2, 2008, 1:40pm by
+1111
+»
+Link to Post
+-
+Back to Top
+Logged
+The hoaxers and the die-hards stick out like sore thumbs... lol
+1111
+Full Member
+member is offline
+Joined: May 2008
+Gender: Male
+Posts: 76
+Karma: 34
+Re: DRONE MODEL by HPO
+« Reply #64 on Nov 2, 2008, 2:21pm »
+HPO's model also shows a very long shadow cast by the small fan/nub:
+The above shadow exists because of the angle of the drone to the light. PICT0016 should have something similar, but doesn't. This shows that PICT0016's arm is NOT pointed directly at the light source, which is the only way to get HPO's model to look like PICT0016, and illuminate the body of the drone.
+As we all know, PICT0016 has a very large missing shadow under the arm. The only way this is possible, is if the arm is pointed at the Sun. But this would create long shadows off of the fans/nubs like in HPO's model. This proves again, that there is multiple light sources used in PICT0016.
+«
+Last Edit:
+Nov 2, 2008, 2:23pm by
+1111
+»
+Link to Post
+-
+Back to Top
+Logged
+The hoaxers and the die-hards stick out like sore thumbs... lol
+nekitamo
+Long term Peer-Group Member
+member is offline
+Joined: Jun 2007
+Gender: Male
+Posts: 291
+Location: Croatia
+Karma: 5
+Re: DRONE MODEL by HPO
+« Reply #65 on Nov 3, 2008, 9:12am »
+Now that you've mentioned it, we have a unique opportunity for an ultimate CG realism test - or rather, HPO has: how about putting Raj's images aside for a while and trying to match the shadows in the above (or some other) model photo by using the same model in 3D software?
+I mean, there's a proven, real photograph of an object with an existing, perfectly matching computer 3D model (which could require some additional material and texture adjustments, though) - how better can it get?  If nothing, this could serve as a way to "calibrate" all of the tools in the loop (CG -> scale model -> photo <- photo-realistic render <- CG) for further analysis.
+«
+Last Edit:
+Nov 3, 2008, 9:25am by
+nekitamo
+»
+Link to Post
+-
+Back to Top
+Logged
+Marvin
+Founding Contributor
+member is offline
+"To find truth, open your heart.       To find fact, open your mind."
+Joined: Oct 2007
+Gender: Male
+Posts: 984
+Location: Heart of America
+Karma: 103
+Re: DRONE MODEL by HPO
+« Reply #66 on Nov 3, 2008, 4:12pm »
+Nov 3, 2008, 9:12am
+,
+nekitamo
+wrote:
+Now that you've mentioned it, we have a unique opportunity for an ultimate CG realism test - or rather, HPO has: how about putting Raj's images aside for a while and trying to match the shadows in the above (or some other) model photo by using the same model in 3D software?
+I mean, there's a proven, real photograph of an object with an existing, perfectly matching computer 3D model (which could require some additional material and texture adjustments, though) - how better can it get?  If nothing, this could serve as a way to "calibrate" all of the tools in the loop (CG -> scale model -> photo <- photo-realistic render <- CG) for further analysis.
+Glad to see you posting Nekitamo!
+And for your suggestion... I exalt  you.
+Link to Post
+-
+Back to Top
+Logged
+Oh Goody! My Illudiom Pew36 Explosive Space Modulator!
+"You naughty earth specimens!"
+Marvin
+Founding Contributor
+member is offline
+"To find truth, open your heart.       To find fact, open your mind."
+Joined: Oct 2007
+Gender: Male
+Posts: 984
+Location: Heart of America
+Karma: 103
+Re: DRONE MODEL by HPO
+« Reply #67 on Nov 3, 2008, 4:15pm »
+I like RoH's work over at the DRT (the GIF).
+I wish HPO's model was darkened a bit before being "shopped" in with the pole.
+RoH, If you reading this... would you post the GIF over here?
+Best regards,
+Marvin
+Link to Post
+-
+Back to Top
+Logged
+Oh Goody! My Illudiom Pew36 Explosive Space Modulator!
+"You naughty earth specimens!"
+jeddyhi
+Goldstar Contributer Award
+Forum Co-Founder
+member is offline
+Joined: Nov 2008
+Gender: Male
+Posts: 3,417
+Location: Ohio, USA
+Karma: 13
+Re: DRONE MODEL by HPO
+« Reply #68 on Nov 3, 2008, 5:39pm »
+Nov 3, 2008, 4:15pm
+,
+Marvin
+wrote:
+I like RoH's work over at the DRT (the GIF).
+I wish HPO's model was darkened a bit before being "shopped" in with the pole.
+RoH, If you reading this... would you post the GIF over here?
+Best regards,
+Marvin
+Here is the link to the gif that RoH has hosted at photobucket.
+Link
+It is an excellent gif. Great work!
+If RoH has any objection about posting the link, I will promptly remove it.
+Link to Post
+-
+Back to Top
+Logged
+"Some of us want to talk about it, and some of us don't. Some of us want to cry about it once in a while, and some of us won't. But it's all there,"   -Donald George, WWII Veteran at the Jerry L. Pettis Memorial Veterans Medical Center in Loma Linda, California. November, 2008
+spf33
+Medal of Initiative Award
+member is offline
+Joined: May 2007
+Gender: Male
+Posts: 752
+Karma: 63
+Re: DRONE MODEL by HPO
+« Reply #69 on Nov 3, 2008, 6:05pm »
+Nov 3, 2008, 9:12am
+,
+nekitamo
+wrote:
+we have a unique opportunity for an ultimate CG realism test - or rather, HPO has: how about putting Raj's images aside for a while and trying to match the shadows in the above (or some other) model photo by using the same model in 3D software?'
+i know kris mentioned wanting to do this a few days back, too.
+my curiosity is more abundant than my freetime, but i'd be up for the challenge.
+so we would need, at the least,  from hpo:
+- an unaltered photograph of the drone model outside in the sun
+- exact measurements of the physical drone model
+- exif data; camera model, pixel dimensions, focal length, fov, shutter speed, aperture, time\date, etc.
+- rough lat\long location of photo
+- distance of camera to subject
+Link to Post
+-
+Back to Top
+Logged
+hpo
+Full Member
+member is offline
+Joined: Jun 2007
+Gender: Male
+Posts: 70
+Location: The netherlands
+Karma: 17
+Re: DRONE MODEL by HPO
+« Reply #70 on Nov 3, 2008, 7:29pm »
+Nov 3, 2008, 5:39pm
+,
+jeddyhi
+wrote:
+Here is the link to the gif that RoH has hosted at photobucket.
+Link
+It is an excellent gif. Great work!
+It's indeed a great gif !!
+Nov 3, 2008, 6:05pm
+,
+spf33
+wrote:
+Nov 3, 2008, 9:12am
+,
+nekitamo
+wrote:
+we have a unique opportunity for an ultimate CG realism test - or rather, HPO has: how about putting Raj's images aside for a while and trying to match the shadows in the above (or some other) model photo by using the same model in 3D software?'
+i know kris mentioned wanting to do this a few days back, too.
+my curiosity is more abundant than my freetime, but i'd be up for the challenge.
+so we would need, at the least,  from hpo:
+- an unaltered photograph of the drone model outside in the sun
+- exact measurements of the physical drone model
+- exif data; camera model, pixel dimensions, focal length, fov, shutter speed, aperture, time\date, etc.
+- rough lat\long location of photo
+- distance of camera to subject
+I think Kris wants to have the hole scene, but the things you mentioned I can give you.
+Except the exact lat/long, I want to keep our privacy if you don't mind, the rough lat/long are
+The picture below is made with a program named sunspot.
+http://www.spoorzoeker.nu/software/sunspot/sunspot.zip
+It's in Dutch, but the things you have to fill in the ini file are -> date, time difference from GMT , Long/Lat, and DeltaT.
+Then you get the picture below without the red lines and characters but that is the way you must read it.
+The 25th of October was the last day of the European daylight saving time so it was GMT +2
+The picture below is the spot the picture is taken with the correct angle in relation to the North.
+The Exif from the Old Sony Cybershot DSC-F717 , this is a different camera then the camera used for the pictures in the first page of this  topic, because the sony has a tilting screen this way I can hold the camera at ground level while looking at the screen.
+ImageDescription -
+Make - SONY
+Model - CYBERSHOT
+Orientation - Top left
+XResolution - 72
+YResolution - 72
+ResolutionUnit - Inch
+DateTime - 2008:10:25 17:27:26
+YCbCrPositioning - Co-Sited
+ExifOffset - 232
+ExposureTime - 1/500 seconds
+FNumber - 4.00
+ExposureProgram - Normal program
+ISOSpeedRatings - 100
+ExifVersion - 0220
+DateTimeOriginal - 2008:10:25 17:27:26
+DateTimeDigitized - 2008:10:25 17:27:26
+ComponentsConfiguration - YCbCr
+CompressedBitsPerPixel - 2 (bits/pixel)
+ExposureBiasValue - 0.00
+MaxApertureValue - F 2.04
+MeteringMode - Multi-segment
+LightSource - Auto
+Flash - Not fired
+FocalLength - 9.70 mm
+FlashPixVersion - 0100
+ColorSpace - sRGB
+ExifImageWidth - 2560
+ExifImageHeight - 1920
+InteroperabilityOffset - 650
+FileSource - DSC - Digital still camera
+SceneType - A directly photographed image
+CustomRendered - Normal process
+ExposureMode - Auto
+White Balance - Auto
+SceneCaptureType - Standard
+Thumbnail: -
+Compression - 6 (JPG)
+Make - SONY
+Model - CYBERSHOT
+Orientation - Top left
+XResolution - 72
+YResolution - 72
+ResolutionUnit - Inch
+DateTime - 2008:10:25 17:27:26
+JpegIFOffset - 873
+JpegIFByteCount - 1839
+The exact lenght of the drone is 68 cm from tip to tip, and the distance from camera to object is 120 cm
+The original picture (with a little bit more compression for uploading to photobucket):
+Link to Post
+-
+Back to Top
+Logged
+Dragonfire
+Moderator
+member is offline
+Keep your C10H12N2O flowing
+Joined: Apr 2006
+Posts: 3,535
+Location: Closer than you think
+Karma: 31
+Re: DRONE MODEL by HPO
+« Reply #71 on Nov 3, 2008, 7:50pm »
+HPO,
+I may have missed it, but how much time did you actually put into making your model?
+Link to Post
+-
+Back to Top
+Logged
+If your not part of the solution, Your part of the precipitate.
+enlightenedseeker
+Founding Contributor
+member is offline
+Free At Last
+Joined: Feb 2008
+Posts: 1,069
+Karma: 67
+Re: DRONE MODEL by HPO
+« Reply #72 on Nov 3, 2008, 7:53pm »
+so can someone  run by us again what the purpose and goal would be
+for this excercise. I do not think that nice as HPOs model is, that we are talking about
+neutral parties, both are DRT centric, and we already have seen how exif data has been manipulated, and
+gracious as spf33 gesture is, that also is not an unbiased either, if the past record is any indicator.
+So again , we put ourselves in the waiting mode..
+.arent the results of what we see with the model sufficient?
+I would like therefore to know what the goal would be..other than keeping
+the buzz alive that makes it worthwhile waiting for or make this less a hoax. I just want to be on the same page..
+Thanx
+«
+Last Edit:
+Nov 3, 2008, 7:57pm by
+enlightenedseeker
+»
+Link to Post
+-
+Back to Top
+Logged
+www.Dronehoax.com
+Best Recap of Facts and Inconvenient Truths On the Drones. No application Necessary
+spf33
+Medal of Initiative Award
+member is offline
+Joined: May 2007
+Gender: Male
+Posts: 752
+Karma: 63
+Re: DRONE MODEL by HPO
+« Reply #73 on Nov 3, 2008, 8:03pm »
+Nov 3, 2008, 7:29pm
+,
+hpo
+wrote:
+The exact lenght of the drone is 68 cm from tip to tip, and the distance from camera to object is 120 cm
+excellent, thanks for the info hpo.
+ok, even just quickly throwing together a new scene with the provided specs, i can tell most recent version of your 3d model that i am using has changed a bit from the model used in the photo.
+the most recent version i have of your model is dated 6-9-2008 11:24pm.
+can you supply the most recent mesh?
+«
+Last Edit:
+Nov 3, 2008, 8:04pm by
+spf33
+»
+Link to Post
+-
+Back to Top
+Logged
+Dragonfire
+Moderator
+member is offline
+Keep your C10H12N2O flowing
+Joined: Apr 2006
+Posts: 3,535
+Location: Closer than you think
+Karma: 31
+Re: DRONE MODEL by HPO
+« Reply #74 on Nov 3, 2008, 8:08pm »
+Nov 3, 2008, 7:53pm
+,
+enlightenedseeker
+wrote:
+so can someone  run by us again what the purpose and goal would be
+for this excercise. I do not think that nice as HPOs model is, that we are talking about
+neutral parties, both are DRT centric, and we already have seen how exif data has been manipulated, and
+gracious as spf33 gesture is, that also is not an unbiased either, if the past record is any indicator.
+So again , we put ourselves in the waiting mode..
+.arent the results of what we see with the model sufficient?
+I would like therefore to know what the goal would be..other than keeping
+the buzz alive that makes it worthwhile waiting for or make this less a hoax. I just want to be on the same page..
+Thanx
+Verification, one way or the other
+Link to Post
+-
+Back to Top
+Logged
+If your not part of the solution, Your part of the precipitate.
+«
+Page 5 of
+8
+»
+Jump to page
+0 && (document.getElementById('pageNo2')).value
+Go
+Forum Jump
+--------------------
+» Home
+--------------------
+» General
+--------------------
+- The 'OMies' - 2008
+- General Discussion
+- General Board Rules Regarding Posting
+- CHAT  (OMF Members Only)
+- VERY Special Announcements!
+- New Members, Welcome to OM
+- Archive
+--- UFO Flap of 'Fifty-Two / Beyond ALL doubt
+--- "Lunar Eclipse UFO" - Jeromy Staggs
+--- O'Hare UFO sighting
+- Polls
+--------------------
+» UFO Related Topics
+--------------------
+- UFO Reports
+- UK 'UFO Wave' 2008
+- Image Analysis
+- UFO News and Articles
+- Texas UFO sightings 2008
+- California Drone Images / CARET Documents.
+- Extraordinary UFO Cases
+--------------------
+» Disclosure Related Topics
+--------------------
+- United Nations Secret UFO Meeting
+- Exopolitics
+- Disclosure Initiative - 2010
+- "Show Time" - Disclosure, The 'Core Story' and Implications
+- Dan Smith's Board
+- SERPO
+--- SERPO INFORMATION - ARCHIVE
+- Seinu Disclosure
+---
+- Project Camelot
+- Ancient Mysteries, ET and the World's Religions
+--------------------
+» Topics Of Special Interest
+--------------------
+- John Lear
+- ENCOUNTERS
+- Paranormal, Crop Circles and Crypto-zoology
+--- Crop Circles
+- Secret Societies, Conspiracies, PTB, and Influence
+- Cutting Edge Science
+- Recommended / Upcoming Media
+- Progressive Scepticism
+- PSI, Personal Development, NDE and Spirituality
+--- Near Death Experiences
+--------------------
+»
+--------------------
+--------------------
+» OM Casts
+--------------------
+- OM Cast Information & Announcements
+- OM-Cast archives
+- OM Casts Main Discussion
+--------------------
+» Forum Member Blogs
+--------------------
+- Forum Member Blogs
+OMF Books and DVD's - CLICK HERE
+View my Guestmap
+Free Guestmaps by Bravenet.com
+www.freedomain.co.nr
+Web
+lucianarchy.proboards21.com
+Click Here To Make This Board Ad-Free
+This Board Hosted For FREE By
+ProBoards
+Get Your Own
+Free Message Board
+!

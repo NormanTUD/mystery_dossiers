@@ -1,0 +1,600 @@
+Open Minds Forum - More EXIF anomalies
+UFO Alien Disclosure Serpo Seinu Disclosure The Open Minds Forum
+drone ufo, drone, saladfingers, CARET, Isaac X, droneufo, Chad, C2C drone
+UFO Drone - CGI Video
+Open Minds Forum
+« More EXIF anomalies »
+Welcome Guest.  Please
+Login
+or
+Register
+.
+Oct 18, 2007, 12:40pm
+[Home]
+[Help]
+[Search]
+[Calendar]
+[Login]
+[Register]
+Open Minds Forum
+::
+General
+::
+California Drone Images / CARET Documents.
+:: More EXIF anomalies
+Page 1
+2
+3
+4
+5
+6
+7
+8
+»
+Author
+Topic: More EXIF anomalies (Read 2,405 times)
+ottoth
+Forum Peer-Group Member
+member is offline
+Interfering with the drone business since 2007
+Joined: Jul 2007
+Gender: Male
+Posts: 193
+More EXIF anomalies
+« Thread Started on Aug 25, 2007, 12:06pm »
+We have already seen that the Capitola images contains interesting metadata
+besides Exif.
+It has been saved from Adobe Photoshop CS2, as the Extensible Metadata Platform data shows.
+<xap:CreatorTool>Adobe Photoshop CS2 Windows</xap:CreatorTool>
+But we already knew this.
+So I took a bunch of Minolta Dimage X pictures from Flickr and from Google and compared their Exif metadata.
+Of the 24 images I took, 4 had been resaved from Photoshop 7.0, 2 showed "Quicktime 7.0" in their Software: tag and one showed "ACD Systems Digital Imaging".
+The remaining had "V100-02" as their Software: tag.  This is the tag produced by the camera itself.  It matches the tag on the Capitola pictures.
+However, ALL the 24 images have the following Exif tags set:
+Resolution Unit
+Exposure Time
+FNumber
+Exposure Bias
+MaxApertureValue
+Focal Length
+User Comment
+Interoperability Index R98
+And none of the Capitola images have.
+You might say that the camera used for the Capitola images had an older firmware;  but the software version is V100-02 in all cases; also the
+Exif Version is 2.2 on the Capitolas, whereas it is 2.1 on the legitimate
+Exif files.  A firmware upgrade is unlikely to downgrade the Exif version number, isn't it?
+Now I know what you are thinking.  You are thinking that Photoshop f*cked
+around with the Exif data.  But note that some of the images I checked also have been saved from Photoshop (7.0) - and they didn't lose their FNumber.
+In fact, if Photoshop was losing the FNumber attribute, a lot of professional photographers would be mad.
+Furthermore, when you save images from Photoshop, the Software: tag gets updated.  Yet, the Capitola images show V100-02 as their tag.  Funny, isn't it?
+I checked this with Photoshop CS (don't have CS2 -- Salad, I'm sure you have! could you check this).
+So here's my guess.
+Saladfingers disagrees but I think the hoaxter used some kind of scale model;
+the pictues show the model in its real size, however the apparatus used for suspending it in the air (wires etc.) has been removed in Photoshop.
+The hoaxter then added some noise filters, etc. and saved his pictures.
+He carefully replaced the EXIF data with legitimate Exif data from a camera.
+However, he did not know about extensible metadata! (And so did I until now.)
+The FNumber got lost in this process for some reason...
+Link to Post
+-
+Back to Top
+Logged
+onthefence
+Medal of Initiative Award
+member is offline
+Joined: May 2007
+Gender: Male
+Posts: 563
+Re: More EXIF anomalies
+« Reply #1 on Aug 25, 2007, 12:45pm »
+Aug 25, 2007, 12:06pm
+,
+ottoth
+wrote:
+Now I know what you are thinking.  You are thinking that Photoshop f*cked around with the Exif data.
+A quick Google check for "losing EXIF data" revealed
+this
+response:
+Quote:
+codepoit
+07-18-2006, 05:31 PM
+It happens because when you "save for web" Adobe (be it Photoshop, or Elements or ImageReady) strip all extraneous data from the file to get the file size as small as possible. When posting to my site, I always do a "Save As..." instead of "Save for Web" for that very reason. When emailing pictures to family and friends, or when posting online to other sites that don't need the EXIF data, I use the Save for Web option to create tiny files.
+and here
+Quote:
+If you have PS, then save them using Image Ready and create an Action that sets IR to save the image with EXIF. This solution is not perfect, but it works okay.
+and here
+Quote:
+Robert_Lay
+26th of October 2005 (Wed), 09:49 AM
+I can tell you that in PSCS it will disappear when you copy an image to a new document and it will disappear when you do a Save for Web. Not sure about any other circumstances. There's another recent thread on this subject.
+Have you tried the various "save as" or export features available with PSCS*?
+Have you tried changing the file name when you saved the image that was retrieved from the camera?
+Link to Post
+-
+Back to Top
+Logged
+"Only the puny secrets need protecting. Big discoveries are protected by public incredulity." Marshall McLuhan
+ottoth
+Forum Peer-Group Member
+member is offline
+Interfering with the drone business since 2007
+Joined: Jul 2007
+Gender: Male
+Posts: 193
+Re: More EXIF anomalies
+« Reply #2 on Aug 25, 2007, 1:13pm »
+Quote:
+It happens because when you "save for web" Adobe (be it Photoshop, or Elements or ImageReady) strip all extraneous data from the file to get the file size as small as possible. When posting to my site, I always do a "Save As..." instead of "Save for Web" for that very reason. When emailing pictures to family and friends, or when posting online to other sites that don't need the EXIF data, I use the Save for Web option to create tiny files.
+So this confirms that Photoshop either  strips all fields because you asked him to, or none.
+Quote:
+Have you tried the various "save as" or export features available with PSCS*?
+I tried save for the web, and all Exif is stripped.
+Quote:
+Have you tried changing the file name when you saved the image that was retrieved from the camera?
+Yes I saved under a different name.
+I leave it to others to try the other combinations, since I am not familiar with
+Photoshop, the one I have acess to is CS on a G4 Mac and not CS2 under Windows as in the pictures, and it's not my computer so it's not very convenient for me.
+Anyway, here is the set of Minolta Dimage X images I got from Flickr.
+http://farm1.static.flickr.com/10/16578979_47cdcf2383_o_d.jpg
+http://farm1.static.flickr.com/54/119772299_c5f2570724_o_d.jpg
+http://farm1.static.flickr.com/10/16580316_f6206fd837_o_d.jpg
+http://farm2.static.flickr.com/1262/1083796712_e13f63a0f7_o_d.jpg
+http://farm2.static.flickr.com/1123/1199407719_8690a32ae8_o_d.jpg
+http://farm2.static.flickr.com/1058/1221947989_2b870e063e_o_d.jpg
+http://farm2.static.flickr.com/1280/1218763809_8c52ae9b8b_o_d.jpg
+http://farm2.static.flickr.com/1018/1214644673_8f3b7d5b50_b_d.jpg
+http://farm2.static.flickr.com/1219/1222504381_949a9d9214_o_d.jpg
+http://farm2.static.flickr.com/1089/1226982764_d66deac44e_o_d.jpg
+http://farm2.static.flickr.com/1424/1219261334_5c8753c99d_o_d.jpg
+http://farm2.static.flickr.com/1296/1216579531_5f9afe7da5_o_d.jpg
+http://farm2.static.flickr.com/1204/1213973553_8f26b8404d_b_d.jpg
+http://farm2.static.flickr.com/1119/1224263258_cc14f1a630_o_d.jpg
+http://farm2.static.flickr.com/1046/1219299338_32a65e4362_o_d.jpg
+http://farm2.static.flickr.com/1434/1219297746_10f2810bf1_o_d.jpg
+http://farm2.static.flickr.com/1055/1218417559_01bf4c2608_o_d.jpg
+http://farm1.static.flickr.com/170/458655811_3a62c30cde_o_d.jpg
+http://farm1.static.flickr.com/12/18835877_19a440761f_o_d.jpg
+http://farm1.static.flickr.com/191/496169966_4a47b3cde5_o_d.jpg
+http://farm1.static.flickr.com/1/132344061_b3a2efd8b7_b_d.jpg
+http://farm1.static.flickr.com/96/254302744_6cac851e8f_o_d.jpg
+http://farm2.static.flickr.com/1342/1184477394_369fe390d4_o_d.jpg
+Link to Post
+-
+Back to Top
+Logged
+jtp
+Full Member
+member is offline
+Joined: Jul 2007
+Posts: 40
+Re: More EXIF anomalies
+« Reply #3 on Aug 25, 2007, 1:15pm »
+I'm not sure if this helps but the JPEG quantization table in the Capitola images matches the one produced with Photoshop's "Save As..." using quality setting 10.
+http://www.impulseadventure.com/photo/jpeg-quantization-lookup.html?src1=21
+Link to Post
+-
+Back to Top
+Logged
+ottoth
+Forum Peer-Group Member
+member is offline
+Interfering with the drone business since 2007
+Joined: Jul 2007
+Gender: Male
+Posts: 193
+Re: More EXIF anomalies
+« Reply #4 on Aug 25, 2007, 1:18pm »
+Aug 25, 2007, 1:15pm
+,
+jtp
+wrote:
+I'm not sure if this helps but the JPEG quantization table in the Capitola images matches the one produced with Photoshop's "Save As..." using quality setting 10.
+http://www.impulseadventure.com/photo/jpeg-quantization-lookup.html?src1=21
+Sure it helps!  OK we already knew it was saved from Photoshop but now we know with what option and what setting.  Thanks!  (I was just in the process of matching the quantization tables by hand, that saved me some work.)
+Link to Post
+-
+Back to Top
+Logged
+ottoth
+Forum Peer-Group Member
+member is offline
+Interfering with the drone business since 2007
+Joined: Jul 2007
+Gender: Male
+Posts: 193
+Re: More EXIF anomalies
+« Reply #5 on Aug 25, 2007, 2:10pm »
+Here are the first lines of the luminance quantization tables from thescanned PACL documents.
+Notice that the documents were scanned in color.
+There is no exif data.
+The DQTs on the different pages do not always match.  Maybe the software used for saving these used adaptive DQT?
+pacl-lang-analysis-p119-fullsize.jpg
+#0 10 7 7 11 8 11 18 10
+pacl-lang-analysis-p120-fullsize.jpg
+pacl-lang-analysis-p121-fullsize.jpg
+pacl-lang-analysis-p122-fullsize.jpg
+pacl-lang-analysis-p123-fullsize.jpg
+#0 4 3 3 4 3 4 7 4
+pacl-q385-inventory-review-fullsize.jpg
+#0 19 15 15 23 17 23 37 22
+pacl-q486-photo-1-fullsize.jpg
+pacl-q486-photo-2-fullsize.jpg
+pacl-q486-photo-3-fullsize.jpg
+pacl-q486-photo-4-fullsize.jpg
+#0 1 1 1 1 1 1 2 1
+pacl-q486-report-cover-fullsize.jpg
+#0 6 4 4 7 5 7 11 6
+#0 6 4 4 7 5 7 11 6
+pacl-q486-report-p3-fullsize.jpg
+#0 18 14 14 22 16 22 35 21
+pacl-q486-report-p4-fullsize.jpg
+pacl-q486-report-p6-fullsize.jpg
+pacl-q486-report-p9-fullsize.jpg
+#0 12 8 8 13 9 13 21 12
+pacl-q486-report-p5-fullsize.jpg
+#0 8 6 6 9 6 9 14 8
+pacl-q486-report-p7-fullsize.jpg
+#0 16 11 11 17 12 17 27 16
+pacl-q486-report-p8-fullsize.jpg
+#0 18 14 14 22 16 22 35 21
+Link to Post
+-
+Back to Top
+Logged
+jtp
+Full Member
+member is offline
+Joined: Jul 2007
+Posts: 40
+Re: More EXIF anomalies
+« Reply #6 on Aug 25, 2007, 3:07pm »
+I compared the JPEG quantization tables with the ones produced by Photoshop (the full tables, not just the first lines):
+pacl-lang-analysis-p119-fullsize.jpg
+matches Photoshop Save As 07
+pacl-lang-analysis-p120-fullsize.jpg
+pacl-lang-analysis-p121-fullsize.jpg
+pacl-lang-analysis-p122-fullsize.jpg
+pacl-lang-analysis-p123-fullsize.jpg
+match Photoshop Save As 09
+pacl-q385-inventory-review-fullsize.jpg
+matches Photoshop Save for Web Quality 15
+seems also to have an EXIF marker without any data (?)
+pacl-q486-photo-1-fullsize.jpg
+pacl-q486-photo-2-fullsize.jpg
+pacl-q486-photo-3-fullsize.jpg
+pacl-q486-photo-4-fullsize.jpg
+match Photoshop Save As 11
+pacl-q486-report-cover-fullsize.jpg
+pacl-q486-report-p2-fullsize.jpg
+match Photoshop Save As 08
+pacl-q486-report-p3-fullsize.jpg
+pacl-q486-report-p8-fullsize.jpg
+match Photoshop Save As 03
+pacl-q486-report-p4-fullsize.jpg
+pacl-q486-report-p6-fullsize.jpg
+pacl-q486-report-p9-fullsize.jpg
+match Photoshop Save As 05
+pacl-q486-report-p5-fullsize.jpg
+matches Photoshop Save As 06
+pacl-q486-report-p7-fullsize.jpg
+matches Photoshop Save As 04
+EDIT: added pacl-q486-report-p2-fullsize.jpg in the list
+«
+Last Edit:
+Aug 25, 2007, 3:14pm by
+jtp
+»
+Link to Post
+-
+Back to Top
+Logged
+ottoth
+Forum Peer-Group Member
+member is offline
+Interfering with the drone business since 2007
+Joined: Jul 2007
+Gender: Male
+Posts: 193
+Re: More EXIF anomalies
+« Reply #7 on Aug 25, 2007, 3:20pm »
+Aug 25, 2007, 3:07pm
+,
+jtp
+wrote:
+I compared the JPEG quantization tables with the ones produced by Photoshop (the full tables, not just the first lines):
+Very strange, I see no logic in the different settings.
+Link to Post
+-
+Back to Top
+Logged
+ottoth
+Forum Peer-Group Member
+member is offline
+Interfering with the drone business since 2007
+Joined: Jul 2007
+Gender: Male
+Posts: 193
+Re: More EXIF anomalies
+« Reply #8 on Aug 25, 2007, 5:18pm »
+So here is a hard, undisputable fact.
+Those Capitola pictures were saved from Photoshop, and had their EXIF data
+tampered.  The resulting EXIF data looks like it comes from a Minolta Dimage X but in fact it has inconsistencies, such as missing fields or fields with wrong values.  Also the XMP data inserted by Photoshop was not touched.  These inconsistencies cannot be explained by innocuous error.
+Arguing that these modifications were done for privacy concerns won't work.  If you were worried about privacy, you would remove those data, not put fake ones in place.  If you were afraid, and sufficiently computer savy to tamper with Exif data, you would know that the Internet is under total and automated surveillance and rather send these pictures in a brown envelope and burn the
+camera, using gloves and the like all the time.
+The simpler explanation is that the hoaxter built a drone, took some pictures, composited them or erased wires, etc., added some fake motion blur (see JTP's findings) and noise effects, then saved the picture and messed with the EXIF.
+However he was not aware of XMP.
+He didn't know about JPEG quantization tables either.
+Because the tables also show that the picture was saved from Photoshop.  However Photoshop updates the Software: field.  But he did not update that field, removing the explanation that "it was re-saved from Photoshop prior to publishing".  It was saved, AND THEN TAMPERED WITH.
+Now some will say that the government tampered with Exif data to make the whole thing look fake...
+Well, when the pro-drone side makes those kinds of arguments, you know the hoax-side has won.
+For me, this is the final nail in the coffin of this hoax.  I have enough arrows pointing in the "hoax" direction, and I don't see any arrows pointing in the other (save for the effort involved.)
+I sure would like to know exactly who pulled this and how.  I'm curious to know if they used CG, scale models, Photoshop or a combination.
+However I hope they get some kind of punishment for wasting everyone's time for too long.  It would have been acceptable if this was a legitimate experiment and if they came clean after a few weeks or a month.
+Link to Post
+-
+Back to Top
+Logged
+elevenaugust
+Goldstar Contributer Award
+member is offline
+Total eclips
+Joined: May 2007
+Gender: Male
+Posts: 277
+Location: France
+Re: More EXIF anomalies
+« Reply #9 on Aug 25, 2007, 6:22pm »
+Quote:
+The hoaxter then added some noise filters, etc. and saved his pictures.
+He carefully replaced the EXIF data with legitimate Exif data from a camera.
+However, he did not know about extensible metadata! (And so did I until now.)
+The FNumber got lost in this process for some reason...
+It would be interesting to know, if he didn't know anything about extensible metadata, why the FNumber got lost in his process....
+I'm sure you can explain this interesting point.
+I can't believe that someone who can create an artificial motion blur, doesn't know about the extensible Metadata.
+A real amateur.....
+«
+Last Edit:
+Aug 25, 2007, 6:23pm by
+elevenaugust
+»
+Link to Post
+-
+Back to Top
+Logged
+ottoth
+Forum Peer-Group Member
+member is offline
+Interfering with the drone business since 2007
+Joined: Jul 2007
+Gender: Male
+Posts: 193
+Re: More EXIF anomalies
+« Reply #10 on Aug 25, 2007, 6:42pm »
+Aug 25, 2007, 6:22pm
+,
+elevenaugust
+wrote:
+Quote:
+The hoaxter then added some noise filters, etc. and saved his pictures.
+He carefully replaced the EXIF data with legitimate Exif data from a camera.
+However, he did not know about extensible metadata! (And so did I until now.)
+The FNumber got lost in this process for some reason...
+It would be interesting to know, if he didn't know anything about extensible metadata, why the FNumber got lost in his process....
+I'm sure you can explain this interesting point.
+I can't believe that someone who can create an artificial motion blur, doesn't know about the extensible Metadata.
+A real amateur.....
+The FNumber is not in the extensible metadata.  It is in the EXIF.
+EXIF has been around for some time and is in widespread use.
+XMP is entirely different; it is much more recent and promoted mostly by Adobe.  In fact, I did not know about XMP, but I knew about Exif.  And I am a computer engineer with a Ph.D. having worked on machine vision.  Hence it is not unlikely that a technically savvy hoaxter wouldn't know about XMP.
+A JPEG file is made of various chunks.  A tool for manipulating metadata will usually not touch a chunk it doesn't know about. Hence standard tools for manipulating Exif data won't modify, or even be aware of XMP data.
+In fact if he was really good he would have looked in the files using a hex editor and seen the Adobe metadata, but apparently he didn't.  Maybe he just looked at the first few kilobytes were the Exif data is...  or he was confident is in his tools or knowledge.
+Anyway, it is a FACT that the Exif data has been tampered with.  That the tampering is not perfect is no evidence against it.  And I mean tampered as in "replaced the Software: field with V100-02 in place of Photoshop CS".
+If that is not a smoking gun, I don't know what is.
+«
+Last Edit:
+Aug 25, 2007, 6:42pm by
+ottoth
+»
+Link to Post
+-
+Back to Top
+Logged
+onthefence
+Medal of Initiative Award
+member is offline
+Joined: May 2007
+Gender: Male
+Posts: 563
+Re: More EXIF anomalies
+« Reply #11 on Aug 25, 2007, 7:57pm »
+Aug 25, 2007, 1:13pm
+,
+ottoth
+wrote:
+Anyway, here is the set of Minolta Dimage X images I got from Flickr.
+http://farm1.static.flickr.com/10/16578979_47cdcf2383_o_d.jpg
+http://farm1.static.flickr.com/54/119772299_c5f2570724_o_d.jpg
+http://farm1.static.flickr.com/10/16580316_f6206fd837_o_d.jpg
+http://farm2.static.flickr.com/1262/1083796712_e13f63a0f7_o_d.jpg
+http://farm2.static.flickr.com/1123/1199407719_8690a32ae8_o_d.jpg
+http://farm2.static.flickr.com/1058/1221947989_2b870e063e_o_d.jpg
+http://farm2.static.flickr.com/1280/1218763809_8c52ae9b8b_o_d.jpg
+http://farm2.static.flickr.com/1018/1214644673_8f3b7d5b50_b_d.jpg
+http://farm2.static.flickr.com/1219/1222504381_949a9d9214_o_d.jpg
+http://farm2.static.flickr.com/1089/1226982764_d66deac44e_o_d.jpg
+http://farm2.static.flickr.com/1424/1219261334_5c8753c99d_o_d.jpg
+http://farm2.static.flickr.com/1296/1216579531_5f9afe7da5_o_d.jpg
+http://farm2.static.flickr.com/1204/1213973553_8f26b8404d_b_d.jpg
+http://farm2.static.flickr.com/1119/1224263258_cc14f1a630_o_d.jpg
+http://farm2.static.flickr.com/1046/1219299338_32a65e4362_o_d.jpg
+http://farm2.static.flickr.com/1434/1219297746_10f2810bf1_o_d.jpg
+http://farm2.static.flickr.com/1055/1218417559_01bf4c2608_o_d.jpg
+http://farm1.static.flickr.com/170/458655811_3a62c30cde_o_d.jpg
+http://farm1.static.flickr.com/12/18835877_19a440761f_o_d.jpg
+http://farm1.static.flickr.com/191/496169966_4a47b3cde5_o_d.jpg
+http://farm1.static.flickr.com/1/132344061_b3a2efd8b7_b_d.jpg
+http://farm1.static.flickr.com/96/254302744_6cac851e8f_o_d.jpg
+http://farm2.static.flickr.com/1342/1184477394_369fe390d4_o_d.jpg
+Until you can thoroughly explain when so many of the photos from the above links have EXIF differences, it is absolutely pointless to draw firm conclusions about why the Raj/Capitola images have EXIF differences.
+I picked a few from your list and they are also missing and adding various EXIF parameters -- hence point of EXIF tampering not proven.
+Link to Post
+-
+Back to Top
+Logged
+"Only the puny secrets need protecting. Big discoveries are protected by public incredulity." Marshall McLuhan
+jtp
+Full Member
+member is offline
+Joined: Jul 2007
+Posts: 40
+Re: More EXIF anomalies
+« Reply #12 on Aug 25, 2007, 8:04pm »
+I'm afraid that I have arrived pretty much at the same conclusion as Ottoth; there's plenty of misdirection involved with both Capitola and Big Basin images.
+Here's a summary of my own findings:
+1) The Capitola images are not taken with a Minolta DiMAGE X camera...
+2) ...therefore the EXIF data is false.
+3) The "Focal length", "F-Number" and "Exposure Time" fields are deliberately missing from the fake EXIF data; neither Photoshop nor flickr would remove this data by accident.
+4) The motion blur in Raj's PICT0013 and PICT0017 as well as in Stephen's bigbasin2.jpg is indeed artificial and computer-generated...
+5) ...therefore the image noise is also computer-generated.
+6) The Capitola images and the Big Basin images originate very likely from the same source; the same flaws with the motion blur are present in both.
+However, there still remain a number of open questions:
+a) If the hoax was carried out with a scale model, why the choice of not using a real Minolta DiMAGE X camera?
+b) The hoaxer is obviously extremely skilled, but why does he show no effort to mimic a Minolta DiMAGE X camera other than matching the image resolution and adding some fake EXIF data; for example, no vignetting is added although that would have been very easy to do in Photoshop.
+c) If the hoax was carried out with CGI, how can anyone explain the very slight motion blur in Raj's PICT0018, which is either genuine or generated using a more sophisticated process than the ones in PICT0013 and PICT0017?
+d) How did the hoaxer manage to succeed so well with Chad's photographs? There's absolutely nothing that points to a hoax in those images. On the contrary, the overexposure of the sky affects the outline of the drone in a very natural-looking way and the tiny amount of motion blur present in most of the images has no traces of image processing.
+One (perhaps slightly far-fetched) scenario that should be considered is that the Capitola and Big Basin images were leaked by an insider under the disguise of an accidental sightning. If this was the case then it might have been necessary to distort the data a little in order to avoid getting caught; this would neatly explain why there's a (rather crude) layer of hoax on top of a genuine-looking data.
+Link to Post
+-
+Back to Top
+Logged
+Nemo492
+Forum Peer-Group Member
+member is offline
+Joined: Feb 2006
+Gender: Male
+Posts: 415
+Location: Paris, France
+Re: More EXIF anomalies
+« Reply #13 on Aug 25, 2007, 8:07pm »
+Aug 25, 2007, 5:18pm
+,
+ottoth
+wrote:
+So here is a hard, undisputable fact.
+Those Capitola pictures were saved from Photoshop, and had their EXIF data tampered.  The resulting EXIF data looks like it comes from a Minolta Dimage X but in fact it has inconsistencies, such as missing fields or fields with wrong values.
+Undisputable ?
+Quote jtp on August 2nd, from : Drone Photo Analysis
+� Reply #153 on Aug 2, 2007, 6:36pm �:
+"Raj's photographs are not taken with a Minolta DiMAGE X camera."
+It's a common practice for flickr to resize the pics :
+"If you want to preserve EXIF-GPS and IPTC metadata in your photos when uploading to Flickr, do not use the auto-resize feature in Flickr Uploadr."
+http://scilib.typepad.com/science_library_pad/2006/11/flickr_uploadr_.html
+Link to Post
+-
+Back to Top
+Logged
+http://ovnis-usa.com
+ottoth
+Forum Peer-Group Member
+member is offline
+Interfering with the drone business since 2007
+Joined: Jul 2007
+Gender: Male
+Posts: 193
+Re: More EXIF anomalies
+« Reply #14 on Aug 25, 2007, 8:42pm »
+Aug 25, 2007, 8:07pm
+,
+Nemo492
+wrote:
+Aug 25, 2007, 5:18pm
+,
+ottoth
+wrote:
+So here is a hard, undisputable fact.
+Those Capitola pictures were saved from Photoshop, and had their EXIF data tampered.  The resulting EXIF data looks like it comes from a Minolta Dimage X but in fact it has inconsistencies, such as missing fields or fields with wrong values.
+Undisputable ?
+Undisputable.
+Quote:
+Quote jtp on August 2nd, from : Drone Photo Analysis
+� Reply #153 on Aug 2, 2007, 6:36pm �:
+"Raj's photographs are not taken with a Minolta DiMAGE X camera."
+It's a common practice for flickr to resize the pics :
+"If you want to preserve EXIF-GPS and IPTC metadata in your photos when uploading to Flickr, do not use the auto-resize feature in Flickr Uploadr."
+http://scilib.typepad.com/science_library_pad/2006/11/flickr_uploadr_.html
+I have downloaded 20 Minolta DiMAGE X pictures from Flickr.  I took care to download the highest resolution available (original size).  The URLS are in one of my previous posts.  They ALL have Exif data and the fields I talk about.
+Flickr may remove Exif tags, but it certainly won't selectively remove tags such as FNumber and Focal length nor alter Software: tags, nor insert XMP metadata, nor change JPEG quantization tables.
+Link to Post
+-
+Back to Top
+Logged
+Page 1
+2
+3
+4
+5
+6
+7
+8
+»
+Forum Jump
+--------------------
+» Home
+--------------------
+» General
+--------------------
+- "Lunar Eclipse UFO" By: Jeromy Staggs
+- California Drone Images / CARET Documents.
+- The Core Story
+- "Show Time"? - Disclosure, Dan Smith
+- Dan Smith's Board
+- UFO/ Alien / Exobiology
+- O'Hare UFO sighting
+- SERPO
+--- SERPO INFORMATION - ARCHIVE
+- Seinu Disclosure
+- Project Camelot
+- Exopolitics
+- The Bonesian Universe
+- John Lear
+- Disclosure, ET, Spiritualism & Religion
+- UFO Flap of 'Fifty-Two / Beyond ALL doubt
+- PSI
+- Paranormal Discussion
+- ENCOUNTERS
+- Progressive Scepticism
+- Recommended watching / listening
+- Polls
+- General Forum discussion
+- General Board Rules Regarding Posting
+--------------------
+» Forum Member Blogs
+--------------------
+- Forum Member Blogs
+--------------------
+» OM Casts
+--------------------
+- OM Cast Information & Announcements
+- OM-Cast archives
+- OM Casts Main Discussion
+--------------------
+» Hosted Video of the moment
+--------------------
+- Current hosted video - Screen 1
+- Current hosted video - Screen 2
+- Current hosted video - Screen 3
+- Current hosted video - Screen 4
+--------------------
+»
+--------------------
+View my Guestmap
+Free Guestmaps by Bravenet.com
+Web
+lucianarchy.proboards21.com
+Click Here To Make This Board Ad-Free
+This Board Hosted For FREE By
+ProBoards
+Get Your Own
+Free Message Board
+!

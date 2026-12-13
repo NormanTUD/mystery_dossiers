@@ -1,0 +1,638 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<html>
+<head>
+<title>Open Minds Forum - Ever seen a drone BUILDING?</title>
+<script type="text/javascript" src="http://partner.googleadservices.com/gampad/google_service.js"></script>
+<script type="text/javascript">
+  GS_googleAddAdSenseService("ca-pub-4696585109196199");
+  GS_googleEnableAllServices(); </script>
+<script type="text/javascript">
+  GA_googleAddSlot("ca-pub-4696585109196199", "728x90_ROS");
+  GA_googleAddSlot("ca-pub-4696585109196199", "336x280_ROS");
+  GA_googleAddSlot("ca-pub-4696585109196199", "336x280_2_ROS");
+</script>
+<script type="text/javascript"> GA_googleAddAdSensePageAttr("google_color_border", "000000");
+GA_googleAddAdSensePageAttr("google_color_bg", "444444");
+GA_googleAddAdSensePageAttr("google_color_link", "00FFFF");
+GA_googleAddAdSensePageAttr("google_color_url", "00FFFF");
+GA_googleAddAdSensePageAttr("google_color_text", "FFFFFF");
+GA_googleAddAdSensePageAttr("google_ui_features","rc:10");
+GA_googleAddAttr("A", "0");GA_googleAddAttr("C","13");
+GA_googleAddAdSensePageAttr("google_hints", "Ever seen a drone BUILDING");
+</script>
+<script type="text/javascript">
+GA_googleFetchAds();
+</script>
+<script language="JavaScript1.2" type="text/javascript">
+<!--
+if(self.location != top.location) top.location = self.location;
+if((navigator.appVersion.substring(0,1) == "5" && navigator.userAgent.indexOf('Gecko') != -1) ||navigator.userAgent.search(/Opera/) != -1)document.write('<META HTTP-EQUIV="pragma" CONTENT="no-cache">');
+function doConfirm(m,u){if(confirm(m)) location.href = u;}
+function popWindow(x){var xWin=window.open("index.cgi?action="+x,"popWindow","directories=0,location=0,menubar=0,resizable=1,scrollbars=1,status=1,toolbar=0,top=100,left=100,width=400,height=275");xWin.focus();}
+function disable(form){for(i=0;i<form.length;i++){if(form.elements[i].type == 'submit')form.elements[i].disabled=true;if(form.elements[i].type == 'reset')form.elements[i].disabled=true;if(form.elements[i].type == 'button')form.elements[i].disabled=true;}}
+var pb_bubble = 0;
+var pb_skinid = 1;
+var pb_username = 'Guest';
+var pb_displayname = 'Guest';
+var pb_adfloat = 1;
+var pb_admovement = "center";
+var pb_adx = 0;
+var pb_VersionNo = 4.5;
+var pb_this = '15';
+// -->
+</script>
+
+<script type="text/javascript">
+
+var removePageSpan = "";
+var pageSpan = document.getElementById('pagedropmenu');
+
+function loadPageSpan(obj,action,b,c) {
+	pageSpan = document.getElementById('pagedropmenu');
+	var curleft = curtop = 0;
+	if (obj.offsetParent) {
+		curleft = obj.offsetLeft;
+		curtop = obj.offsetTop;
+		while (obj = obj.offsetParent) {
+			curleft += obj.offsetLeft;
+			curtop += obj.offsetTop;
+		}
+	}
+
+	pUp = (c <= 3) ? 6 : c + 3;
+	pDown = (b == c) ? c - 4 : c - 2;
+
+	pageSpan.innerHTML = (c != 1) ? '[go to: <a href="/index.cgi?'+action+1+'" onmouseover="showPageSpan();" class="nav">1</a>'+ ((c <= 5) ? " " : " ... ") : '[ go to: ';
+
+	for (z=pDown;z<pUp;z++)
+		if (z != c && z > 1 && z < b)
+			pageSpan.innerHTML+='<a href="/index.cgi?'+action+z+'" onmouseover="showPageSpan();" class="nav">'+z+'</a> ';
+		else if (z == c)
+			pageSpan.innerHTML+='<b>'+z+'</b> ';
+
+	pageSpan.innerHTML += (c != b) ? ((c >= b-3) ? "" : "... ") + '<a href="/index.cgi?'+action+b+'" onmouseover="showPageSpan();" class="nav">'+b+'</a> ]' : ']';
+	pageSpan.style.cssText = "position: absolute; top: "+ (curtop+15) +"px; left: "+curleft+"px; display: ;";
+}
+
+function hidePageSpan (event,a) {
+	x = (navigator.appName=="Microsoft Internet Explorer") ? event.srcElement : event.target;
+
+	if (x.id == 'pagedropmenu' || a == 1)
+		removePageSpan = window.setTimeout('pageSpan.style.display="none";',1500);
+}
+
+function showPageSpan () {
+	pageSpan.style.display="";
+	window.clearTimeout(removePageSpan);
+}
+
+</script>
+
+<style type="text/css"><!--
+body          { font-family: Verdana,Arial;font-size:12px; margin: 0px; padding: 0px; }
+td            { font-family: Verdana,Arial; color: #FFFFFF; font-size:11px; }
+input         { font-family: Verdana,Arial; font-size: 9pt; color: #000000; }
+textarea      { font-family: Verdana,Arial; font-size: 9pt; color: #000000; }
+select        { font-family: Verdana,Arial; font-size: 7pt; color: #000000; }
+optgroup        { font-family: Verdana,Arial; font-size: 7pt; color: #000000; }
+A:link        { text-decoration: none; color: #00FFFF; }
+A:visited     { text-decoration: none; color: #FF3399; }
+A:hover       { text-decoration: underline overline; color: #00FFFF; }
+.nav          { font-size: 10px; text-decoration: none; color: #FFFFFF; }
+.nav:link     { font-size: 10px; text-decoration: none; color: #00FFFF; }
+.nav:visited  { font-size: 10px; text-decoration: none; color: #FF3399; }
+.nav:hover    { font-size: 10px; text-decoration: none; color: #00FFFF;  text-decoration: underline; }
+.windowbg     { background-color: #272A2F; font-size: 11px; color: #FFFFFF; }
+.windowbg2    { background-color: #444444; font-size: 11px; color: #FFFFFF; }
+.titlebg      { background-color: #669999; font-style: normal; font-weight: bold; font-size: 12px; color: #FFFFFF; background-image: url(http://s3.gradients.images.proboards.com/Gradients/66999966999930.gif);}
+.titletext A  { color: #FFFFFF;}
+.popuptitlebg { background-color: #FFB903; font-style: normal; font-weight: bold; font-size: 12px; color: #FFFFFF; }
+.catbg        { background-color: #669999; color: #FFFFFF; font-weight: bold; font-size: 13px; ; }
+.hr           { color: #FFFFFF; background-color: #FFFFFF;}
+.bordercolor  { background-color: #000000; }
+.quote        { font-size: 10px; color: #FFFFFF; background-color: #444444; }
+.code         { font-size: 10px; font-family: Courier New; color: #FFFFFF; background-color: #444444; }
+.menubg       { background-image: url(http://s3.gradients.images.proboards.com/Gradients/66999944444430.gif);}
+#pagedropmenu {border: 1px solid #000000; background-color: #444444; font-family: Verdana; font-size: 11px; padding: 5px; text-align: center;}
+.newstitlebg      { background-color: #669999; font-style: normal; font-weight: bold; font-size: 12px; color: #FFFFFF; background-image: url(http://s3.gradients.images.proboards.com/Gradients/66999966999930.gif);}
+ --></style>
+</head>
+<body text="FFFFFF" bgcolor="000000" link="00FFFF" vlink="FF3399" alink="0099FF">
+
+<script type="text/javascript">
+// Get Forum Time for 'Time limit on deleting/modifying posts' code
+var realTime = document.getElementsByTagName('font')[2].innerHTML.split(':');
+var administrator;
+if(document.getElementsByTagName('td')[5].innerHTML.match(/ion=admin/))
+{
+var administrator = 'yes';
+}
+</script>
+
+
+<center>
+<a href="http://www.openmindsforum.com"><img id="omfheaderimg" name="omfheaderimg" width="960" height="190" border="0" alt="Open Minds Forum"></a>
+</center>
+<script language="javascript" type="text/javascript"><!--
+var getal = Math.round(Math.random()*4);
+switch (getal) {
+	case 1:
+		var myimg = "http://openmindsforum.com/images/OM_header_01.jpg";
+		break;
+	case 2:
+		var myimg = "http://openmindsforum.com/images/OM_header_02.jpg";
+		break;
+	case 3:
+		var myimg = "http://openmindsforum.com/images/OMF_03.jpg";
+		break;
+	case 4:
+		var myimg = "http://openmindsforum.com/images/OMF_04.jpg";
+		break;
+	default:
+		var myimg = "http://openmindsforum.com/images/OMF_03.jpg";
+}
+document.omfheaderimg.src= myimg;
+-->
+</script>
+<head>
+
+<meta name="verify-v1" content="XL3kgXi0xAsS+HO9BiqBn7XHAQIiofSHjUoIpwg8fhk=" />
+
+
+
+<title>UFO Alien Disclosure Serpo Seinu Disclosure The Open Minds Forum</title>
+
+
+</head>
+
+
+
+<body>
+
+<meta name="description" content=" UFO, alien, ufo forum, ufos, texas ufo's, drone, ufo disussion-forum, Serpo, Seinu, ufo Disclosure, UFO alien, disclosure, caret, ufo caret,  alien, aliens, ET, ETs, ET's, flying-saucers, exobiology, exchange, program, exchange-programme, disc, flying-disc, project camelot, bill ryan, ATS, above top secret, paranormal, UFO-disclosure, ufodisclosure, ufo disclosure, reality uncovered, sceptic, skeptic,">
+<meta name="keywords" content="ufo, ufos, ufo's, ,ufoalien, drone, CARET, UFO caret, ufoaliens,alien, aliens,disclosure, aliendisclosure, ufodisclosure,dansmith,ATS, above top secret, reality uncovered, ramproject,UFO,o'hare,o'hareufo, ufo disclosure, ohare,exobiology, exchange-program, , dan, smith, dansmith, flying saucers, project camelot,gordonnovel,ET,serpo,seinu,disclosure,forum,openminds,extraterrestrial,paranormal,skeptic,sceptic">
+
+</body>
+
+</html>
+
+
+
+
+<center>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<br />
+<table width="92%" cellspacing="1" cellpadding="0" border="0" align="center" bgcolor="000000" class="bordercolor">
+<tr>
+<td width="100%">
+<table border="0" width="100%" cellpadding="0" cellspacing="0">
+<tr>
+<td height="50" align="center" class="welcomebg" bgcolor="000000"><font size="+1">Open Minds Forum</font><br />
+<font size="-1">&#171; Ever seen a drone BUILDING? &#187;</font></td>
+<td class="welcomebg" bgcolor="000000">
+<p><font size="2">
+Welcome Guest.  Please <a href="/index.cgi?action=login">Login</a> or <a href="/index.cgi?action=register">Register</a>.<br/>Jan 6, 2009, 8:59am
+</font><br /></p>
+</td>
+</tr>
+</table>
+</td>
+</tr><tr>
+<td align="center">
+<table width="100%" cellspacing="0" cellpadding="0" align="center">
+<tr>
+<td width="100%" align="center">
+<table border="0" width="100%" cellpadding="3" cellspacing="0" align="center">
+<tr>
+<td class="menubg" valign="middle" bgcolor="272A2F" align="center"><font size="1">
+<a href="/index.cgi"><img src="http://s4.images.proboards.com/menu/home.gif" alt="[Home]" border="0"/></a>&nbsp;<a href="http://help.proboards.com/"><img src="http://s4.images.proboards.com/menu/help.gif" alt="[Help]" border="0"/></a>&nbsp;<a href="/index.cgi?action=search"><img src="http://s4.images.proboards.com/menu/search.gif" alt="[Search]" border="0"/></a>&nbsp;<a href="/index.cgi?action=login"><img src="http://s4.images.proboards.com/menu/login.gif" alt="[Login]" border="0"/></a>&nbsp;<a href="/index.cgi?action=register"><img src="http://s4.images.proboards.com/menu/register.gif" alt="[Register]" border="0"/></a>
+</font></td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+<br />
+
+
+	<center>
+	<script type="text/javascript">
+	GA_googleFillSlot("728x90_ROS");
+	</script>
+	</center><br />
+	
+<br />
+<span id="pagedropmenu" class="nav" style="display: none;" onmouseout="hidePageSpan(event,0);" onmouseover="window.clearTimeout(removePageSpan);"></span>
+drone ufo, drone, saladfingers, CARET, Isaac X, droneufo, Chad, C2C drone
+<center><embed style="width:400px; height:326px;" id="VideoPlayback" type="application/x-shockwave-flash" src="http://video.google.com/googleplayer.swf?docId=-1012673546768303233&hl=en" flashvars=""> </embed>
+
+<br><center><a href="http://tkdavisinvestigations.com/_california_drone_investigation"><b>TK Davis Investigations</b></a><br></center></br>
+
+
+<table width="92%" cellspacing="0" cellpadding="0" align="center">
+  <tr>
+    <td valign="top" width="100%">
+      <br />
+<a href="/index.cgi" class="nav">Open Minds Forum</a> :: <a href="/index.cgi#uforelatedtopics" class="nav">UFO Related Topics</a> :: <a href="/index.cgi?board=cali1" class="nav">California Drone Images / CARET Documents.</a> :: Ever seen a drone BUILDING?<br/><table border="0" width="100%" cellspacing="0" cellpadding="0" bgcolor="000000" class="bordercolor"><tr><td><table cellpadding="4" cellspacing="1" border="0" width="100%"><tr><td colspan="2" width="100%" class="titlebg" bgcolor="669999"><table cellpadding="0" cellspacing="0" border="0" width="100%"><tr><td width="50%"><font size="1" class="titletext" color="FFFFFF"><span onmouseover="loadPageSpan(this,'board=cali1&action=display&thread=4340&page=',2,1);" onmouseout="hidePageSpan(event,1);" style="cursor: pointer;" class="pagejump">Page 1 of <a href="/index.cgi?board=cali1&action=display&thread=4340&page=2">2</a></span> <a href="/index.cgi?board=cali1&action=display&thread=4340&page=2"><b>&#187;</b></a> Jump to page&nbsp;&nbsp;<input type="text" size="2" value="1" style="font-size:10px;" name="pageNo1" id="pageNo1" /> <a href="#" onClick="javascript: if ((document.getElementById('pageNo1')).value != '' && (document.getElementById('pageNo1')).value > 0 && (document.getElementById('pageNo1')).value <= 2) {window.location='/index.cgi?board=cali1&action=display&thread=4340&page='+(document.getElementById('pageNo1')).value;} else alert('Invalid page number');" /><b>Go</b></a></font> &nbsp; &nbsp;<a href="javascript:popWindow('searchpopup&board=cali1&thread=4340');"><img src="http://s4.images.proboards.com/search2.gif" alt="[Search This Thread]" border="0"/></a></td><td width="50%" align="right"><a href="/index.cgi?board=cali1&action=sendtopic&thread=4340"><img src="http://s4.images.proboards.com/buttons/sendtopic.gif" alt="[Send Topic To Friend]" border="0"/></a> <a href="/index.cgi?board=cali1&action=print&thread=4340"><img src="http://s4.images.proboards.com/buttons/print.gif" alt="[Print]" border="0"/></a> </td></tr></table></td></tr><tr><td valign="middle" align="left" width="20%" bgcolor="669999" class="catbg"><font size="-1" class="cattext" color="FFFFFF"><img src="http://s4.images.proboards.com/thread.gif" alt=" " border="0"/> <b>Author</b></font></td><td valign="middle" align="left" bgcolor="669999" class="catbg" width="80%"><font size="-1" class="cattext" color="FFFFFF">Topic: Ever seen a drone BUILDING? (Read 497 times)</font></td></tr><a name="new"></a><tr><td valign="top" align="left" width="20%" bgcolor="272A2F" class="windowbg"><a name="139443"></a>
+<a name="1225396890"></a><b><a href="/index.cgi?action=viewprofile&amp;user=45letters" class="group0">45letters</a></b><br/>Member of Renown<br/><img src="http://s4.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/starblue.gif" alt="*" border="0"/><br/>member is offline<br/><br/><center><img src="http://i21.photobucket.com/albums/b261/fxriot/45l.jpg" alt="[avatar]" border="0" width="100" height="100"/><br/><br/><br/></center><br/>Joined: Sept 2007<br/>Gender: Male <img src="http://s4.images.proboards.com/male.gif" alt=" " border="0"/><br/>Posts: 484<br/>Location: Pacific NW<br/>Karma: 16</td><td valign="top" align="left" bgcolor="272A2F" class="windowbg" width="80%" height="100%"><table width="100%" height="100%" border="0" cellpadding="2" cellspacing="2"	><tr><td align="left" valign="middle" width="5%"><img src="http://s4.images.proboards.com/xx.gif" alt=" " border="0"/></td><td align="left" valign="middle" width="55%"><font size="2"><b>Ever seen a drone BUILDING?</b></font><br/><font size="1">&#171; Thread Started on Oct 30, 2008, 8:01pm &#187;</font></td><td align="right" valign="bottom" height="20" width="40%"><font size="-1"></font></td></tr><tr><td colspan="3" valign="top"><hr width="100%" size="1" class="hr"><font size="2">
+<!-- google_ad_section_start -->
+This is from the movie Chronos (1985). It is a time-lapse film, much like Koyanasquatsi, Naqoqatsi, and Powaqqatsi. <br/><br/>Ironically, in my attempt to find the exact location, I came up short. Here is a list of the site locations for the film:<br/><br/><a href="http://www.imdb.com/title/tt0088919/locations" target="_blank">http://www.imdb.com/title/tt0088919/locations</a><br/><br/>I checked every one of them. No luck. Maybe someone else might be able to find this. <br/><br/><img src="http://i21.photobucket.com/albums/b261/fxriot/chronos-03.jpg" alt="[image] " border="0"/><br/><br/><img src="http://i21.photobucket.com/albums/b261/fxriot/chronos-01.jpg" alt="[image] " border="0"/><br/><br/><img src="http://i21.photobucket.com/albums/b261/fxriot/chronos-02.jpg" alt="[image] " border="0"/><br/><br/><img src="http://i21.photobucket.com/albums/b261/fxriot/chronos-04.jpg" alt="[image] " border="0"/><br/><br/><img src="http://i21.photobucket.com/albums/b261/fxriot/chronos-05.jpg" alt="[image] " border="0"/><br/><br/><img src="http://i21.photobucket.com/albums/b261/fxriot/chronos-06.jpg" alt="[image] " border="0"/><br/><br/>Keep in mind this is a *real* structure. I have looked at it closely and have not been able to find its exact purpose. It appears some piping is shaped in a ring and connected to the base/ground in some manner. There are small rivets around the bottom of the ring, much like the drone. Also metal brackets are bevelled at an angle, which seems to have a purpose beyond simply supporting the ring. The structure itself looks as if it could be poured concrete, but honestly to me it reminds me of 20-ton stone blocks the Egyptians used to use in their constructions. <br/><br/>While this may not seem so relevant to the drone case, I find it is. <br/><br/>a) Why is this structure sitting on a tarmack strip on some military base?<br/>b) Is this structure new, old or captured technology?<br/>c) Why is this so similar to the drone in shape, design and color?<br/>d) Could this be the source of the hoax? (Chronos is  also from the mid-80's era Isaac references)<br/>e) Where exactly *is* this structure?<br/>f) Why are the front inner blocks bevelled inward? The only purpose I have found for such a bevel is for magnetics. Is it possible this structure *could* levitate? Is electro-magnetic levitation much simpler and basic than we think it is?<br/>g) What is the purpose for the inner plates, magnetic deflection?<br/>h) Why are two &quot;cables&quot; connected to the support brackets? This implies it is electrically charged.<br/><br/>Seriously, this structure stumps me. I have a feeling it is not art/sculpture. I might be speculating here to what this is, someone clue me in... <br/><br/>45L<br/>
+<!-- google_ad_section_end -->
+</font></td></tr><tr><td valign="bottom" align="left" bgcolor="272A2F" class="windowbg" colspan="3"><table width="100%" border="0"><tr><td align="left"><font size="1"></font></td><td align="right"><font size="1"><a href="/index.cgi?board=cali1&action=display&thread=4340&page=1#139443">Link to Post</a> - <a href="#">Back to Top</a>&nbsp;&nbsp;</font><font size="1"><img src="http://s4.images.proboards.com/ip.gif" alt="IP: " border="0"/> Logged</font></td></tr></table><font size="1"><hr width="100%" size="1" class="hr">Patents Pending.</font></td></tr></table></td></tr><tr><td valign="top" align="left" width="20%" bgcolor="444444" class="windowbg2"><a name="139444"></a>
+<a name="1225397005"></a><b><a href="/index.cgi?action=viewprofile&amp;user=45letters" class="group0">45letters</a></b><br/>Member of Renown<br/><img src="http://s4.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/starblue.gif" alt="*" border="0"/><br/>member is offline<br/><br/><center><img src="http://i21.photobucket.com/albums/b261/fxriot/45l.jpg" alt="[avatar]" border="0" width="100" height="100"/><br/><br/><br/></center><br/>Joined: Sept 2007<br/>Gender: Male <img src="http://s4.images.proboards.com/male.gif" alt=" " border="0"/><br/>Posts: 484<br/>Location: Pacific NW<br/>Karma: 16</td><td valign="top" align="left" bgcolor="444444" class="windowbg2" width="80%" height="100%"><table width="100%" height="100%" border="0" cellpadding="2" cellspacing="2"	><tr><td align="left" valign="middle" width="5%"><img src="http://s4.images.proboards.com/xx.gif" alt=" " border="0"/></td><td align="left" valign="middle" width="55%"><font size="2"><b>Re: Ever seen a drone BUILDING?</b></font><br/><font size="1">&#171; Reply #1 on Oct 30, 2008, 8:03pm &#187;</font></td><td align="right" valign="bottom" height="20" width="40%"><font size="-1"></font></td></tr><tr><td colspan="3" valign="top"><hr width="100%" size="1" class="hr"><font size="2">
+<!-- google_ad_section_start -->
+Oh one last thing. If you look closely at the last picture you can see what appears to be metal shards affixed to the inner plates... this seems very abnormal to me. As if they are magnetically stuck there. 
+<!-- google_ad_section_end -->
+</font></td></tr><tr><td valign="bottom" align="left" bgcolor="444444" class="windowbg2" colspan="3"><table width="100%" border="0"><tr><td align="left"><font size="1"></font></td><td align="right"><font size="1"><a href="/index.cgi?board=cali1&action=display&thread=4340&page=1#139444">Link to Post</a> - <a href="#">Back to Top</a>&nbsp;&nbsp;</font><font size="1"><img src="http://s4.images.proboards.com/ip.gif" alt="IP: " border="0"/> Logged</font></td></tr></table><font size="1"><hr width="100%" size="1" class="hr">Patents Pending.</font></td></tr></table></td></tr><tr><td valign="top" align="left" width="20%" bgcolor="272A2F" class="windowbg"><a name="139462"></a>
+<a name="1225408044"></a><b><a href="/index.cgi?action=viewprofile&amp;user=tomi01uk" class="group0">tomi01uk</a></b><br/>Founding Contributor<br/><img src="http://s4.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/starblue.gif" alt="*" border="0"/><br/>member is offline<br/><br/><center><img src="http://i24.tinypic.com/2lvjxx0.gif" alt="[avatar]" border="0" width="100" height="100"/><br/><br/><br/></center><br/>Joined: May 2007<br/>Posts: 1,697<br/>Karma: 72</td><td valign="top" align="left" bgcolor="272A2F" class="windowbg" width="80%" height="100%"><table width="100%" height="100%" border="0" cellpadding="2" cellspacing="2"	><tr><td align="left" valign="middle" width="5%"><img src="http://s4.images.proboards.com/xx.gif" alt=" " border="0"/></td><td align="left" valign="middle" width="55%"><font size="2"><b>Re: Ever seen a drone BUILDING?</b></font><br/><font size="1">&#171; Reply #2 on Oct 30, 2008, 11:07pm &#187;</font></td><td align="right" valign="bottom" height="20" width="40%"><font size="-1"></font></td></tr><tr><td colspan="3" valign="top"><hr width="100%" size="1" class="hr"><font size="2">
+<!-- google_ad_section_start -->
+I think this is the building..<br/><br/><a href="http://rogerbchaffeescholarship.com/launch_pad_34.htm" target="_blank">http://rogerbchaffeescholarship.com/launch_pad_34.htm</a>
+<!-- google_ad_section_end -->
+</font></td></tr><tr><td valign="bottom" align="left" bgcolor="272A2F" class="windowbg" colspan="3"><table width="100%" border="0"><tr><td align="left"><font size="1"></font></td><td align="right"><font size="1"><a href="/index.cgi?board=cali1&action=display&thread=4340&page=1#139462">Link to Post</a> - <a href="#">Back to Top</a>&nbsp;&nbsp;</font><font size="1"><img src="http://s4.images.proboards.com/ip.gif" alt="IP: " border="0"/> Logged</font></td></tr></table></td></tr></table></td></tr><tr><td valign="top" align="left" width="20%" bgcolor="444444" class="windowbg2"><a name="139463"></a>
+<a name="1225408283"></a><b><a href="/index.cgi?action=viewprofile&amp;user=1111" class="group0">1111</a></b><br/>Full Member<br/><img src="http://s4.images.proboards.com/stargreen.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/stargreen.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/stargreen.gif" alt="*" border="0"/><br/>member is offline<br/><br/><center><br/><br/><br/></center><br/>Joined: May 2008<br/>Gender: Male <img src="http://s4.images.proboards.com/male.gif" alt=" " border="0"/><br/>Posts: 76<br/>Karma: 34</td><td valign="top" align="left" bgcolor="444444" class="windowbg2" width="80%" height="100%"><table width="100%" height="100%" border="0" cellpadding="2" cellspacing="2"	><tr><td align="left" valign="middle" width="5%"><img src="http://s4.images.proboards.com/xx.gif" alt=" " border="0"/></td><td align="left" valign="middle" width="55%"><font size="2"><b>Re: Ever seen a drone BUILDING?</b></font><br/><font size="1">&#171; Reply #3 on Oct 30, 2008, 11:11pm &#187;</font></td><td align="right" valign="bottom" height="20" width="40%"><font size="-1"></font></td></tr><tr><td colspan="3" valign="top"><hr width="100%" size="1" class="hr"><font size="2">
+<!-- google_ad_section_start -->
+Drone Building???<br/><br/>OMG stop posting B.S.<br/><br/>THE DRONES ARE A HOAX! STOP LOOKING FOR STUPID CONNECTIONS!!!<br/><br/>What you are showing is Pad 34 on Cape Canaveral, the site of the Apollo 1 fire.<br/><br/>.. Stop showing NASA crap and trying to link it to the drones. It is a waste of time.<br/><br/>I knew what this was the second I saw it, get a clue buddy.<br/><br/>Drone Building... LOL! Don't you see how dumb that is? LOL!
+<!-- google_ad_section_end -->
+</font></td></tr><tr><td valign="bottom" align="left" bgcolor="444444" class="windowbg2" colspan="3"><table width="100%" border="0"><tr><td align="left"><font size="1">&#171; <i>Last Edit:</i> Oct 30, 2008, 11:14pm by <a href="/index.cgi?action=viewprofile&amp;user=1111" class="group0">1111</a> &#187;</font></td><td align="right"><font size="1"><a href="/index.cgi?board=cali1&action=display&thread=4340&page=1#139463">Link to Post</a> - <a href="#">Back to Top</a>&nbsp;&nbsp;</font><font size="1"><img src="http://s4.images.proboards.com/ip.gif" alt="IP: " border="0"/> Logged</font></td></tr></table><font size="1"><hr width="100%" size="1" class="hr">The hoaxers and the die-hards stick out like sore thumbs... lol</font></td></tr></table></td></tr><tr><td valign="top" align="left" width="20%" bgcolor="272A2F" class="windowbg"><a name="139468"></a>
+<a name="1225410869"></a><b><a href="/index.cgi?action=viewprofile&amp;user=spf33" class="group9">spf33</a></b><br/>Medal of Initiative Award<br/><img src="http://s4.images.proboards.com/star.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/star.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/star.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/star.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/star.gif" alt="*" border="0"/><br/>member is offline<br/><br/><center><img src="http://img168.imageshack.us/img168/4981/paclomfrv8.gif" alt="[avatar]" border="0" width="99" height="99"/><br/><br/><br/></center><br/>Joined: May 2007<br/>Gender: Male <img src="http://s4.images.proboards.com/male.gif" alt=" " border="0"/><br/>Posts: 752<br/>Karma: 63</td><td valign="top" align="left" bgcolor="272A2F" class="windowbg" width="80%" height="100%"><table width="100%" height="100%" border="0" cellpadding="2" cellspacing="2"	><tr><td align="left" valign="middle" width="5%"><img src="http://s4.images.proboards.com/xx.gif" alt=" " border="0"/></td><td align="left" valign="middle" width="55%"><font size="2"><b>Re: Ever seen a drone BUILDING?</b></font><br/><font size="1">&#171; Reply #4 on Oct 30, 2008, 11:54pm &#187;</font></td><td align="right" valign="bottom" height="20" width="40%"><font size="-1"></font></td></tr><tr><td colspan="3" valign="top"><hr width="100%" size="1" class="hr"><font size="2">
+<!-- google_ad_section_start -->
+<img src="http://img504.imageshack.us/img504/3576/clocksqe0.jpg" alt="[image] " border="0"/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>        <img src="http://s4.images.proboards.com/tongue.gif" alt=":P" border="0"/>
+<!-- google_ad_section_end -->
+</font></td></tr><tr><td valign="bottom" align="left" bgcolor="272A2F" class="windowbg" colspan="3"><table width="100%" border="0"><tr><td align="left"><font size="1"></font></td><td align="right"><font size="1"><a href="/index.cgi?board=cali1&action=display&thread=4340&page=1#139468">Link to Post</a> - <a href="#">Back to Top</a>&nbsp;&nbsp;</font><font size="1"><img src="http://s4.images.proboards.com/ip.gif" alt="IP: " border="0"/> Logged</font></td></tr></table></td></tr></table></td></tr><tr><td valign="top" align="left" width="20%" bgcolor="444444" class="windowbg2"><a name="139471"></a>
+<a name="1225411059"></a><b><a href="/index.cgi?action=viewprofile&amp;user=dragonfire" class="group4">Dragonfire</a></b><br/>Moderator<br/><img src="http://s4.images.proboards.com/star.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/star.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/star.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/star.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/star.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/star.gif" alt="*" border="0"/><br/>member is offline<br/><br/><center><img src="http://i109.photobucket.com/albums/n77/jjohnston1_2006/Dragonphyr005.jpg" alt="[avatar]" border="0" width="100" height="100"/><br/><br/>Keep your C10H12N2O flowing<br/><br/><br/></center><br/>Joined: Apr 2006<br/>Posts: 3,535<br/>Location: Closer than you think<br/>Karma: 31</td><td valign="top" align="left" bgcolor="444444" class="windowbg2" width="80%" height="100%"><table width="100%" height="100%" border="0" cellpadding="2" cellspacing="2"	><tr><td align="left" valign="middle" width="5%"><img src="http://s4.images.proboards.com/xx.gif" alt=" " border="0"/></td><td align="left" valign="middle" width="55%"><font size="2"><b>Re: Ever seen a drone BUILDING?</b></font><br/><font size="1">&#171; Reply #5 on Oct 30, 2008, 11:57pm &#187;</font></td><td align="right" valign="bottom" height="20" width="40%"><font size="-1"></font></td></tr><tr><td colspan="3" valign="top"><hr width="100%" size="1" class="hr"><font size="2">
+<!-- google_ad_section_start -->
+Seems the drones have lost their time  <img src="http://s4.images.proboards.com/wink.gif" alt=";)" border="0"/>
+<!-- google_ad_section_end -->
+</font></td></tr><tr><td valign="bottom" align="left" bgcolor="444444" class="windowbg2" colspan="3"><table width="100%" border="0"><tr><td align="left"><font size="1"></font></td><td align="right"><font size="1"><a href="/index.cgi?board=cali1&action=display&thread=4340&page=1#139471">Link to Post</a> - <a href="#">Back to Top</a>&nbsp;&nbsp;</font><font size="1"><img src="http://s4.images.proboards.com/ip.gif" alt="IP: " border="0"/> Logged</font></td></tr></table><font size="1"><hr width="100%" size="1" class="hr">If your not part of the solution, Your part of the precipitate.</font></td></tr></table></td></tr><tr><td valign="top" align="left" width="20%" bgcolor="272A2F" class="windowbg"><a name="139487"></a>
+<a name="1225416681"></a><b><a href="/index.cgi?action=viewprofile&amp;user=enlightenedseeker" class="group0">enlightenedseeker</a></b><br/>Founding Contributor<br/><img src="http://s4.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/starblue.gif" alt="*" border="0"/><br/>member is offline<br/><br/><center><img src="http://i215.photobucket.com/albums/cc191/sys_config/thumbnail46.jpg" alt="[avatar]" border="0" width="100" height="100"/><br/><br/>Free At Last<br/><br/><br/></center><br/>Joined: Feb 2008<br/>Posts: 1,069<br/>Karma: 67</td><td valign="top" align="left" bgcolor="272A2F" class="windowbg" width="80%" height="100%"><table width="100%" height="100%" border="0" cellpadding="2" cellspacing="2"	><tr><td align="left" valign="middle" width="5%"><img src="http://s4.images.proboards.com/xx.gif" alt=" " border="0"/></td><td align="left" valign="middle" width="55%"><font size="2"><b>Re: Ever seen a drone BUILDING?</b></font><br/><font size="1">&#171; Reply #6 on Oct 31, 2008, 1:31am &#187;</font></td><td align="right" valign="bottom" height="20" width="40%"><font size="-1"></font></td></tr><tr><td colspan="3" valign="top"><hr width="100%" size="1" class="hr"><font size="2">
+<!-- google_ad_section_start -->
+hahahaha I love it..Thats the clocks I mentioned spf33..That is so kewl.. I was waiting for the aliens to pop out in liesure suits on OCT 14..highly disappointed.<br/><br/>Alienware is supposed to do some announcement on 11-03 according to my newsletter..the new evolution ..of what..who cares..It means the laptop you bought yesterday will depreciate several hundred in a few days..great job.<br/>I'm buying an Mtech or Sager.<br/><br/><br/>Good ID 11 11 !!! Thanx for cluing 45 in and unstumping him cause he really sounded stumped..Take no prisoners! What the heck..they linked earthqaukes,  cropcircles, fires, omens , Brazilian chupacabras, Uruguayan Annanki clouds, Reeds/Rutters wristband, philadelphia experiment, hitchcocks birds,  chads headaches and PM cramps..<br/>nazi experiments, ANYTHING..but it won't fly cause the lies weighed it down.<br/>45, you are a RIOT, I am going to call you the trickster you rascal you, why did you do that?. You're not bucking to replace Lev are you? Thats a very hard act to follow.<br/> <img src="http://s4.images.proboards.com/cheesy.gif" alt=":D" border="0"/><br/>
+<!-- google_ad_section_end -->
+</font></td></tr><tr><td valign="bottom" align="left" bgcolor="272A2F" class="windowbg" colspan="3"><table width="100%" border="0"><tr><td align="left"><font size="1">&#171; <i>Last Edit:</i> Oct 31, 2008, 1:54am by <a href="/index.cgi?action=viewprofile&amp;user=enlightenedseeker" class="group0">enlightenedseeker</a> &#187;</font></td><td align="right"><font size="1"><a href="/index.cgi?board=cali1&action=display&thread=4340&page=1#139487">Link to Post</a> - <a href="#">Back to Top</a>&nbsp;&nbsp;</font><font size="1"><img src="http://s4.images.proboards.com/ip.gif" alt="IP: " border="0"/> Logged</font></td></tr></table><font size="1"><hr width="100%" size="1" class="hr"><a href="http://www.Dronehoax.com" target="_blank">www.Dronehoax.com</a> Best Recap of Facts and Inconvenient Truths On the Drones. No application Necessary<br/><img src="http://i137.photobucket.com/albums/q213/DrDil/DroneHoax_com/700px_dh_logo.jpg" alt="[image] " border="0"/></font></td></tr></table></td></tr><tr><td valign="top" align="left" width="20%" bgcolor="444444" class="windowbg2"><a name="139502"></a>
+<a name="1225419456"></a><b><a href="/index.cgi?action=viewprofile&amp;user=45letters" class="group0">45letters</a></b><br/>Member of Renown<br/><img src="http://s4.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/starblue.gif" alt="*" border="0"/><br/>member is offline<br/><br/><center><img src="http://i21.photobucket.com/albums/b261/fxriot/45l.jpg" alt="[avatar]" border="0" width="100" height="100"/><br/><br/><br/></center><br/>Joined: Sept 2007<br/>Gender: Male <img src="http://s4.images.proboards.com/male.gif" alt=" " border="0"/><br/>Posts: 484<br/>Location: Pacific NW<br/>Karma: 16</td><td valign="top" align="left" bgcolor="444444" class="windowbg2" width="80%" height="100%"><table width="100%" height="100%" border="0" cellpadding="2" cellspacing="2"	><tr><td align="left" valign="middle" width="5%"><img src="http://s4.images.proboards.com/xx.gif" alt=" " border="0"/></td><td align="left" valign="middle" width="55%"><font size="2"><b>Re: Ever seen a drone BUILDING?</b></font><br/><font size="1">&#171; Reply #7 on Oct 31, 2008, 2:17am &#187;</font></td><td align="right" valign="bottom" height="20" width="40%"><font size="-1"></font></td></tr><tr><td colspan="3" valign="top"><hr width="100%" size="1" class="hr"><font size="2">
+<!-- google_ad_section_start -->
+thanks for clueing me in.. I would have appreciated less attitude though. I had a hunch it was a launch pad of some sort, although could not find it exactly. <br/><br/>Me the next Lev? ha - that would be nice. I noticed less people took me seriously even though I have shown more about this case than most - even if I have been wrong. *that* I can admit to, which Lev never will. <br/><br/>But as far as this post of mine here - it was meant to show similarity, which no one has shown to date... not meant to connect NASA to drones - I didn't even know this was a NASA structure until now. <br/><br/>After all, how many buildings do you know of that have circular holes on the top and prongs that face inward?<br/><br/>I think Kris mentioned before at this point it doesn't matter if you think its hoax or not at this point. The drone case has been a hobby of mine since the start - not to &quot;prove&quot; it is true or false persay, but to come up with new and unique ideas about the *possible* technology it could contain. To date the only thing like it is JL Naudin's lifter experiments - and the drones would simply be an upscaled version of this. <br/><br/>I have a feeling people will be quick to disregard pursuing this angle now the drones are shown to be a hoax. <br/><br/>The drones for the most part I have seen as a dead topic. So what harm is there if I find more similarities? It gives us more data to compare to for future hoaxes.  <br/><br/>Feel free to flame me - but if you check back in the threads you might find the numerous sci-fi's I had referenced. Would you have known about these unless I had posted it?<br/><br/>Hell - if it wasn't for my &quot;authentic&quot; stamp prior, I doubt there would have been the effort there was to discredit my &quot;authentic&quot; stamp. <br/><br/>besides:<br/><img src="http://i21.photobucket.com/albums/b261/fxriot/whatever-you-think-think-the-opposi.png" alt="[image] " border="0"/>
+<!-- google_ad_section_end -->
+</font></td></tr><tr><td valign="bottom" align="left" bgcolor="444444" class="windowbg2" colspan="3"><table width="100%" border="0"><tr><td align="left"><font size="1"></font></td><td align="right"><font size="1"><a href="/index.cgi?board=cali1&action=display&thread=4340&page=1#139502">Link to Post</a> - <a href="#">Back to Top</a>&nbsp;&nbsp;</font><font size="1"><img src="http://s4.images.proboards.com/ip.gif" alt="IP: " border="0"/> Logged</font></td></tr></table><font size="1"><hr width="100%" size="1" class="hr">Patents Pending.</font></td></tr></table></td></tr><tr><td valign="top" align="left" width="20%" bgcolor="272A2F" class="windowbg"><a name="139515"></a>
+<a name="1225422617"></a><b><a href="/index.cgi?action=viewprofile&amp;user=bigfntuna" class="group0">bigfntuna</a></b><br/>Long term Peer-Group Member<br/><img src="http://s4.images.proboards.com/starred.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/starred.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/starred.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/starred.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/starred.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/starred.gif" alt="*" border="0"/><br/>member is offline<br/><br/><center><img src="http://www.theredzone.org/images/avatars/cowboys/cowboys2.gif" alt="[avatar]" border="0" width="100" height="100"/><br/><br/><br/></center><br/>Joined: Aug 2007<br/>Gender: Male <img src="http://s4.images.proboards.com/male.gif" alt=" " border="0"/><br/>Posts: 331<br/>Location: U.S. and A.<br/>Karma: 27</td><td valign="top" align="left" bgcolor="272A2F" class="windowbg" width="80%" height="100%"><table width="100%" height="100%" border="0" cellpadding="2" cellspacing="2"	><tr><td align="left" valign="middle" width="5%"><img src="http://s4.images.proboards.com/xx.gif" alt=" " border="0"/></td><td align="left" valign="middle" width="55%"><font size="2"><b>Re: Ever seen a drone BUILDING?</b></font><br/><font size="1">&#171; Reply #8 on Oct 31, 2008, 3:10am &#187;</font></td><td align="right" valign="bottom" height="20" width="40%"><font size="-1"></font></td></tr><tr><td colspan="3" valign="top"><hr width="100%" size="1" class="hr"><font size="2">
+<!-- google_ad_section_start -->
+<br/><b><a href="/index.cgi?action=gotopost&board=cali1&thread=4340&post=139463">Oct 30, 2008, 11:11pm</a>, <a href="/index.cgi?action=viewprofile&amp;user=1111" class="group0">1111</a> wrote:</b><table bgcolor="000000" class="bordercolor" cellspacing="1" width="90%"><tr><td width="100%"><table cellpadding="2" cellspacing="0" class="quote" width="100%"><tr><td width="100%"><font face="Arial,Helvetica" class="quote" size="1">Drone Building???<br/><br/>OMG stop posting B.S.<br/><br/>THE DRONES ARE A HOAX! STOP LOOKING FOR STUPID CONNECTIONS!!!<br/><br/>What you are showing is Pad 34 on Cape Canaveral, the site of the Apollo 1 fire.<br/><br/>.. Stop showing NASA crap and trying to link it to the drones. It is a waste of time.<br/><br/>I knew what this was the second I saw it, get a clue buddy.<br/><br/>Drone Building... LOL! Don't you see how dumb that is? LOL!</font></td></tr></table></td></tr></table><br/><br/>Wow!  Great attitude pal!
+<!-- google_ad_section_end -->
+</font></td></tr><tr><td valign="bottom" align="left" bgcolor="272A2F" class="windowbg" colspan="3"><table width="100%" border="0"><tr><td align="left"><font size="1"></font></td><td align="right"><font size="1"><a href="/index.cgi?board=cali1&action=display&thread=4340&page=1#139515">Link to Post</a> - <a href="#">Back to Top</a>&nbsp;&nbsp;</font><font size="1"><img src="http://s4.images.proboards.com/ip.gif" alt="IP: " border="0"/> Logged</font></td></tr></table></td></tr></table></td></tr><tr><td valign="top" align="left" width="20%" bgcolor="444444" class="windowbg2"><a name="139522"></a>
+<a name="1225425228"></a><b><a href="/index.cgi?action=viewprofile&amp;user=majicbar" class="group0">majicbar</a></b><br/>Long term Peer-Group Member<br/><img src="http://s4.images.proboards.com/starred.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/starred.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/starred.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/starred.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/starred.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/starred.gif" alt="*" border="0"/><br/>member is offline<br/><br/><center><br/><br/><br/></center><br/>Joined: Jul 2007<br/>Gender: Male <img src="http://s4.images.proboards.com/male.gif" alt=" " border="0"/><br/>Posts: 368<br/>Location: MINNESOTA, USA<br/>Karma: 3</td><td valign="top" align="left" bgcolor="444444" class="windowbg2" width="80%" height="100%"><table width="100%" height="100%" border="0" cellpadding="2" cellspacing="2"	><tr><td align="left" valign="middle" width="5%"><img src="http://s4.images.proboards.com/xx.gif" alt=" " border="0"/></td><td align="left" valign="middle" width="55%"><font size="2"><b>Re: Ever seen a drone BUILDING?</b></font><br/><font size="1">&#171; Reply #9 on Oct 31, 2008, 3:53am &#187;</font></td><td align="right" valign="bottom" height="20" width="40%"><font size="-1"></font></td></tr><tr><td colspan="3" valign="top"><hr width="100%" size="1" class="hr"><font size="2">
+<!-- google_ad_section_start -->
+We don't need sarcasm here. This is indeed pad 34 at the Kennedy Space Center in Florida. Notice the two flame deflectors in the background of the first picture. This was considered just enough of a memorial to its existence and it would take way too much C-4 to demolish so it was left as they say &quot;abandoned in place&quot;.<br/><br/>Google: &quot;kennedy space center+pad 34&quot;<br/> <br/><a href="http://zimmer.csufresno.edu/~fringwal/ksc.html" target="_blank">http://zimmer.csufresno.edu/~fringwal/ksc.html</a><br/><a href="http://zimmer.csufresno.edu/~fringwal/pad34.jpg" target="_blank">http://zimmer.csufresno.edu/~fringwal/pad34.jpg</a><br/><a href="http://www.theconquestofspace.com/capecanaveral/34abandons.jpg" target="_blank">http://www.theconquestofspace.com/capecanaveral/34abandons.jpg</a><br/><a href="http://en.wikipedia.org/wiki/Cape_Canaveral_Air_Force_Station_Launch_Complex_34" target="_blank">http://en.wikipedia.org/wiki/Cape_Canaveral_Air_Force_Station_Launch_Complex_34</a><br/><a href="http://www.strangeusa.com/ViewLocation.aspx?locationid=2163" target="_blank">http://www.strangeusa.com/ViewLocation.aspx?locationid=2163</a><br/><a href="http://www.collectspace.com/news/news-012707a.html" target="_blank">http://www.collectspace.com/news/news-012707a.html</a><br/>
+<!-- google_ad_section_end -->
+</font></td></tr><tr><td valign="bottom" align="left" bgcolor="444444" class="windowbg2" colspan="3"><table width="100%" border="0"><tr><td align="left"><font size="1">&#171; <i>Last Edit:</i> Oct 31, 2008, 8:42am by <a href="/index.cgi?action=viewprofile&amp;user=majicbar" class="group0">majicbar</a> &#187;</font></td><td align="right"><font size="1"><a href="/index.cgi?board=cali1&action=display&thread=4340&page=1#139522">Link to Post</a> - <a href="#">Back to Top</a>&nbsp;&nbsp;</font><font size="1"><img src="http://s4.images.proboards.com/ip.gif" alt="IP: " border="0"/> Logged</font></td></tr></table></td></tr></table></td></tr><tr><td valign="top" align="left" width="20%" bgcolor="272A2F" class="windowbg"><a name="139552"></a>
+<a name="1225457237"></a><b><a href="/index.cgi?action=viewprofile&amp;user=enlightenedseeker" class="group0">enlightenedseeker</a></b><br/>Founding Contributor<br/><img src="http://s4.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/starblue.gif" alt="*" border="0"/><br/>member is offline<br/><br/><center><img src="http://i215.photobucket.com/albums/cc191/sys_config/thumbnail46.jpg" alt="[avatar]" border="0" width="100" height="100"/><br/><br/>Free At Last<br/><br/><br/></center><br/>Joined: Feb 2008<br/>Posts: 1,069<br/>Karma: 67</td><td valign="top" align="left" bgcolor="272A2F" class="windowbg" width="80%" height="100%"><table width="100%" height="100%" border="0" cellpadding="2" cellspacing="2"	><tr><td align="left" valign="middle" width="5%"><img src="http://s4.images.proboards.com/xx.gif" alt=" " border="0"/></td><td align="left" valign="middle" width="55%"><font size="2"><b>Re: Ever seen a drone BUILDING?</b></font><br/><font size="1">&#171; Reply #10 on Oct 31, 2008, 12:47pm &#187;</font></td><td align="right" valign="bottom" height="20" width="40%"><font size="-1"></font></td></tr><tr><td colspan="3" valign="top"><hr width="100%" size="1" class="hr"><font size="2">
+<!-- google_ad_section_start -->
+NP 45 I always enjoy your take!  <img src="http://s4.images.proboards.com/cheesy.gif" alt=":D" border="0"/> And NP taking the possibilities to other possibilities..Its part of enjoying a good story.<br/>No different than the gleam in childrens eyes when they hear of unicorns and fairies, it is a joy to see that and I would never take that from them. It was a good story..and I have enjoyed your twists on it as well.<br/>  <img src="http://s4.images.proboards.com/smiley.gif" alt=":)" border="0"/>
+<!-- google_ad_section_end -->
+</font></td></tr><tr><td valign="bottom" align="left" bgcolor="272A2F" class="windowbg" colspan="3"><table width="100%" border="0"><tr><td align="left"><font size="1">&#171; <i>Last Edit:</i> Oct 31, 2008, 12:54pm by <a href="/index.cgi?action=viewprofile&amp;user=enlightenedseeker" class="group0">enlightenedseeker</a> &#187;</font></td><td align="right"><font size="1"><a href="/index.cgi?board=cali1&action=display&thread=4340&page=1#139552">Link to Post</a> - <a href="#">Back to Top</a>&nbsp;&nbsp;</font><font size="1"><img src="http://s4.images.proboards.com/ip.gif" alt="IP: " border="0"/> Logged</font></td></tr></table><font size="1"><hr width="100%" size="1" class="hr"><a href="http://www.Dronehoax.com" target="_blank">www.Dronehoax.com</a> Best Recap of Facts and Inconvenient Truths On the Drones. No application Necessary<br/><img src="http://i137.photobucket.com/albums/q213/DrDil/DroneHoax_com/700px_dh_logo.jpg" alt="[image] " border="0"/></font></td></tr></table></td></tr><tr><td valign="top" align="left" width="20%" bgcolor="444444" class="windowbg2"><a name="139651"></a>
+<a name="1225476311"></a><b><a href="/index.cgi?action=viewprofile&amp;user=bakosawa" class="group0">Marvin</a></b><br/>Founding Contributor<br/><img src="http://s4.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/starblue.gif" alt="*" border="0"/><br/>member is offline<br/><br/><center><img src="http://i240.photobucket.com/albums/ff290/instantmartians/Instantmartians1/MarvinHover.gif" alt="[avatar]" border="0" width="100" height="100"/><br/><br/>&quot;To find truth, open your heart.       To find fact, open your mind.&quot;<br/><br/><br/></center><br/>Joined: Oct 2007<br/>Gender: Male <img src="http://s4.images.proboards.com/male.gif" alt=" " border="0"/><br/>Posts: 984<br/>Location: Heart of America<br/>Karma: 103</td><td valign="top" align="left" bgcolor="444444" class="windowbg2" width="80%" height="100%"><table width="100%" height="100%" border="0" cellpadding="2" cellspacing="2"	><tr><td align="left" valign="middle" width="5%"><img src="http://s4.images.proboards.com/xx.gif" alt=" " border="0"/></td><td align="left" valign="middle" width="55%"><font size="2"><b>Re: Ever seen a drone BUILDING?</b></font><br/><font size="1">&#171; Reply #11 on Oct 31, 2008, 6:05pm &#187;</font></td><td align="right" valign="bottom" height="20" width="40%"><font size="-1"></font></td></tr><tr><td colspan="3" valign="top"><hr width="100%" size="1" class="hr"><font size="2">
+<!-- google_ad_section_start -->
+<br/><b><a href="/index.cgi?action=gotopost&board=cali1&thread=4340&post=139462">Oct 30, 2008, 11:07pm</a>, <a href="/index.cgi?action=viewprofile&amp;user=tomi01uk" class="group0">tomi01uk</a> wrote:</b><table bgcolor="000000" class="bordercolor" cellspacing="1" width="90%"><tr><td width="100%"><table cellpadding="2" cellspacing="0" class="quote" width="100%"><tr><td width="100%"><font face="Arial,Helvetica" class="quote" size="1">I think this is the building..<br/><br/><a href="http://rogerbchaffeescholarship.com/launch_pad_34.htm" target="_blank">http://rogerbchaffeescholarship.com/launch_pad_34.htm</a></font></td></tr></table></td></tr></table><br/><br/><br/>Some how I find myself late to the party... <br/><br/>TOMI! Great job on your research!  I recognized it as one of the old launch pads at the cape but you nailed it as being LC-34.<br/><br/>I exalt you!   <img src="http://s4.images.proboards.com/smiley.gif" alt=":)" border="0"/><br/><br/><br/>Hey 45L...<br/><br/>The inital photos were distorted with a wide angle lens.  If one has not seen one of these things, they would look kind of weird.<br/><br/>Sometimes people will post things from the past and ask... what is it?  Like this:<br/><br/><img src="http://img.photobucket.com/albums/v80/harnett65/Album%209/pic1411aa.jpg" alt="[image] " border="0"/><br/>Patented in 1860... it looks kind of like what it is....<br/><br/><br/><br/><br/>Answer<br/>l<br/>l<br/>l<br/>l<br/>l<br/>l<br/>V<br/><br/><br/><br/><br/><br/><br/>It is an Ox Bow Pin that keeps the ox bow attached to the yoke.<br/><img src="http://img.photobucket.com/albums/v80/harnett65/Album%209/pic1411c.jpg" alt="[image] " border="0"/><br/><br/><br/>
+<!-- google_ad_section_end -->
+</font></td></tr><tr><td valign="bottom" align="left" bgcolor="444444" class="windowbg2" colspan="3"><table width="100%" border="0"><tr><td align="left"><font size="1"></font></td><td align="right"><font size="1"><a href="/index.cgi?board=cali1&action=display&thread=4340&page=1#139651">Link to Post</a> - <a href="#">Back to Top</a>&nbsp;&nbsp;</font><font size="1"><img src="http://s4.images.proboards.com/ip.gif" alt="IP: " border="0"/> Logged</font></td></tr></table><font size="1"><hr width="100%" size="1" class="hr">Oh Goody! My Illudiom Pew36 Explosive Space Modulator!<br/><br/><img src="http://i240.photobucket.com/albums/ff290/instantmartians/Instantmartians1/SpaceModulator.gif" alt="[image] " border="0"/><br/><br/>&quot;You naughty earth specimens!&quot;</font></td></tr></table></td></tr><tr><td valign="top" align="left" width="20%" bgcolor="272A2F" class="windowbg"><a name="139692"></a>
+<a name="1225483216"></a><b><a href="/index.cgi?action=viewprofile&amp;user=enlightenedseeker" class="group0">enlightenedseeker</a></b><br/>Founding Contributor<br/><img src="http://s4.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/starblue.gif" alt="*" border="0"/><br/>member is offline<br/><br/><center><img src="http://i215.photobucket.com/albums/cc191/sys_config/thumbnail46.jpg" alt="[avatar]" border="0" width="100" height="100"/><br/><br/>Free At Last<br/><br/><br/></center><br/>Joined: Feb 2008<br/>Posts: 1,069<br/>Karma: 67</td><td valign="top" align="left" bgcolor="272A2F" class="windowbg" width="80%" height="100%"><table width="100%" height="100%" border="0" cellpadding="2" cellspacing="2"	><tr><td align="left" valign="middle" width="5%"><img src="http://s4.images.proboards.com/xx.gif" alt=" " border="0"/></td><td align="left" valign="middle" width="55%"><font size="2"><b>Re: Ever seen a drone BUILDING?</b></font><br/><font size="1">&#171; Reply #12 on Oct 31, 2008, 8:00pm &#187;</font></td><td align="right" valign="bottom" height="20" width="40%"><font size="-1"></font></td></tr><tr><td colspan="3" valign="top"><hr width="100%" size="1" class="hr"><font size="2">
+<!-- google_ad_section_start -->
+Testing testing
+<!-- google_ad_section_end -->
+</font></td></tr><tr><td valign="bottom" align="left" bgcolor="272A2F" class="windowbg" colspan="3"><table width="100%" border="0"><tr><td align="left"><font size="1">&#171; <i>Last Edit:</i> Oct 31, 2008, 8:03pm by <a href="/index.cgi?action=viewprofile&amp;user=enlightenedseeker" class="group0">enlightenedseeker</a> &#187;</font></td><td align="right"><font size="1"><a href="/index.cgi?board=cali1&action=display&thread=4340&page=1#139692">Link to Post</a> - <a href="#">Back to Top</a>&nbsp;&nbsp;</font><font size="1"><img src="http://s4.images.proboards.com/ip.gif" alt="IP: " border="0"/> Logged</font></td></tr></table><font size="1"><hr width="100%" size="1" class="hr"><a href="http://www.Dronehoax.com" target="_blank">www.Dronehoax.com</a> Best Recap of Facts and Inconvenient Truths On the Drones. No application Necessary<br/><img src="http://i137.photobucket.com/albums/q213/DrDil/DroneHoax_com/700px_dh_logo.jpg" alt="[image] " border="0"/></font></td></tr></table></td></tr><tr><td valign="top" align="left" width="20%" bgcolor="444444" class="windowbg2"><a name="139706"></a>
+<a name="1225486547"></a><b><a href="/index.cgi?action=viewprofile&amp;user=1111" class="group0">1111</a></b><br/>Full Member<br/><img src="http://s4.images.proboards.com/stargreen.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/stargreen.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/stargreen.gif" alt="*" border="0"/><br/>member is offline<br/><br/><center><br/><br/><br/></center><br/>Joined: May 2008<br/>Gender: Male <img src="http://s4.images.proboards.com/male.gif" alt=" " border="0"/><br/>Posts: 76<br/>Karma: 34</td><td valign="top" align="left" bgcolor="444444" class="windowbg2" width="80%" height="100%"><table width="100%" height="100%" border="0" cellpadding="2" cellspacing="2"	><tr><td align="left" valign="middle" width="5%"><img src="http://s4.images.proboards.com/xx.gif" alt=" " border="0"/></td><td align="left" valign="middle" width="55%"><font size="2"><b>Re: Ever seen a drone BUILDING?</b></font><br/><font size="1">&#171; Reply #13 on Oct 31, 2008, 8:55pm &#187;</font></td><td align="right" valign="bottom" height="20" width="40%"><font size="-1"></font></td></tr><tr><td colspan="3" valign="top"><hr width="100%" size="1" class="hr"><font size="2">
+<!-- google_ad_section_start -->
+<br/><b><a href="/index.cgi?action=gotopost&board=cali1&thread=4340&post=139515">Oct 31, 2008, 3:10am</a>, <a href="/index.cgi?action=viewprofile&amp;user=bigfntuna" class="group0">bigfntuna</a> wrote:</b><table bgcolor="000000" class="bordercolor" cellspacing="1" width="90%"><tr><td width="100%"><table cellpadding="2" cellspacing="0" class="quote" width="100%"><tr><td width="100%"><font face="Arial,Helvetica" class="quote" size="1"><br/><br/>Wow!  Great attitude pal!</font></td></tr></table></td></tr></table><br/><br/>Wow! Great attitude pal!! Stop acting. Stop being fake in hopes of being administrators pet.<br/><br/>I replied to this thread with attitude because SOMEONE needs to get the point across that is it completely pointless to go around starting threads about the drone when it has nothing to do with drones.<br/><br/>You have to be completely brainwashed with drones in order to see this NASA structure and think, wow its a drone building! LOL When you make a thread like this, that's when you know its time to step away from your computer and stop thinking about drones. You need a break.<br/><br/><b>At this point, it really makes me mad when people come and post what they think is related to the drones. It really seems like there is a select group of people (cough) that are trying to keep this drone HOAX alive by relating it to anything they possibly could. It is blatantly obvious that the group is looking for &quot;real&quot; objects to link to these fake drones, to give them a reality base. Which will never happen.</b><br/><br/>It is like trying to support or prove Santa Claus exists, by showing some pictures of real reindeer. I guess since reindeer exist, Santa must be real! LOL<br/><br/><br/>45L its threads like these the ruin creditability.  <img src="http://s4.images.proboards.com/lipsrsealed.gif" alt=":-X" border="0"/>
+<!-- google_ad_section_end -->
+</font></td></tr><tr><td valign="bottom" align="left" bgcolor="444444" class="windowbg2" colspan="3"><table width="100%" border="0"><tr><td align="left"><font size="1"></font></td><td align="right"><font size="1"><a href="/index.cgi?board=cali1&action=display&thread=4340&page=1#139706">Link to Post</a> - <a href="#">Back to Top</a>&nbsp;&nbsp;</font><font size="1"><img src="http://s4.images.proboards.com/ip.gif" alt="IP: " border="0"/> Logged</font></td></tr></table><font size="1"><hr width="100%" size="1" class="hr">The hoaxers and the die-hards stick out like sore thumbs... lol</font></td></tr></table></td></tr><tr><td valign="top" align="left" width="20%" bgcolor="272A2F" class="windowbg"><a name="139750"></a>
+<a name="1225501782"></a><b><a href="/index.cgi?action=viewprofile&amp;user=bigfntuna" class="group0">bigfntuna</a></b><br/>Long term Peer-Group Member<br/><img src="http://s4.images.proboards.com/starred.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/starred.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/starred.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/starred.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/starred.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/starred.gif" alt="*" border="0"/><br/>member is offline<br/><br/><center><img src="http://www.theredzone.org/images/avatars/cowboys/cowboys2.gif" alt="[avatar]" border="0" width="100" height="100"/><br/><br/><br/></center><br/>Joined: Aug 2007<br/>Gender: Male <img src="http://s4.images.proboards.com/male.gif" alt=" " border="0"/><br/>Posts: 331<br/>Location: U.S. and A.<br/>Karma: 27</td><td valign="top" align="left" bgcolor="272A2F" class="windowbg" width="80%" height="100%"><table width="100%" height="100%" border="0" cellpadding="2" cellspacing="2"	><tr><td align="left" valign="middle" width="5%"><img src="http://s4.images.proboards.com/xx.gif" alt=" " border="0"/></td><td align="left" valign="middle" width="55%"><font size="2"><b>Re: Ever seen a drone BUILDING?</b></font><br/><font size="1">&#171; Reply #14 on Nov 1, 2008, 1:09am &#187;</font></td><td align="right" valign="bottom" height="20" width="40%"><font size="-1"></font></td></tr><tr><td colspan="3" valign="top"><hr width="100%" size="1" class="hr"><font size="2">
+<!-- google_ad_section_start -->
+<br/><b><a href="/index.cgi?action=gotopost&board=cali1&thread=4340&post=139706">Oct 31, 2008, 8:55pm</a>, <a href="/index.cgi?action=viewprofile&amp;user=1111" class="group0">1111</a> wrote:</b><table bgcolor="000000" class="bordercolor" cellspacing="1" width="90%"><tr><td width="100%"><table cellpadding="2" cellspacing="0" class="quote" width="100%"><tr><td width="100%"><font face="Arial,Helvetica" class="quote" size="1">Wow! Great attitude pal!! Stop acting. Stop being fake in hopes of being administrators pet.<br/><br/>I replied to this thread with attitude because SOMEONE needs to get the point across that is it completely pointless to go around starting threads about the drone when it has nothing to do with drones.<br/><br/>You have to be completely brainwashed with drones in order to see this NASA structure and think, wow its a drone building! LOL When you make a thread like this, that's when you know its time to step away from your computer and stop thinking about drones. You need a break.<br/><br/><b>At this point, it really makes me mad when people come and post what they think is related to the drones. It really seems like there is a select group of people (cough) that are trying to keep this drone HOAX alive by relating it to anything they possibly could. It is blatantly obvious that the group is looking for &quot;real&quot; objects to link to these fake drones, to give them a reality base. Which will never happen.</b><br/><br/>It is like trying to support or prove Santa Claus exists, by showing some pictures of real reindeer. I guess since reindeer exist, Santa must be real! LOL<br/><br/><br/>45L its threads like these the ruin creditability.  <img src="http://s4.images.proboards.com/lipsrsealed.gif" alt=":-X" border="0"/></font></td></tr></table></td></tr></table><br/><br/>Never mind, you aren't worth wasting time on...<br/><br/>
+<!-- google_ad_section_end -->
+</font></td></tr><tr><td valign="bottom" align="left" bgcolor="272A2F" class="windowbg" colspan="3"><table width="100%" border="0"><tr><td align="left"><font size="1"></font></td><td align="right"><font size="1"><a href="/index.cgi?board=cali1&action=display&thread=4340&page=1#139750">Link to Post</a> - <a href="#">Back to Top</a>&nbsp;&nbsp;</font><font size="1"><img src="http://s4.images.proboards.com/ip.gif" alt="IP: " border="0"/> Logged</font></td></tr></table></td></tr></table></td></tr><tr><td colspan="2" width="100%" class="titlebg" bgcolor="669999"><table cellpadding="0" cellspacing="0" border="0" width="100%"><tr><td width="50%"><font size="1" class="titletext" color="FFFFFF"><span onmouseover="loadPageSpan(this,'board=cali1&action=display&thread=4340&page=',2,1);" onmouseout="hidePageSpan(event,1);" style="cursor: pointer;" class="pagejump">Page 1 of <a href="/index.cgi?board=cali1&action=display&thread=4340&page=2">2</a></span> <a href="/index.cgi?board=cali1&action=display&thread=4340&page=2"><b>&#187;</b></a> Jump to page&nbsp;&nbsp;<input type="text" size="2" value="1" style="font-size:10px;" name="pageNo2" id="pageNo2" /> <a href="#" onClick="javascript: if ((document.getElementById('pageNo2')).value != '' && (document.getElementById('pageNo2')).value > 0 && (document.getElementById('pageNo2')).value <= 2) {window.location='/index.cgi?board=cali1&action=display&thread=4340&page='+(document.getElementById('pageNo2')).value;} else alert('Invalid page number');" /><b>Go</b></a> </font> &nbsp; &nbsp;<a href="javascript:popWindow('searchpopup&board=cali1&thread=4340');"><img src="http://s4.images.proboards.com/search2.gif" alt="[Search This Thread]" border="0"/></a></td><td width="50%" align="right"><a href="/index.cgi?board=cali1&action=sendtopic&thread=4340"><img src="http://s4.images.proboards.com/buttons/sendtopic.gif" alt="[Send Topic To Friend]" border="0"/></a> <a href="/index.cgi?board=cali1&action=print&thread=4340"><img src="http://s4.images.proboards.com/buttons/print.gif" alt="[Print]" border="0"/></a> </td></tr></table></td></tr></table></td></tr></table>       <table width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td align="right"><select id="forumjump" onchange="if(this.options[this.selectedIndex].value) window.location=this.options[this.selectedIndex].value;"><option value="">Forum Jump</option><option value="">--------------------</option><option value="/index.cgi">&#187; Home</option><option value="">--------------------</option><option value="/index.cgi#general">&#187; General</option><option value="">--------------------</option><option value="/index.cgi?board=omies">- The 'OMies' - 2008</option><option value="/index.cgi?board=general">- General Discussion</option><option value="/index.cgi?board=rules">- General Board Rules Regarding Posting</option><option value="/index.cgi?board=chat">- CHAT  (OMF Members Only)</option><option value="/index.cgi?board=specann">- VERY Special Announcements!</option><option value="/index.cgi?board=newmembers">- New Members, Welcome to OM</option><option value="/index.cgi?board=vault">- Archive</option><option value="/index.cgi?board=flap52"> --- UFO Flap of 'Fifty-Two / Beyond ALL doubt</option><option value="/index.cgi?board=staggs"> --- "Lunar Eclipse UFO" - Jeromy Staggs</option><option value="/index.cgi?board=0hare"> --- O'Hare UFO sighting</option><option value="/index.cgi?board=polls">- Polls</option><option value="">--------------------</option><option value="/index.cgi#uforelatedtopics">&#187; UFO Related Topics</option><option value="">--------------------</option><option value="/index.cgi?board=uforeports">- UFO Reports</option><option value="/index.cgi?board=ukufo08">- UK 'UFO Wave' 2008</option><option value="/index.cgi?board=analysis">- Image Analysis</option><option value="/index.cgi?board=ufosandextraterrestrial">- UFO News and Articles</option><option value="/index.cgi?board=ufotexas">- Texas UFO sightings 2008</option><option value="/index.cgi?board=cali1">- California Drone Images / CARET Documents.</option><option value="/index.cgi?board=information">- Extraordinary UFO Cases</option><option value="">--------------------</option><option value="/index.cgi#disclosure">&#187; Disclosure Related Topics</option><option value="">--------------------</option><option value="/index.cgi?board=unitednations">- United Nations Secret UFO Meeting</option><option value="/index.cgi?board=futuretalk">- Exopolitics</option><option value="/index.cgi?board=initiative">- Disclosure Initiative - 2010</option><option value="/index.cgi?board=dansmith">- "Show Time" - Disclosure, The 'Core Story' and Implications</option><option value="/index.cgi?board=dansmithsom">- Dan Smith's Board</option><option value="/index.cgi?board=projectserpo">- SERPO</option><option value="/index.cgi?board=links"> --- SERPO INFORMATION - ARCHIVE</option><option value="/index.cgi?board=othernonserpodisclosures">- Seinu Disclosure </option><option value="/index.cgi?board=discussion"> --- </option><option value="/index.cgi?board=talk">- Project Camelot</option><option value="/index.cgi?board=philosophical">- Ancient Mysteries, ET and the World's Religions</option><option value="">--------------------</option><option value="/index.cgi#other">&#187; Topics Of Special Interest</option><option value="">--------------------</option><option value="/index.cgi?board=johnlear">- John Lear</option><option value="/index.cgi?board=research">- ENCOUNTERS</option><option value="/index.cgi?board=Paranormal">- Paranormal, Crop Circles and Crypto-zoology </option><option value="/index.cgi?board=crops"> --- Crop Circles</option><option value="/index.cgi?board=powers">- Secret Societies, Conspiracies, PTB, and Influence</option><option value="/index.cgi?board=bones">- Cutting Edge Science</option><option value="/index.cgi?board=clickonmedialinks">- Recommended / Upcoming Media</option><option value="/index.cgi?board=scepticism">- Progressive Scepticism</option><option value="/index.cgi?board=PSI">- PSI, Personal Development, NDE and Spirituality</option><option value="/index.cgi?board=ndi"> --- Near Death Experiences</option><option value="">--------------------</option><option value="/index.cgi#Psirelateddiscussion">&#187; </option><option value="">--------------------</option><option value="">--------------------</option><option value="/index.cgi#board">&#187; OM Casts</option><option value="">--------------------</option><option value="/index.cgi?board=info">- OM Cast Information & Announcements</option><option value="/index.cgi?board=omcast">- OM-Cast archives</option><option value="/index.cgi?board=feedback">- OM Casts Main Discussion</option><option value="">--------------------</option><option value="/index.cgi#bogs">&#187; Forum Member Blogs</option><option value="">--------------------</option><option value="/index.cgi?board=blogs">- Forum Member Blogs</option></select></td></tr></table>
+    </td>
+  </tr>
+</table>
+<br />
+
+<br/><script type="text/javascript">
+<!--
+/* remove smite link by california */
+var link=document.getElementsByTagName("a");
+if(location.href.match(/on=(displ|search2|viewpr|pmv|(user)?rece|cal\w+iew)/)){
+    for(i=0;i<link.length;i++){
+        if(link[i].href.match(/action=karma.+type=2$/)){
+            link[i].style.display="none";
+            var mp=link[i].parentNode;
+            mp.innerHTML=mp.innerHTML.replace(' | ','');
+        }
+    }
+}
+// -->
+</script> 
+
+
+<script type="text/javascript">
+<!--
+/*
+Time limit on deleting/modifying posts
+by Todge (Todge-@ntlworld.com)
+Global or board footer
+Copyright © 2005
+Please keep this header intact
+*/
+
+// How many minutes should modifying/deleting be allowed? (Up to 1440 minutes (24 hours))
+var modDelTime = 30;
+
+// Check for admin or Guest
+if(pb_username != 'Guest' && administrator != 'yes' )
+{
+
+// Set variables
+var postTime;
+var postHr;
+var postMin;
+
+var realHr = parseInt(realTime[0].split(' ')[realTime[0].split(' ').length-1]);
+var realMin = parseInt(realTime[1].split(/(p|a)/)[0]);
+
+// Get forum time and convert to minutes
+if(realTime[1].match('p') && realHr != 12)
+{
+realHr = realHr+12;
+}
+else if(realTime[1].match('a') && realHr == 12)
+{
+realHr = 0;
+}
+realHr = realHr+24;
+realTime = realHr*60+realMin;
+
+// Check mini profiles and get post times, convert to minutes
+var td=document.getElementsByTagName('td');
+for(t=0; t<td.length; t++)
+{
+if(td[t].className.match('windowbg') && td[t].width=='20%' && td[t].vAlign=='top' && td[t].align=='left' && td[t].innerHTML.match(pb_username))
+{
+postTime = td[t+3].innerHTML.split('«')[1].split('»')[0];
+
+if(postTime.match('day'))
+{
+postTime = postTime.split(':');
+postMin = parseInt(postTime[1].split(/(p|a)/)[0]);
+postHr = parseInt(postTime[0].split(' ')[postTime[0].split(' ').length-1]);
+if(postTime[1].match('p') && postHr != 12)
+{
+postHr = postHr+12;
+}
+else if(postTime[1].match('a') && postHr == 12)
+{
+postHr = 0;
+}
+if(postTime[0].match('Today'))
+{
+postHr = postHr+24;
+}
+postTime = postHr*60+postMin;
+
+// Remove modify and delete buttons if time has expired
+if(realTime-postTime > modDelTime)
+{
+td[t+4].innerHTML = '<a'+td[t+4].innerHTML.split(/<a/i)[1];
+}}
+else
+{
+td[t+4].innerHTML = '<a'+td[t+4].innerHTML.split(/<a/i)[1];
+}}}}
+
+// -->
+</script>
+
+
+<script type='text/javascript'>
+/* Hide 'delete' button from none staff members
+created by CrAzY_J
+do not redistribute this code without the creator's permission*/
+
+if( this.location.href.match(/display&/) )
+{
+   var StaffCheck = false;
+   var Admin = /Admin\sFunctions:\s/;
+   var Delete = /deletepost&thread=/;
+   var TD = document.body.getElementsByTagName('td');
+   for( var t = TD.length-1 ; t > 0 ; t -- )
+   {
+      if( TD[t].colSpan == '2' && TD[t].vAlign == 'middle' && TD[t].align == 'left' && Admin.test( TD[t].firstChild.innerHTML ) )
+         StaffCheck = true;
+      if( !StaffCheck && TD[t].width == '40%' && TD[t].vAlign == 'bottom' && TD[t].align == 'right' && Delete.test( TD[t].firstChild.lastChild))
+         TD[t].firstChild.lastChild.style.display = 'none';
+   }
+}
+</script>
+
+<script>
+//Ignore Members v1.0 [CB]
+//Revised for Proboards 4.5 - Eton
+//Copyright 01-02-2006 ~Wonder
+//May be reposted anywhere as long as this header remains in tact
+
+
+//Place in Global Footer
+
+//Enter the group number of member groups people cannot ignore separated with a comma. 1=admin, 2=gmod, 3=mod, 4+=custom. To find this number, in the member group pulldown menu in their profile, starting from the dotted line, count down until you hit their member group.
+
+cannotIgnore="1,3,4,21,";
+
+//Enter the URLs to the images you want for the ignore/unignore icons
+ignoreIconUrl="http://www.proboards.com/v4images/lipsrsealed.gif";
+unignoreIconUrl="http://www.proboards.com/v4images/cheesy.gif";
+
+if(location.href.match(/action=(display|goto|viewprofile|pmview|(user)?recent|calendarview)/))
+{
+  usersToIgnore=((document.cookie.match(/\bignore\=([^;]+)/))?RegExp.$1:"");
+
+  td=document.getElementsByTagName("td");
+  for(i=0;i<td.length;i++)
+  {
+    if(td[i].width=="20%" && td[i].className.match(/windowbg/))
+    {
+      a=td[i].getElementsByTagName("a");
+      if(a.length>1)
+      {
+        temp=a[0].href.match(/user\=/)?1:2;
+        user=(a[temp].href.match(/user\=\w+/))[0].split("=")[1];
+        group=0;
+        if(a[temp].className.match(/group(\d+)/)) group=parseInt(RegExp.$1,10);
+        if(!(","+cannotIgnore+",").match(","+group+","))
+        {
+          if(String(","+usersToIgnore+",").match(","+user+","))
+          {
+            td[i].getElementsByTagName("center")[0].innerHTML+='<a href=javascript:unignore("'+user+'")><img src="'+unignoreIconUrl+'" border=0 alt="[Ignored: Click to unignore]"></a>';
+            if(!location.href.match(/action\=viewprofile/ ))
+            {
+              td[i].nextSibling.firstChild.style.display="none";
+              td[i].nextSibling.vAlign="middle";
+              c=document.createElement("center" );
+              c.innerHTML="You have chosen to ignore "+a[temp].innerHTML+".";
+              td[i].nextSibling.insertBefore(c,td[i].nextSibling.firstChild);
+            }
+          }
+          else
+          {
+            td[i].getElementsByTagName("center")[0].innerHTML+='<a href=javascript:ignore("'+user+'")><img src="'+ignoreIconUrl+'" border=0 alt="[Click to ignore]"></a>';
+          }
+        }
+      }
+    }
+  }
+}
+
+function ignore(user)
+{
+  document.cookie="ignore="+String(user+","+usersToIgnore).replace(/(^,)|(,$)|(,{2,})/g,"")+"; expires=Monday, 04-Apr-2025 05:00:00 GMT";
+  location.reload(true);
+}
+
+function unignore(user)
+{
+  document.cookie="ignore="+(","+usersToIgnore+",").replace(","+user+",", ",").replace(/(^,+)|(,+$)|(,{2,})/g,"")+"; expires=Monday, 04-Apr-2025 05:00:00 GMT";
+  location.reload(true);
+}
+</script>
+
+
+
+<script type="text/javascript" src="http://iycatacombs.com/socal/resources/scripts/imageuploader.js">
+/* ImageShack Uploader in Posting Area by california
+Special thanks to Alex Levin of ImageShack®
+© 2006 SoCal Codes, [url]http://socal.proboards26.com[/url] */
+</script>
+
+
+
+<center>
+
+
+
+<!-- a href="http://www.gogadgetshop.com"><img src="http://i34.tinypic.com/5e8rw2.gif"></a --><p>
+
+<a href="http://astore.amazon.com/opeminfor-20">OMF Books and DVD's - CLICK HERE</a><p>
+
+<a href="http://www.omeft.com/"><img src="http://i25.tinypic.com/2cmp6wh.jpg" ></a><p>
+
+
+<!--  Start Bravenet.Com Service Code -->
+<div style="line-height: 13px;color:white;padding:10px;">
+<a href="javascript:void();" style="float: left; margin-right: 10px;color:white" onclick="javascript:window.open('http://pub29.bravenet.com/guestmap/show.php?usernum=2487552374&lightmap=0&icons=0&entrylist=0&zoom=0&welcome=1','bnetguestmap','toolbar=0,location=0,directories=0,status=0,menubar=0,scrollbars=0,resizable=0,width=720,height=470,top=110,left=110');"><img src="http://assets.bravenet.com/common/images/cpcode/dark-color-guestmap.gif" width="32" height="32" alt="Put a Pin on the Map" border="0"></a>
+<a href="javascript:void();" style="font-size: 12px; font-weight: bold; color:white" onclick="javascript:window.open('http://pub29.bravenet.com/guestmap/show.php?usernum=2487552374&lightmap=0&icons=0&entrylist=0&zoom=0&welcome=1','bnetguestmap','toolbar=0,location=0,directories=0,status=0,menubar=0,scrollbars=0,resizable=0,width=720,height=470,top=110,left=110');">View my Guestmap</a><br>
+<a href="http://www.bravenet.com/webtools/guestmap/" style="font-size: 10px; color:white;">Free Guestmaps by Bravenet.com</a>
+<br style="clear: left;">
+</div>
+<!-- End Bravenet.Com Service Code -->
+
+
+
+
+
+<a href="http://starstreamresearch.com/index.html"><img src="http://i2.tinypic.com/4tkrpxk.jpg" border="0" alt="Image and video hosting by TinyPic"></a><p>
+
+<a href="http://www.freedomain.co.nr/" target="_blank">www.freedomain.co.nr
+                                                                                      </a></center>
+
+
+
+
+
+
+
+
+<!-- Start Bravenet.com Service Code -->
+<script language="JavaScript" type="text/javascript" src="http://pub32.bravenet.com/counter/code.php?id=395574&usernum=2725782523&cpv=2"></script>
+<!-- End Bravenet.com Service Code -->
+
+<script type="text/javascript">
+<!--
+/*
+Modify image size to fit forum
+By Todge
+Please keep this header intact
+*/
+
+var picWidth = '700'; //Maximum image width..
+var picHeight = '700'; //Maximum image height..
+
+var pics = document.images;
+
+window.onload = imageSize;
+function imageSize()
+{
+
+var p=pics.length-1;
+while(p>-1)
+{
+if(pics[p].alt=='[image] ')
+{
+if(pics[p].width>picWidth || pics[p].height>picHeight)
+{
+var thisPicWidth = picWidth;
+if(pics[p].height/(pics[p].width/picWidth)>picHeight)
+{
+thisPicWidth = pics[p].width/(pics[p].height/picHeight)
+}
+var newWidth = 100-parseInt(thisPicWidth/pics[p].width*100);
+var picLoaded = document.createElement('A');
+picLoaded.setAttribute('href',pics[p].src);
+picLoaded.setAttribute('target','_blank');
+picLoaded.innerHTML = '<font size="0">This image is reduced by '+newWidth+'%, click it to view full size.</font><br><img src="'+pics[p].src+'" width="'+thisPicWidth+'" border="0">';
+pics[p].parentNode.replaceChild(picLoaded,pics[p]);
+}}
+p--;
+}}
+// -->
+</script>
+
+
+
+
+
+<center><form method="get" action="http://www.google.com/custom" target="_top"><table border="0"><tr><td nowrap="nowrap" valign="top" align="left" height="32"><a href="http://www.google.com/"><img src="http://www.google.com/logos/Logo_25wht.gif" border="0" alt="Google"></img></a></td><td nowrap="nowrap"><input type="hidden" name="domains" value="lucianarchy.proboards21.com"></input><input type="text" name="q" size="31" maxlength="255" value=""></input> <input type="submit" name="sa" value="Search"></input></td></tr><tr><td> </td><td nowrap="nowrap"><table><tr><td><input type="radio" name="sitesearch" value="" checked="checked"></input><font size="-1" color="#000000">Web</font></td><td><input type="radio" name="sitesearch" value="lucianarchy.proboards21.com"></input><font size="-1" color="#000000">lucianarchy.proboards21.com</font></td></tr></table><input type="hidden" name="client" value="pub-4696585109196199"></input><input type="hidden" name="forid" value="1"></input><input type="hidden" name="ie" value="ISO-8859-1"></input><input type="hidden" name="oe" value="ISO-8859-1"></input><input type="hidden" name="safe" value="active"></input><input type="hidden" name="cof" value="GALT:#008000;GL:1;DIV:#336699;VLC:663399;AH:center;BGC:FFFFFF;LBGC:336699;ALC:0000FF;LC:0000FF;T:000000;GFNT:0000FF;GIMP:0000FF;FORID:1;"></input><input type="hidden" name="hl" value="en"></input></td></tr></table></form></center>
+<center><a href="http://www.proboards.com/credit-purchase.cgi?lucianarchy.proboards.com">Click Here To Make This Board Ad-Free</a></center><br />
+<center>
+
+<script type="text/javascript"><!--
+google_ad_client = "pub-4696585109196199";
+google_ad_width = 728;
+google_ad_height = 15;
+google_ad_format = "728x15_0ads_al";
+google_ad_channel ="7644498539";
+google_color_border = "000000";
+google_color_bg = "272A2F";
+google_color_link = "00FFFF";
+google_color_url = "00FFFF";
+google_color_text = "FFFFFF";
+//--></script>
+<script type="text/javascript"
+  src="http://pagead2.googlesyndication.com/pagead/show_ads.js">
+</script>
+<br/>
+</center>
+<br/><center><font face="Verdana,Arial" size="-2">This Board Hosted For FREE By <a href="http://www.proboards.com/" target="_blank">ProBoards</a><br/>Get Your Own <a href="http://www.proboards.com/" target="_blank">Free Message Board</a>!</font></center>
+</body>
+</html>
+

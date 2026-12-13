@@ -1,0 +1,254 @@
+Open Minds Forum - Google finding....coincidences??
+UFO Alien Disclosure Serpo Seinu Disclosure The Open Minds Forum
+drone ufo, drone, saladfingers, CARET, Isaac X, droneufo, Chad, C2C drone
+UFO Drone - CGI Video
+Open Minds Forum
+« Google finding....coincidences?? »
+Welcome Guest.  Please
+Login
+or
+Register
+.
+Oct 18, 2007, 12:39pm
+[Home]
+[Help]
+[Search]
+[Calendar]
+[Login]
+[Register]
+Open Minds Forum
+::
+General
+::
+California Drone Images / CARET Documents.
+:: Google finding....coincidences??
+Author
+Topic: Google finding....coincidences?? (Read 293 times)
+elevenaugust
+Goldstar Contributer Award
+member is
+online
+Total eclips
+Joined: May 2007
+Gender: Male
+Posts: 277
+Location: France
+Google finding....coincidences??
+« Thread Started on Oct 12, 2007, 4:28pm »
+Hi all!
+To distract me, I made some associations of words (on Images) on Google to see what could leave�.
+Therefore, I wrote:
+CALIFORNIE + RAJ
+(in French)
+In fourth position, I found (a surprise!) an image which returns on Wikip�dia and which speaks about a person
+http://en.wikipedia.org/wiki/Leonard_Adleman
+that I already met at the time of my cryptographic research on the symbols.
+An extract of his Vitae:
+"
+Leonard Max Adleman (born December 31, 1945) is a theoretical computer scientist and professor of computer science and molecular biology at the University of Southern California. He is known for being a co-inventor of the RSA (Rivest-Shamir-Adleman) cryptosystem in 1977, and of DNA computing. RSA is in widespread use in security applications, including digital signatures.
+Born in California, Adleman grew up in San Francisco, and attended the University of California, Berkeley, where he received his BA in mathematics in 1968 and his Ph.D. in EECS in 1976
+."....
+and
+"
+For his contribution to the invention of the RSA cryptosystem, Adleman was a recipient along with Ron Rivest and Adi Shamir of the 2002 ACM Turing Award, often called the Nobel Prize of Computer Science
+."
+The interesting thing is that he surely know a lot about the ISAAC system used in cryptography...
+Here's what I said about this on 10 Aug:
+Quote:
+"On Internet site of Bob Jenkins (cryptologist, inter alia) exists a page on a complex system generating random numbers, used by the professional cryptologists.
+This generator has a name which we all know: ISAAC. Which is the abbreviation of �Indirection, Shift, Accumulate, Add, and Count�.
+This page was written between 1993 and 1996.
+The author created ISAAC (in 1998) in order to put to the test his counterparts cryptographes, which were to try �to break� the code of ISAAC, in order to prove his vulnerability.
+Mr Jenkins said this year: "ISAAC hasn't been broken since it was published 9 years ago" (in 1998)
+There are some strange coincidences:
+FIRST- ISAAC generates 32-bit random numbers. Averaged out, it requires 18.75 machine cycles to generate each 32-bit value. 18 is the number of symbols on the diagram (without flipped)
+SECOND- some specialists translated ISAAC into data processing language
+* Pierre Abbat has implemented ISAAC in Forth (local copy).
+* Quinn Tyler Jackson translated it to C++.
+* Greg Vigneault has implemented it in Modula-2, a language that doesn't support bit operations! (local copy)
+* Sebastien Sauvage translated it into Delphi (local copy).
+* John L. Allen translated it into Perl.
+* Daniel Berlin produced a Java implementation that I haven't got around to checking yet.
+* Marv Schwartz translated Isaac into C#.
+* I translated it into Java, as well. It had a bug for a long time that made it initialize differently than the C version, but Paul w.ankadia pointed it out and I fixed it (Sept 30 2005).
+* Kenneth Ives translated it into Visual Basic, with tests.
+* Doug Hoyte translated it into Haskell (local copy).
+That would be interesting for Calikid and Kookypeanut. The relation with data-processing programming is obvious....
+THIRD- The first cryptographic reference on the subject of the irreversible random number generator is the following one:
+V. F. Kolchin, "Random Mappings", Optimization Software Inc., New York 1986...... doesn't this date point out anything to you??"
+And why Raj? In the French wikip�dia page, you have all the A.M. Turing Awards Laureates with their name and
+first name
+(none in the English page) and an other laureate is calling "Raj Reddy" in 1994.
+His Vitae:
+http://www.rr.cs.cmu.edu/
+Extracts:
+"
+Dr. Reddy's research interests include the study of human-computer interaction and artificial intelligence. His current research interests include Million Book Digital Library Project; a Multifunction Information Appliance that can be used by the uneducated; Fiber To The Village Project;  Mobile Autonomous Robots;  and Learning by Doing
+."and
+"
+He is a member of the National Academy of Engineering and the American Academy of Arts and Sciences. He was president of the American Association for Artificial Intelligence from 1987 to 89.
+Dr. Reddy was awarded the Legion of Honor by President Mitterand of France in 1984
+.
+He was awarded the ACM Turing Award in 1994, the Okawa Prize in 2004, the Honda Prize in 2005, and the Vannevar Bush Award in 2006. He served as co-chair of the President's Information Technology Advisory Committee (PITAC) from 1999 to 2001 under Presidents Clinton and Bush."
+.
+IMO, It would be incredible if these guy had never gone to Palo Alto.
+Famous researchers, very gifted in their disciplines know certainly this little corner of California.
+So,
+A new track of research?
+Only coincidences?
+Link to Post
+-
+Back to Top
+Logged
+sysconfig
+Senior Member
+member is offline
+Joined: Jul 2007
+Gender: Male
+Posts: 148
+Location: South Carolina USA,
+Re: Google finding....coincidences??
+« Reply #1 on Oct 12, 2007, 10:31pm »
+mon frere,
+Yes it is quite that  way August, my friend ..this is a social experiment..I am happy you see that..it is connected some how to keith edwards and several others ..names like Raj  that appear  yet disappear..and disavow..their work ubiquitous computing..connected villages  LAP.org as example ..collaboration..connecting communities..groups...no individual whether handicapped or otherwise would be left out..this would theoretically advance knowledge  make it mor malleable..new directions..new spins..if Salvadore Dali was the last surrealist..or Georgia Okeef..imagine the fusion of art science and technology..the directions it could meging these areas..the 21 century will now begin to sever  the umbillical cord ffrom the 20th..it will be its own time now..not just another cycle of time. with new ansewrs to the old challenges of of war and peace...poverty  and so on.the old will be transmuted  into the new..nothing is ever lost ..it is now the child that grew up and ready to leave the home..its own decisions..He  or she may look like you , but is imaster of his or her  own future..artisans writers scientists., and the poet . Yes mind..the last frontier..say goodbye to the old and welcome the new. This is the new ship that all of us are passengers and experience endless destinations. Everyone saw and felt something different with caret...so shall it be with other journeys..the experiment is a success.
+SyS
+If you askedd any one where they the author..they could say no  and be telling truth..they are among the authors..
+add these to the curious findings
+http://of.jennism.com/
+http://www.stephen.com/
+http://www.chaddickerson.com/blog/
+http://www.chaddickerson.com/
+http://www.isaac-online.org/en/home.shtml
+http://front.math.ucdavis.edu/author/M.Rajman
+http://liawww.epfl.ch/People/rajman.html
+«
+Last Edit:
+Oct 12, 2007, 11:20pm by
+sysconfig
+»
+Link to Post
+-
+Back to Top
+Logged
+hmm Are you really really sure about this?
+magooollo
+Forum Peer-Group Member
+member is offline
+Joined: May 2007
+Posts: 522
+Re: Google finding....coincidences??
+« Reply #2 on Oct 16, 2007, 9:01am »
+is this the source of the whole drones thing, is there any connection to jenkins and the latest footages
+Link to Post
+-
+Back to Top
+Logged
+10538
+Goldstar Contributer Award
+member is offline
+Searching for the truth ..... and fighting disinfo
+Joined: Feb 2007
+Gender: Male
+Posts: 920
+Location: California
+Re: Google finding....coincidences??
+« Reply #3 on Oct 16, 2007, 9:21pm »
+Oct 16, 2007, 9:01am
+,
+magooollo
+wrote:
+is this the source of the whole drones thing, is there any connection to jenkins and the latest footages
+There is no connection with any of it.  Dr Martin Rajman is Rajinder Satyanarayana (Rajman1977)?  Oh my, some major straw grasping going on here.
+Link to Post
+-
+Back to Top
+Logged
+Fire on High
+sysconfig
+Senior Member
+member is offline
+Joined: Jul 2007
+Gender: Male
+Posts: 148
+Location: South Carolina USA,
+Re: Google finding....coincidences??
+« Reply #4 on Yesterday at 12:35am »
+nahh no connections this is all about open source collaboration..I have been saying that till I am out of breath..to allay anyones fear of a conspiracy..yes that dreaded word that instills fear in the minds of mortal men..I can just quote you IBM from a 2005 conference before the sovereign state of Massachusettes..
+Open standards, open source, open minds, open opportunities
+ODF was developed by many of the companies and organizations represented in this room to respond to the demands we heard from governments and customers. I congratulate you on stating your needs clearly and asking industry to respond. IBM has responded --- we support ODF and your decision. Don't turn back.
+(oh pleeeeze don't turn back)
+I'll conclude with the following: the thousands of new documents that you are creating every day will be best preserved and under your control if you start using ODF as soon as possible.
+IBM is committed to this open process, to innovation, to your having choice and control, and to responding to your needs as well as to those of the many other governments around the world who are looking for the same things you are.  IBM
+http://www.ibm.com/developerworks/blogs/page/BobSutor?entry=ibm_opening_remarks_at_the
+see ..what did I tell you..don't worry bout it..:) forget about raj  and Reyes, keith edwards, Titors,Alexei Samsonovich and Karl Simanonok
+and all those other computer scientists working behinds the scene night and day just  to make sure YOU get the best  hoaxe..oops err products possible ..they are human too and after all  true believers as well and I would hope  are "Open Questions" still allowed in the scheme of things.
+«
+Last Edit:
+Yesterday at 1:10am by
+sysconfig
+»
+Link to Post
+-
+Back to Top
+Logged
+hmm Are you really really sure about this?
+Forum Jump
+--------------------
+» Home
+--------------------
+» General
+--------------------
+- "Lunar Eclipse UFO" By: Jeromy Staggs
+- California Drone Images / CARET Documents.
+- The Core Story
+- "Show Time"? - Disclosure, Dan Smith
+- Dan Smith's Board
+- UFO/ Alien / Exobiology
+- O'Hare UFO sighting
+- SERPO
+--- SERPO INFORMATION - ARCHIVE
+- Seinu Disclosure
+- Project Camelot
+- Exopolitics
+- The Bonesian Universe
+- John Lear
+- Disclosure, ET, Spiritualism & Religion
+- UFO Flap of 'Fifty-Two / Beyond ALL doubt
+- PSI
+- Paranormal Discussion
+- ENCOUNTERS
+- Progressive Scepticism
+- Recommended watching / listening
+- Polls
+- General Forum discussion
+- General Board Rules Regarding Posting
+--------------------
+» Forum Member Blogs
+--------------------
+- Forum Member Blogs
+--------------------
+» OM Casts
+--------------------
+- OM Cast Information & Announcements
+- OM-Cast archives
+- OM Casts Main Discussion
+--------------------
+» Hosted Video of the moment
+--------------------
+- Current hosted video - Screen 1
+- Current hosted video - Screen 2
+- Current hosted video - Screen 3
+- Current hosted video - Screen 4
+--------------------
+»
+--------------------
+View my Guestmap
+Free Guestmaps by Bravenet.com
+Web
+lucianarchy.proboards21.com
+Click Here To Make This Board Ad-Free
+This Board Hosted For FREE By
+ProBoards
+Get Your Own
+Free Message Board
+!

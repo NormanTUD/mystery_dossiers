@@ -1,0 +1,317 @@
+Open Minds Forum - A new true type font with Isaac diagram
+UFO Alien Disclosure Serpo Seinu Disclosure The Open Minds Forum
+Open Minds Forum
+« A new true type font with Isaac diagram »
+Welcome Guest.  Please
+Login
+or
+Register
+.
+Jan 6, 2009, 8:49am
+drone ufo, drone, saladfingers, CARET, Isaac X, droneufo, Chad, C2C drone
+TK Davis Investigations
+Open Minds Forum
+::
+UFO Related Topics
+::
+California Drone Images / CARET Documents.
+:: A new true type font with Isaac diagram
+Author
+Topic: A new true type font with Isaac diagram (Read 631 times)
+yodir
+New Member
+member is offline
+Joined: Nov 2008
+Gender: Male
+Posts: 3
+Karma: 2
+A new true type font with Isaac diagram
+« Thread Started on Nov 9, 2008, 12:27am »
+Hi everybody,
+I'm a newcomer on this forum, I am French so excuse my poor English.
+First I appreciate a lot all of the work that have been done on this Forum, specially the spirit of the members, open-minded, capable to analyze the elements, and to accept criticism.
+I tried to understand the Isaac/CARET diagram, and I though it would be easier if I could write down the language, so I created the True Type Font.
+Unfortunately, I still don't understand the diagram, but I discovered a few things :
+->there is only 39 different characters on the diagram.
+->I added four characters ".", "a", "b" and "c" that appears only on the CARET artifact (known as anti-gravity alien artifact).
+->while almost all of the graphs have an octal shape, assuming some of the symbols are numbers, we should have numbers from zero to seven (octal base numbering), but it stop at six.
+I finally admit that the Isaac diagram was much too complex for my only brain, but somebody else would go further in the decipher.
+I've decided to share my work with the OM Forum members, so I registered on OM Forum, and asked for some help (thanks to Jake Reason, ufonaut, spf33 and banzai).
+The files are available here (thanks to ufonaut who made it possible) :
+http://download.openmindsforum.com/caret.ttf
+http://download.openmindsforum.com/table_alphabetique.pdf
+http://download.openmindsforum.com/transcription_graphes.pdf
+My work is not perfect an not finished. It is "open source" (as you could understand it for example like GNU/Linux), so fell free to edit the font (the genuine files are .cdr that can be shared, if asked), and the transcription (the genuine file is a MS Word document that can be shared too, if asked).
+I remember, someone on this forum tried to decipher the language, and made the proof by a statistic program, that the language was not English nor German or any other language, but most of all, that it was NOT a random language. I hope my transcription would help working on such research.
+Link to Post
+-
+Back to Top
+Logged
+enlightenedseeker
+Founding Contributor
+member is offline
+Free At Last
+Joined: Feb 2008
+Posts: 1,069
+Karma: 67
+Re: A new true type font with Isaac diagram
+« Reply #1 on Nov 9, 2008, 4:03am »
+Great work Yodir!
+Link to Post
+-
+Back to Top
+Logged
+www.Dronehoax.com
+Best Recap of Facts and Inconvenient Truths On the Drones. No application Necessary
+elevenaugust
+Goldstar Contributer Award
+member is offline
+anagram
+Joined: May 2007
+Gender: Male
+Posts: 1,052
+Location: France
+Karma: 132
+Re: A new true type font with Isaac diagram
+« Reply #2 on Nov 9, 2008, 10:49am »
+Hi Yodir and welcome to OMF. (I'm French too
+)
+Great work on the primer!
+Quote:
+I remember, someone on this forum tried to decipher the language, and made the proof by a statistic program, that the language was not English nor German or any other language, but most of all, that it was NOT a random language. I hope my transcription would help working on such research.
+Yes, and it was me; work still in progress!
+Please, take a look at this thread:
+http://lucianarchy.proboards21.com/index....ad=2051&page=12
+where I tried to show the complexity of the langage, at least as complex as "human" languages.
+I also created a PDF file where I had summarize all the work I've done last year and you can find some comments on our website:
+http://droneteam.com/drt/index.php?topic=239.0
+The PDF file
+I'm open to every suggestions and further work together on this, here on OMF or on our DRT website.
+Many thanks also to Banza�, Onthefence, Spf33, Ufonaut and Jake Reason for helping both of us last year and this year to try to better understand this language. (Onthefence also have done an incredible analysis work on this subject, especially by creating the first census symbols chart).
+«
+Last Edit:
+Nov 9, 2008, 9:55pm by
+elevenaugust
+»
+Link to Post
+-
+Back to Top
+Logged
+Visit the
+Drone Research Team Website
+, a very friendly place to study the drone case!!
+yodir
+New Member
+member is offline
+Joined: Nov 2008
+Gender: Male
+Posts: 3
+Karma: 2
+Re: A new true type font with Isaac diagram
+« Reply #3 on Nov 9, 2008, 3:14pm »
+Quote:
+Yes, and it was me; work still in progress!
+Thanks elevenaugust,
+When you discovered it could not be a random language, it impressed me much, I realized at this time how complex and non-human work was this diagram.
+And When woy published his 25 MB LAP.jpg, it opened new perspectives to me.
+I've read you're thread, I feel like if I come one year too late ...
+My point of view on the subject are (as long as I am convinced it is an alien source) :
+- Isaac told us the language was very complex with thousand of different symbols, but we find only 39 item on the diagram. Once I've create the font, it was easy - too much easy - to transcript the diagram, line by line.
+Would the diagram have been simplified during its copy by Isaac and his team ?
+- Some new symbols/variant appears on the artifact, but they are not present on the primer. The artifact is a photo (I hope so), not a transcription on a paper sheet. That confirm the primer have been simplified during copy (and this feeling is not very comfortable)..
+- The primer is absolute : each character, each line or bar-code make sense by itself. Nothing is due to hazard. If we're working only on the symbols, we are missing a part of the meaning of the primer.
+- The primer is so complex, it's far away from our/my understanding. The work I've done is very superficial (In French, we say "apercevoir seulement la surface des choses").
+- The primer is our past and our future : it have been created thousand year before our civilization, and it'll probably take thousand year for us to recreate it.
+- Even if it very hard to understand it (Isaac worked on it for three years, and then gave up), it is valuable to be confronted to its complexity. Things/evolution will result of this (and not only Commercial Applications ...).
+- My next hope : please Isaac, release some more !
+Link to Post
+-
+Back to Top
+Logged
+elevenaugust
+Goldstar Contributer Award
+member is offline
+anagram
+Joined: May 2007
+Gender: Male
+Posts: 1,052
+Location: France
+Karma: 132
+Re: A new true type font with Isaac diagram
+« Reply #4 on Nov 9, 2008, 4:01pm »
+Nov 9, 2008, 3:14pm
+,
+yodir
+wrote:
+When you discovered it could not be a random language, it impressed me much, I realized at this time how complex and non-human work was this diagram.
+Thanks Yodir.
+Yes, and the more interesting thing IMO was the fact that the "letters-symbols" (
+"there are 18 differents types of symbol-letters and 25 possibilities used in the diagram of vertical and horizontal flipped. (on the 58 possible ones)"
+) have a appearance frequency very close to a human language.
+How could it be due to a random disposition??
+Nov 9, 2008, 3:14pm
+,
+yodir
+wrote:
+And When woy published his 25 MB LAP.jpg, it opened new perspectives to me.
+Exactly, have you ever made an estimation size of the panel??
+Nov 9, 2008, 3:14pm
+,
+yodir
+wrote:
+I've read you're thread, I feel like if I come one year too late ...
+It's never too late to contribute to a subject like this one
+.
+Anyway, you're more than welcome!!
+Nov 9, 2008, 3:14pm
+,
+yodir
+wrote:
+My point of view on the subject are (as long as I am convinced it is an alien source) :
+- Isaac told us the language was very complex with thousand of different symbols, but we find only 39 item on the diagram. Once I've create the font, it was easy - too much easy - to transcript the diagram, line by line.
+Would the diagram have been simplified during its copy by Isaac and his team ?
+It's an idea.
+Nov 9, 2008, 3:14pm
+,
+yodir
+wrote:
+- Some new symbols/variant appears on the artifact, but they are not present on the primer. The artifact is a photo (I hope so), not a transcription on a paper sheet. That confirm the primer have been simplified during copy (and this feeling is not very comfortable)..
+- The primer is absolute : each character, each line or bar-code make sense by itself. Nothing is due to hazard. If we're working only on the symbols, we are missing a part of the meaning of the primer.
+I also have these feelings, and Onthefence also showed last year lots of geometrical occurrences.
+Another interesting thing: at this time, I guessed that there was something very interesting to find in the "octal-symbols" in the "orbital-lines" around most of the nodes, but unfortunately, we weren't able to go further....
+Nov 9, 2008, 3:14pm
+,
+yodir
+wrote:
+- The primer is so complex, it's far away from our/my understanding. The work I've done is very superficial (In French, we say "apercevoir seulement la surface des choses").
+Il reste effectivement (certainement!) des possibilit�s que nous n'ayons pas compl�tement appr�hend� la totalit� de la signification du primer.....
+There effectively (surely!) are possibilities that we haven't fully understood the complexity and the signification of the primer.....
+Nov 9, 2008, 3:14pm
+,
+yodir
+wrote:
+- The primer is our past and our future : it have been created thousand year before our civilization, and it'll probably take thousand year for us to recreate it.
+- Even if it very hard to understand it (Isaac worked on it for three years, and then gave up), it is valuable to be confronted to its complexity. Things/evolution will result of this (and not only Commercial Applications ...).
+Can't agree more (In a pro-believer point of view, of course)
+Nov 9, 2008, 3:14pm
+,
+yodir
+wrote:
+- My next hope : please Isaac, release some more !
+Sure! But I will not put too much faith in that!!
+Anyway, how did you came to the drones??
+If you want to expose some of your work and idea to the dedicated drone forum we (members of OMF) created last year, you're welcome.
+http://droneteam.com/drt/index.php
+Link to Post
+-
+Back to Top
+Logged
+Visit the
+Drone Research Team Website
+, a very friendly place to study the drone case!!
+spf33
+Medal of Initiative Award
+member is offline
+Joined: May 2007
+Gender: Male
+Posts: 752
+Karma: 63
+Re: A new true type font with Isaac diagram
+« Reply #5 on Nov 10, 2008, 8:35pm »
+Nov 9, 2008, 12:27am
+,
+yodir
+wrote:
+I finally admit that the Isaac diagram was much too complex for my only brain, but somebody else would go further in the decipher.
+hi and welcome, yodir.
+thanks for your insights and efforts on the lap.
+unfortunately, my brain sees the lap as intriguing and beautiful design but lacks the interest, probably more ability actually, to even attempt anything close to decoding it.
+it's always been surprising to me that more code breakers, cryptologists and puzzle solving minded people didn't jump into decoding the lap.
+stumbled across this this past summer and was reminded of the lap:
+from
+slashdot.org
+Fermilab Calls For Code Crackers
+"A little over a year ago, the Fermilab Office of Public Affairs received a curious letter in code (see the image to the right). It has been sitting in our files all that time and we haven�t had much of a chance to look into breaking the code, nor are we particularly expert at this!"
+Link to Post
+-
+Back to Top
+Logged
+Forum Jump
+--------------------
+» Home
+--------------------
+» General
+--------------------
+- The 'OMies' - 2008
+- General Discussion
+- General Board Rules Regarding Posting
+- CHAT  (OMF Members Only)
+- VERY Special Announcements!
+- New Members, Welcome to OM
+- Archive
+--- UFO Flap of 'Fifty-Two / Beyond ALL doubt
+--- "Lunar Eclipse UFO" - Jeromy Staggs
+--- O'Hare UFO sighting
+- Polls
+--------------------
+» UFO Related Topics
+--------------------
+- UFO Reports
+- UK 'UFO Wave' 2008
+- Image Analysis
+- UFO News and Articles
+- Texas UFO sightings 2008
+- California Drone Images / CARET Documents.
+- Extraordinary UFO Cases
+--------------------
+» Disclosure Related Topics
+--------------------
+- United Nations Secret UFO Meeting
+- Exopolitics
+- Disclosure Initiative - 2010
+- "Show Time" - Disclosure, The 'Core Story' and Implications
+- Dan Smith's Board
+- SERPO
+--- SERPO INFORMATION - ARCHIVE
+- Seinu Disclosure
+---
+- Project Camelot
+- Ancient Mysteries, ET and the World's Religions
+--------------------
+» Topics Of Special Interest
+--------------------
+- John Lear
+- ENCOUNTERS
+- Paranormal, Crop Circles and Crypto-zoology
+--- Crop Circles
+- Secret Societies, Conspiracies, PTB, and Influence
+- Cutting Edge Science
+- Recommended / Upcoming Media
+- Progressive Scepticism
+- PSI, Personal Development, NDE and Spirituality
+--- Near Death Experiences
+--------------------
+»
+--------------------
+--------------------
+» OM Casts
+--------------------
+- OM Cast Information & Announcements
+- OM-Cast archives
+- OM Casts Main Discussion
+--------------------
+» Forum Member Blogs
+--------------------
+- Forum Member Blogs
+OMF Books and DVD's - CLICK HERE
+View my Guestmap
+Free Guestmaps by Bravenet.com
+www.freedomain.co.nr
+Web
+lucianarchy.proboards21.com
+Click Here To Make This Board Ad-Free
+This Board Hosted For FREE By
+ProBoards
+Get Your Own
+Free Message Board
+!

@@ -1,0 +1,497 @@
+Open Minds Forum - Isaac diagram analysis
+UFO Alien Disclosure Serpo Seinu Disclosure The Open Minds Forum
+drone ufo, drone, saladfingers, CARET, Isaac X, droneufo, Chad, C2C drone
+UFO Drone - CGI Video
+Open Minds Forum
+« Isaac diagram analysis »
+Welcome Guest.  Please
+Login
+or
+Register
+.
+Oct 18, 2007, 12:39pm
+[Home]
+[Help]
+[Search]
+[Calendar]
+[Login]
+[Register]
+Open Minds Forum
+::
+General
+::
+California Drone Images / CARET Documents.
+:: Isaac diagram analysis
+«
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+Page 14
+15
+16
+17
+18
+»
+Author
+Topic: Isaac diagram analysis (Read 12,002 times)
+arlingtonacid
+Full Member
+member is offline
+"What ever... what ever Pai Mei says... obey!  If you flash him a defiant eye he'll snatch it out!"
+Joined: Jul 2007
+Posts: 28
+Location: Mid-Ocean
+Re: Isaac diagram analysis
+« Reply #195 on Aug 2, 2007, 2:28am »
+From what I've seen of the Big Basin photos, there also seemed to be some sort of embossing that was evident, in addition to the curve of the plate it was on.  As to distortions due to projection, it is very difficult to align a projector properly in order to maintain perfect perspective (this very evident in the Artograph style projectors in use during the "Isaac" CARET era). It is possible that this "projection" solution was ultilized by engineers, rather than using someone with a graphic arts background.
+Link to Post
+-
+Back to Top
+Logged
+perfer et obdura; dolor hic tibi proderit olim
+onthefence
+Medal of Initiative Award
+member is offline
+Joined: May 2007
+Gender: Male
+Posts: 563
+Re: Isaac diagram analysis
+« Reply #196 on Aug 2, 2007, 1:46pm »
+Jul 28, 2007, 1:02am
+,
+lancefreeding
+wrote:
+Have patience dear reader -- events may be transpiring sooner than you think! Lance
+Which events do you mean?
+When you say soon, within what time-frame?
+Link to Post
+-
+Back to Top
+Logged
+"Only the puny secrets need protecting. Big discoveries are protected by public incredulity." Marshall McLuhan
+elevenaugust
+Goldstar Contributer Award
+member is
+online
+Total eclips
+Joined: May 2007
+Gender: Male
+Posts: 277
+Location: France
+Re: Isaac diagram analysis
+« Reply #197 on Aug 2, 2007, 4:50pm »
+-
+Tests of monoalphabetical simple transcription
+IN RED: FRENCH, IN BLUE: ENGLISH
+- NOTES:
+- Obviously, there is no understandable transcription.
+- However, we can notice a certain order, precise layout, construction by words and by sentences.
+- The transcribed message looks like itself a coded message.
+- Other languages give the same result.
+-
+Search for a encoding polyalphab�tic key
+Next post
+Link to Post
+-
+Back to Top
+Logged
+calikid
+Forum Peer-Group Member
+member is offline
+OOPArts
+Joined: Sept 2006
+Gender: Male
+Posts: 563
+Location: Sunny California
+Re: Isaac diagram analysis
+« Reply #198 on Aug 2, 2007, 5:54pm »
+Aug 2, 2007, 2:26am
+,
+kookypeanut
+wrote:
+Aug 1, 2007, 12:27pm
+,
+elevenaugust
+wrote:
+- Comparison with known writings
+1)
+Research of the index of coincidence
+The index of coincidence is a technique of cryptanalyse invented by William F. Friedman in 1920.
+The index makes it possible to know if a text were quantified with an mono-alphabetical figure or an poly-alphabetical figure by studying the probability of repetition of the letters of the coded message. It also gives an indication over the length of the probable key.
+The index is calculated with the following formula:
+with "n" the total number of letters of the message, "na" the number of A, "nb" the number of B�.
+In the case of uniformly distributed letters (contained random without skew), the index is
+0,0385
+. The index does not vary if a monoalphabetic substitution of the letters is made as a preliminary.
+Some example of IC:
+French 0,0778
+English 0,0667
+German 0.0762
+Spaniard 0,0770
+Russian 0,0529
+Italian 0,0738
+Danes 0,0707
+Dutchmen 0,0798
+Finnish 0,0737
+Greek 0,0691
+Hebrew 0,0768
+Japanese 0,0772
+Malaysien 0,0852
+Norwegian 0,0694
+Portuguese 0,0745
+Serbo-Croatian 0,0643
+Swedes 0,0644
+Arab 0,0758
+Esperanto 0,0690.
+By applying the formula to the symbols of the diagram and by using my compilation, I find the index following:
+0.04358.
+This index is not close to any index of the languages enumerated above; it approaches the random index of distribution rather (0.0385), which means that coding (if there is coding) is
+polyalphabetic.
+For comparison (attn: calikid), I have used table 13 in this document
+ftp://ftp.cs.arizona.edu/reports/2004/TR04-11.pdf
+to calculate IC for java opcodes, we arrive at
+for all single opcodes:
+.0366
+for the top 45 digrams:
+~.0431
+for the top 45 trigrams:
+~.0264
+for the top 45 tetragrams:
+~.0243
+Note that the "top 45" are only dubious approximations, since I calculated them by naively plugging the values from the table into the formula, which would be the same as calculating them by first stripping out all n-grams not in the top 45 ngrams and then proceeding...so take them with a big grain of salt, I debated not including them at all.
+So the results of your data supports the conclusion that the symbols DO more closely correlate to a programming language than to a spoken language?
+CaliKid
+nice work
+«
+Last Edit:
+Aug 2, 2007, 5:54pm by
+calikid
+»
+Link to Post
+-
+Back to Top
+Logged
+The vast improvement to the human condition that the release of this information could result in is worth the efforts of everyone willing to participate.
+.:*~*:._.:*~*:._.:*~*:._.:*~*:._.:*~*:._.:*~*:._.:*~*:._.:*~*:._.:*~*:.
+elevenaugust
+Goldstar Contributer Award
+member is
+online
+Total eclips
+Joined: May 2007
+Gender: Male
+Posts: 277
+Location: France
+Re: Isaac diagram analysis
+« Reply #199 on Aug 2, 2007, 6:19pm »
+Aug 2, 2007, 5:54pm
+,
+calikid
+wrote:
+So the results of your data supports the conclusion that the symbols DO more closely correlate to a programming language than to a spoken language?
+CaliKid
+nice work
+I have already thought of it and it could be a new research track.
+The encoding was able to be made according to a specific informatics language, containing 25 characters, every character behaving as a function or an application, exactly as in programming.
+So, the lines of symbols would work as a succession of functions of programming.
+Good find, Calikid and kookypeanut, I think that it would be necessary to open a new thread to seek the computing programmers who can be able to work on a project of specific approach.
+Link to Post
+-
+Back to Top
+Logged
+elevenaugust
+Goldstar Contributer Award
+member is
+online
+Total eclips
+Joined: May 2007
+Gender: Male
+Posts: 277
+Location: France
+Re: Isaac diagram analysis
+« Reply #200 on Aug 2, 2007, 9:27pm »
+-
+Search for a encoding polyalphab�tic key
+The starting assumption is that there exists a key of coding thus making it possible to cipher and decipher the lines, with a polyalphabetic cipher.
+First phase
+: determining the length of the key: we tests several lengths of key (1, 2,3,�, 20), until we finds higher an index of coincidence than a �index-floor� of
+0.06.
+(if it exist!!)
+Second phase
+: find the key:
+We will apply this phase only if we can determine a length of probable key.
+In the contrary case, that means that the lines of symbols are not coded, and in this case, we can consider that it's a
+new form of expression, completely original and innovative
+who is not encrypted, or whereas the crytages used are elaborate (overcoding, length of the key equalizes with that of the text, quantifies of Vernam, RSA, DSA,�.) or other methods are used (chopping�)
+To try to treat the lines in more worked out way, I will ask for the opinion of professionals.
+In this case, my personal research on the possible encoding of the diagram will stop here.
+-
+The key?
+Next post
+Link to Post
+-
+Back to Top
+Logged
+banzai
+Medal of Initiative Award
+member is offline
+Joined: Jun 2007
+Posts: 197
+Re: Isaac diagram analysis
+« Reply #201 on Aug 3, 2007, 5:32pm »
+I found this interesting:
+This was the plaque on the outside of voyager, a craft from Earth.
+and even though I am of this planet I wouldn't know what the heck was being communicated to me without an explanation.
+Since these diagrams are on the outside of the drone, perhaps they mirror that functionality.
+Here it is as it appeared:
+Link to Post
+-
+Back to Top
+Logged
+newobserver
+Junior Member
+member is offline
+Joined: Jun 2007
+Posts: 16
+Re: Isaac diagram analysis
+« Reply #202 on Aug 4, 2007, 1:13am »
+sorry, you guys are on a dead end, the solution is simpler and elsewhere.
+Link to Post
+-
+Back to Top
+Logged
+lrkmeister
+New Member
+member is offline
+Say, "Yes"
+Joined: Jul 2007
+Gender: Male
+Posts: 6
+Location: Texas USA
+Re: Isaac diagram analysis
+« Reply #203 on Aug 4, 2007, 2:10am »
+Quote:
+sorry, you guys are on a dead end, the solution is simpler and elsewhere.
+OK, I'll bite. What is the solution, and where is it? Details please.
+Cheers,
+L
+Link to Post
+-
+Back to Top
+Logged
+newobserver
+Junior Member
+member is offline
+Joined: Jun 2007
+Posts: 16
+Re: Isaac diagram analysis
+« Reply #204 on Aug 4, 2007, 2:27am »
+I do not know yet
+I just wanted to say that the didactic approach by the diagrames does not produce anything because it misses many elements
+Link to Post
+-
+Back to Top
+Logged
+newobserver
+Junior Member
+member is offline
+Joined: Jun 2007
+Posts: 16
+Re: Isaac diagram analysis
+« Reply #205 on Aug 4, 2007, 2:35am »
+but I respect your work and I am not placed better than you in this research
+Link to Post
+-
+Back to Top
+Logged
+leviathan66
+Guest
+Re: Isaac diagram analysis
+« Reply #206 on Aug 4, 2007, 8:46pm »
+Am I right in saying that the reality of Christ is still debated?  The little drama of the Drones/Isaac Event has now reached Myth Status (IMGHO) and that is precisely what was needed.  Debate will continue forever and this moot point becomes more moot with each passing second.  Delightful to us (the Group).
+«
+Last Edit:
+Aug 4, 2007, 8:47pm by leviathan66 »
+Link to Post
+-
+Back to Top
+Logged
+Kris
+Member of Valued Recognition
+member is offline
+:� P
+Joined: May 2007
+Gender: Male
+Posts: 629
+Location: UK
+Re: Isaac diagram analysis
+« Reply #207 on Aug 5, 2007, 9:26am »
+Go on then, please enlighten us... why is myth status needed precisely? Not that i agree with you. But I'd still like to hear why you feel this.
+Why needed?
+«
+Last Edit:
+Aug 5, 2007, 1:33pm by
+Kris
+»
+Link to Post
+-
+Back to Top
+Logged
+The Drone music video is available at last! Make sure you have Divx installed, from
+www.divx.com
+, and then download the video here>>>
+http://www.divshare.com/download/2148905-d71
+and enjoy! Alternative hi-res download here>>>>
+http://stage6.divx.com/user/hazuka/video/1689213/Drone---Strange-Craft-Music-Video
+elevenaugust
+Goldstar Contributer Award
+member is
+online
+Total eclips
+Joined: May 2007
+Gender: Male
+Posts: 277
+Location: France
+Re: Isaac diagram analysis
+« Reply #208 on Aug 5, 2007, 12:06pm »
+Aug 2, 2007, 9:27pm
+,
+elevenaugust
+wrote:
+-
+Search for a encoding polyalphab�tic key
+The starting assumption is that there exists a key of coding thus making it possible to cipher and decipher the lines, with a polyalphabetic cipher.
+First phase
+: determining the length of the key: we tests several lengths of key (1, 2,3,�, 20), until we finds higher an index of coincidence than a �index-floor� of
+0.06.
+(if it exist!!)
+Second phase
+: find the key:
+We will apply this phase only if we can determine a length of probable key.
+In the contrary case, that means that the lines of symbols are not coded, and in this case, we can consider that it's a
+new form of expression, completely original and innovative
+who is not encrypted, or whereas the crytages used are elaborate (overcoding, length of the key equalizes with that of the text, quantifies of Vernam, RSA, DSA,�.) or other methods are used (chopping�)
+To try to treat the lines in more worked out way, I will ask for the opinion of professionals.
+In this case, my personal research on the possible encoding of the diagram will stop here.
+-
+The key?
+Next post
+Well, I will make you wait a little before delivering the results of my research concerning a possible encoding of the diagram by a polyalphabetic key.
+Indeed, the results of calculations of IC are unexpected� Nothing convincing for the moment, but that does not correspond, apparently, with nothing known.
+The IC should indeed be all about similar and close relations either of the random index, or of the index of a known language.
+Well it is neither one nor the other.
+In fact, the IC found are alternatively either very high or low.
+I do not know how to interpret that, this is why I asked of the assistance the professional cryptanalystes.
+I think having answers the next week
+Cheers
+Link to Post
+-
+Back to Top
+Logged
+garuda
+Moderator
+Medal of Initiative Award
+member is offline
+Dare to know!
+Joined: Dec 2006
+Posts: 773
+Location: two trees away from tarzan
+Re: Isaac diagram analysis
+« Reply #209 on Aug 5, 2007, 2:03pm »
+we're waiting in suspense.
+Though, somehow, it's what I had expected: if indeed, as Isaac said, the meaning of the symbols depends on their context, wouldn't it be normal that the polyalphabetic encoding correlations of the symbols are inconclusive?
+Link to Post
+-
+Back to Top
+Logged
+Nothing is more dangerous than an idea when it's the only one you have - Emile Chartier
+«
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+Page 14
+15
+16
+17
+18
+»
+Forum Jump
+--------------------
+» Home
+--------------------
+» General
+--------------------
+- "Lunar Eclipse UFO" By: Jeromy Staggs
+- California Drone Images / CARET Documents.
+- The Core Story
+- "Show Time"? - Disclosure, Dan Smith
+- Dan Smith's Board
+- UFO/ Alien / Exobiology
+- O'Hare UFO sighting
+- SERPO
+--- SERPO INFORMATION - ARCHIVE
+- Seinu Disclosure
+- Project Camelot
+- Exopolitics
+- The Bonesian Universe
+- John Lear
+- Disclosure, ET, Spiritualism & Religion
+- UFO Flap of 'Fifty-Two / Beyond ALL doubt
+- PSI
+- Paranormal Discussion
+- ENCOUNTERS
+- Progressive Scepticism
+- Recommended watching / listening
+- Polls
+- General Forum discussion
+- General Board Rules Regarding Posting
+--------------------
+» Forum Member Blogs
+--------------------
+- Forum Member Blogs
+--------------------
+» OM Casts
+--------------------
+- OM Cast Information & Announcements
+- OM-Cast archives
+- OM Casts Main Discussion
+--------------------
+» Hosted Video of the moment
+--------------------
+- Current hosted video - Screen 1
+- Current hosted video - Screen 2
+- Current hosted video - Screen 3
+- Current hosted video - Screen 4
+--------------------
+»
+--------------------
+View my Guestmap
+Free Guestmaps by Bravenet.com
+Web
+lucianarchy.proboards21.com
+Click Here To Make This Board Ad-Free
+This Board Hosted For FREE By
+ProBoards
+Get Your Own
+Free Message Board
+!

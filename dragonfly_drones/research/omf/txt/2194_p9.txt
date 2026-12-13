@@ -1,0 +1,455 @@
+Open Minds Forum - Stephen's location photographs
+UFO Alien Disclosure Serpo Seinu Disclosure The Open Minds Forum
+Open Minds Forum
+« Stephen's location photographs »
+Welcome Guest.  Please
+Login
+or
+Register
+.
+Jan 16, 2009, 4:12am
+drone ufo, drone, saladfingers, CARET, Isaac X, droneufo, Chad, C2C drone
+TK Davis Investigations
+Open Minds Forum
+::
+UFO Related Topics
+::
+California Drone Images / CARET Documents.
+:: Stephen's location photographs
+«
+Page 9 of
+18
+»
+Jump to page
+0 && (document.getElementById('pageNo1')).value
+Go
+Author
+Topic: Stephen's location photographs (Read 14,058 times)
+nekitamo
+Long term Peer-Group Member
+member is offline
+Joined: Jun 2007
+Gender: Male
+Posts: 293
+Location: Croatia
+Karma: 5
+Re: Stephen's location photographs
+« Reply #120 on Mar 25, 2008, 9:14am »
+@spf33: How about using this composite in your calculations of drone size:
+In Tom's image there is finally enough EXIF data for FOV calculation, so now we can estimate that Stephen's zoomed-in FOV was ~18.6 deg. Also, the drone seems much closer to the tree line this way.
+EDIT: well, never mind - I've just found a nice
+on-line angular size calculator
+, so everyone can do some guessing.
+Assuming the distance is ~550 meters and entering 3.2 degrees as angular width, the width of the drone as seen in the images above is
+30 meters (~100ft)
+or less if it is closer.
+«
+Last Edit:
+Mar 25, 2008, 11:28am by
+nekitamo
+»
+Link to Post
+-
+Back to Top
+Logged
+nekitamo
+Long term Peer-Group Member
+member is offline
+Joined: Jun 2007
+Gender: Male
+Posts: 293
+Location: Croatia
+Karma: 5
+Re: Stephen's location photographs
+« Reply #121 on Mar 25, 2008, 12:17pm »
+Forgot to add, I've used this Mapquest aerial image to identify the treeline for my calculation:
+Link to Post
+-
+Back to Top
+Logged
+jeddyhi
+Goldstar Contributer Award
+Forum Co-Founder
+member is offline
+Joined: Nov 2008
+Gender: Male
+Posts: 3,420
+Location: Ohio, USA
+Karma: 13
+Re: Stephen's location photographs
+« Reply #122 on Mar 25, 2008, 1:35pm »
+I was thinking the same thing. That Spf's calculations did not have the Drone far enough away. But if the craft is that far away, won't the dimensions come out way larger? The size is already astounding!!
+Link to Post
+-
+Back to Top
+Logged
+"Some of us want to talk about it, and some of us don't. Some of us want to cry about it once in a while, and some of us won't. But it's all there,"   -Donald George, WWII Veteran at the Jerry L. Pettis Memorial Veterans Medical Center in Loma Linda, California. November, 2008
+nekitamo
+Long term Peer-Group Member
+member is offline
+Joined: Jun 2007
+Gender: Male
+Posts: 293
+Location: Croatia
+Karma: 5
+Re: Stephen's location photographs
+« Reply #123 on Mar 25, 2008, 2:10pm »
+Quote:
+I was thinking the same thing. That Spf's calculations did not have the Drone far enough away. But if the craft is that far away, won't the dimensions come out way larger? The size is already astounding!!
+Perhaps spf assumed in his calculations that Stephen's objective was fully zoomed out, but this is not consistent with the field of view info from Tom's image EXIF data. My calculation was done with the largest possible drone size in mind, but it is probably smaller.
+Link to Post
+-
+Back to Top
+Logged
+spf33
+Medal of Initiative Award
+member is offline
+Joined: May 2007
+Gender: Male
+Posts: 752
+Karma: 63
+Re: Stephen's location photographs
+« Reply #124 on Mar 25, 2008, 2:24pm »
+Quote:
+@spf33: How about using this composite in your calculations of drone size: fovsl2.jpg
+not sure i can.
+tom\jeffery(?)'s posted image is 640 x 510 @ 180 dpi or according to the exif 1200x957.
+dpreview
+lists the specs for the camera as:
+3072 x 2048, 2048 x 1360, 1536 x 1024
+so the image is apparently altered.
+i would need the unaltered image at the camera's native pixel aspect ratio.
+also note,  i did not take into account any vertical differences
+between the camera and the drone.  as far as the 3ds max sim
+is concerned they both rest on the same horizontal plane.
+Link to Post
+-
+Back to Top
+Logged
+spf33
+Medal of Initiative Award
+member is offline
+Joined: May 2007
+Gender: Male
+Posts: 752
+Karma: 63
+Re: Stephen's location photographs
+« Reply #125 on Mar 25, 2008, 2:28pm »
+Quote:
+That Spf's calculations did not have the Drone far enough away.
+it sure is a possibility.  look how much ariel perspective there is
+on the drone.  if that thing is @ 1500', then it's massive.
+Link to Post
+-
+Back to Top
+Logged
+nekitamo
+Long term Peer-Group Member
+member is offline
+Joined: Jun 2007
+Gender: Male
+Posts: 293
+Location: Croatia
+Karma: 5
+Re: Stephen's location photographs
+« Reply #126 on Mar 25, 2008, 2:47pm »
+Quote:
+tom\jeffery(?)'s posted image is 640 x 510 @ 180 dpi or according to the exif 1200x957.
+dpreview
+lists the specs for the camera as:
+3072 x 2048, 2048 x 1360, 1536 x 1024
+so the image is apparently altered.
+This bothered me, too. The image was obviously altered, though if it was just downscaled it doesn't affect the field of view angle. If it was horizontally clipped, that does - but it would mean that the drone is smaller yet, so I said it's 30m/100ft wide max.
+Btw, just noticed that it is not exactly the same camera model as Stephen's (
+Canon EOS350D/Rebel XT
+).
+«
+Last Edit:
+Mar 25, 2008, 4:50pm by
+nekitamo
+»
+Link to Post
+-
+Back to Top
+Logged
+tomi01uk
+Founding Contributor
+member is offline
+Joined: May 2007
+Posts: 1,697
+Karma: 72
+Re: Stephen's location photographs
+« Reply #127 on Mar 25, 2008, 5:53pm »
+Quote:
+I was thinking the same thing. That Spf's calculations did not have the Drone far enough away. But if the craft is that far away, won't the dimensions come out way larger? The size is already astounding!!
+Yes I agree, the distance is much greater than 700 yard I believe and that would make the drone much bigger too.
+Link to Post
+-
+Back to Top
+Logged
+Our lack of compassion stems from our inability to see deeply into the nature of things. -- Lama Surya Das
+He drew a circle that shut me out --
+Heretic, rebel, a thing to flout.
+But love and I had the wit to win:
+We drew a circle that took him in.
+-- Edwin Markham
+ufonaut
+Co-Administrator
+member is offline
+Joined: Feb 2006
+Gender: Male
+Posts: 1,761
+Location: Yorks/Lancs border, UK
+Karma: 14
+Re: Stephen's location photographs
+« Reply #128 on Mar 25, 2008, 6:13pm »
+Quote:
+Quote:
+Same area?
+speaking of which...
+in the original communication to lex @ c2c chad stated:
+"Location: I would prefer not to say for now. "
+but, in her latest wrap-up linda again states;
+"...Coast to Coast AM webmaster, Lex, received an email with six close-up images of an odd, dragonfly-shaped, aerial craft photographed in the Bakersfield, California, region"
+yet i don't see any reference other than the 2 communications chad had with c2c - chad never mentions location, nor can i find mention of chad contacting lmh.
+where\how did lmh come up with bakersfield, ca?
+i know we went over this before, but i can't remember.
+Lex told me recently that he forwarded the original email to LMH and that he also exchanged a few additional messages with Chad.
+It could be that LMH had exchanged a few emails with Chad or that Chad gave Lex the location privately.
+Link to Post
+-
+Back to Top
+Logged
+"Not only are we NOT! alone.... We have NEVER BEEN alone!"
+- Command Sgt Major Robert O Dean.
+ufonaut
+Co-Administrator
+member is offline
+Joined: Feb 2006
+Gender: Male
+Posts: 1,761
+Location: Yorks/Lancs border, UK
+Karma: 14
+Re: Stephen's location photographs
+« Reply #129 on Mar 25, 2008, 6:17pm »
+Quote:
+Quote:
+EXCELLENT WORK!!
+Now, wouldn't it be interesting t get some dimensions for the parts shown in the "PACL Q3-85 Inventory Review" ?
+I was just thinking the same thing.  I compared that inventory picture with a photo of my old squadron's flight line and figured the main ring to be 20 feet or close to it...  So the BB drone would easily be 70 feet or more.
+Tuna
+Any chance of posting that picture, plus your analysis, in a separate thread....? I'd really like to see it!
+Link to Post
+-
+Back to Top
+Logged
+"Not only are we NOT! alone.... We have NEVER BEEN alone!"
+- Command Sgt Major Robert O Dean.
+Mur
+Founding Contributor
+member is offline
+Barreled Baby!
+Joined: May 2007
+Gender: Male
+Posts: 6,258
+Location: CheeseSteakville
+Karma: 78
+Re: Stephen's location photographs
+« Reply #130 on Mar 25, 2008, 6:22pm »
+Quote:
+Quote:
+I was thinking the same thing. That Spf's calculations did not have the Drone far enough away. But if the craft is that far away, won't the dimensions come out way larger? The size is already astounding!!
+Yes I agree, the distance is much greater than 700 yard I believe and that would make the drone much bigger too.
+So if it is much bigger...it may not be a drone...it may have a pilot
+Link to Post
+-
+Back to Top
+Logged
+Formerly known as
+murnut
+Last 50 posts from All at OMF
+EXO-COMEDY
+MY EYES WONT DRY
+**
+MY EYES WONT DRY 2
+spf33
+Medal of Initiative Award
+member is offline
+Joined: May 2007
+Gender: Male
+Posts: 752
+Karma: 63
+Re: Stephen's location photographs
+« Reply #131 on Mar 25, 2008, 6:31pm »
+Quote:
+the distance is much greater than 700 yard I believe and that would make the drone much bigger too.
+much greater than half a mile?
+here's the drone @  half a mile - 300' wide x 147' high;
+Quote:
+Lex told me recently that he forwarded the original email to LMH and that he also exchanged a few additional messages with Chad.
+thank you for pointing this out.
+were these messages ever made public?
+Link to Post
+-
+Back to Top
+Logged
+davriver209
+Full Member
+member is offline
+Joined: May 2007
+Gender: Male
+Posts: 69
+Karma: 1
+Re: Stephen's location photographs
+« Reply #132 on Mar 25, 2008, 6:31pm »
+So now that this was found anyone might telling me where this is? I live near there, just let me know where and me and my mom, (both of us curious about this) and since Im on spring break maybe we can go in a couple of days. I just need to know where, and I can get pics, and maybe even look around. Tell me where to face. Hell I wouldnt mind doing a little investigating.
+Link to Post
+-
+Back to Top
+Logged
+ufonaut
+Co-Administrator
+member is offline
+Joined: Feb 2006
+Gender: Male
+Posts: 1,761
+Location: Yorks/Lancs border, UK
+Karma: 14
+Re: Stephen's location photographs
+« Reply #133 on Mar 25, 2008, 7:08pm »
+Quote:
+Quote:
+Lex told me recently that he forwarded the original email to LMH and that he also exchanged a few additional messages with Chad.
+thank you for pointing this out.
+were these messages ever made public?
+If you mean my exchange with Lex; No, but only because I didn't think they contained anything new, or  important. I'd only contacted him to ask permission to use Chad's images and messages in the OMRT Drone summary (work in progress).
+If you mean the additional exchanges between Lex and Chad - He told me:
+"I have posted the complete info he shared with me."
+I can only assume he considers the additional messages as either private, unimportant, or both.
+Link to Post
+-
+Back to Top
+Logged
+"Not only are we NOT! alone.... We have NEVER BEEN alone!"
+- Command Sgt Major Robert O Dean.
+elevenaugust
+Goldstar Contributer Award
+member is offline
+anagram
+Joined: May 2007
+Gender: Male
+Posts: 1,066
+Location: France
+Karma: 135
+Re: Stephen's location photographs
+« Reply #134 on Mar 25, 2008, 7:16pm »
+Quote:
+Quote:
+@spf33: How about using this composite in your calculations of drone size: fovsl2.jpg
+not sure i can.
+tom\jeffery(?)'s posted image is 640 x 510 @ 180 dpi or according to the exif 1200x957.
+dpreview
+lists the specs for the camera as:
+3072 x 2048, 2048 x 1360, 1536 x 1024
+so the image is apparently altered.
+i would need the unaltered image at the camera's native pixel aspect ratio.
+also note,  i did not take into account any vertical differences
+between the camera and the drone.  as far as the 3ds max sim
+is concerned they both rest on the same horizontal plane.
+@Spf33 and Nekitamo:
+Great work for the estimated size drone!!
+Here's a precision from "Tom" about the photograph i posted here:
+"The attached photo is cut from a 3072x original photo..I am looking for that image later tonight"
+Link to Post
+-
+Back to Top
+Logged
+Visit the
+Drone Research Team Website
+, a very friendly place to study the drone case!!
+«
+Page 9 of
+18
+»
+Jump to page
+0 && (document.getElementById('pageNo2')).value
+Go
+Forum Jump
+--------------------
+» Home
+--------------------
+» General
+--------------------
+- The 'OMies' - 2008
+- General Discussion
+- General Board Rules Regarding Posting
+- CHAT  (OMF Members Only)
+- VERY Special Announcements!
+- New Members, Welcome to OM
+- Archive
+--- UFO Flap of 'Fifty-Two / Beyond ALL doubt
+--- "Lunar Eclipse UFO" - Jeromy Staggs
+--- O'Hare UFO sighting
+- Polls
+--------------------
+» UFO Related Topics
+--------------------
+- UFO Reports
+- UK 'UFO Wave' 2008
+- Image Analysis
+- UFO News and Articles
+- Texas UFO sightings 2008
+- California Drone Images / CARET Documents.
+- Extraordinary UFO Cases
+--------------------
+» Disclosure Related Topics
+--------------------
+- United Nations Secret UFO Meeting
+- Exopolitics
+- Disclosure Initiative - 2010
+- "Show Time" - Disclosure, The 'Core Story' and Implications
+- Dan Smith's Board
+- SERPO
+--- SERPO INFORMATION - ARCHIVE
+- Seinu Disclosure
+---
+- Project Camelot
+- Ancient Mysteries, ET and the World's Religions
+--------------------
+» Topics Of Special Interest
+--------------------
+- John Lear
+- ENCOUNTERS
+- Paranormal, Crop Circles and Crypto-zoology
+--- Crop Circles
+- Secret Societies, Conspiracies, PTB, and Influence
+- Cutting Edge Science
+- Recommended / Upcoming Media
+- Progressive Scepticism
+- PSI, Personal Development, NDE and Spirituality
+--- Near Death Experiences
+--------------------
+»
+--------------------
+--------------------
+» OM Casts
+--------------------
+- OM Cast Information & Announcements
+- OM-Cast archives
+- OM Casts Main Discussion
+--------------------
+» Forum Member Blogs
+--------------------
+- Forum Member Blogs
+OMF Books and DVD's - CLICK HERE
+View my Guestmap
+Free Guestmaps by Bravenet.com
+www.freedomain.co.nr
+Web
+lucianarchy.proboards21.com
+Click Here To Make This Board Ad-Free
+This Board Hosted For FREE By
+ProBoards
+Get Your Own
+Free Message Board
+!

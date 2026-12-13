@@ -1,0 +1,557 @@
+Open Minds Forum - Isaac diagram analysis
+UFO Alien Disclosure Serpo Seinu Disclosure The Open Minds Forum
+drone ufo, drone, saladfingers, CARET, Isaac X, droneufo, Chad, C2C drone
+UFO Drone - CGI Video
+Open Minds Forum
+« Isaac diagram analysis »
+Welcome Guest.  Please
+Login
+or
+Register
+.
+Oct 18, 2007, 12:39pm
+[Home]
+[Help]
+[Search]
+[Calendar]
+[Login]
+[Register]
+Open Minds Forum
+::
+General
+::
+California Drone Images / CARET Documents.
+:: Isaac diagram analysis
+«
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+Page 15
+16
+17
+18
+»
+Author
+Topic: Isaac diagram analysis (Read 12,003 times)
+elevenaugust
+Goldstar Contributer Award
+member is
+online
+Total eclips
+Joined: May 2007
+Gender: Male
+Posts: 277
+Location: France
+Re: Isaac diagram analysis
+« Reply #210 on Aug 5, 2007, 2:16pm »
+Aug 5, 2007, 2:03pm
+,
+garuda
+wrote:
+we're waiting in suspense.
+Though, somehow, it's what I had expected: if indeed, as Isaac said, the meaning of the symbols depends on their context, wouldn't it be normal that the polyalphabetic encoding correlations of the symbols are inconclusive?
+Exactly, that would make it possible to conclude definitively with the cryptanalytic assumption, either to invalidate it and thus accredit the dires of Isaac, or to validate it and then .....
+Link to Post
+-
+Back to Top
+Logged
+kookypeanut
+Full Member
+member is offline
+Joined: Jul 2007
+Posts: 26
+Re: Isaac diagram analysis
+« Reply #211 on Aug 5, 2007, 3:17pm »
+Aug 2, 2007, 5:54pm
+,
+calikid
+wrote:
+Aug 2, 2007, 2:26am
+,
+kookypeanut
+wrote:
+For comparison (attn: calikid), I have used table 13 in this document
+ftp://ftp.cs.arizona.edu/reports/2004/TR04-11.pdf
+to calculate IC for java opcodes, we arrive at
+for all single opcodes:
+.0366
+for the top 45 digrams:
+~.0431
+for the top 45 trigrams:
+~.0264
+for the top 45 tetragrams:
+~.0243
+Note that the "top 45" are only dubious approximations, since I calculated them by naively plugging the values from the table into the formula, which would be the same as calculating them by first stripping out all n-grams not in the top 45 ngrams and then proceeding...so take them with a big grain of salt, I debated not including them at all.
+So the results of your data supports the conclusion that the symbols DO more closely correlate to a programming language than to a spoken language?
+CaliKid
+nice work
+Yes, if I understand the application of the IC value elevenaugust is referencing here is what this says:
+[~.053,~.08] Natural languages (more like [~.063,~.08] if we throw out Russian)
+.04358 Drone Symbols
+(?) .043 JVM 2-grams, after filtering out to include only the top 45...
+.0366 JVM opcodes
+And thus on a linear scale the drone symbols are closer to the JVM bytecode (about .007 away) than to any of the natural languages (.01 to russian, and more like ~.02 to all the others), and if we allow it included the drone IC is ~ the IC for the top 45 JVM 2-grams. However, things I don't know:
+(a, minor): is the JVM 2-gram figure meaningful enough to be useful?
+(b, major): what is the proper metric for measuring IC distance? is linear distance correct?
+(note: the IC here is referred to as kappa_p in other texts)
+In any case, the fact that the JVM opcodes have IC so measurably distinct from natural languages is a pleasant surprise for me, and the fact that the drone IC is close to the JVM opcodes is interesting. I've had a speculation for awhile that if the following are true:
+(a) those making the drones/the diagrams in teh caret docs/etc have a real theory behind how the documents are supposed to work
+(b) isaac is mostly telling the truth about what he knew, albeit in a vague and convoluted way
+we would then be best off looking for analogies with any of these programming languages:
+APL:
+http://en.wikipedia.org/wiki/APL_%28programming_language%29
+A+:
+http://en.wikipedia.org/wiki/A%2B_%28programming_language%29
+J:
+http://en.wikipedia.org/wiki/J_programming_language
+K:
+http://en.wikipedia.org/wiki/K_programming_language
+Factor:
+http://en.wikipedia.org/wiki/Factor_%28programming_language%29
+Joy:
+http://en.wikipedia.org/wiki/Joy_programming_language
+Forth:
+http://en.wikipedia.org/wiki/Forth_%28programming_language%29
+The JVM and CIL (.Net) bytecodes are somewhat similar, structurewise, to the above, at least as compared with many other languages, and so seem to be an ok proxy until someone finds representative corporii of source code in some of the above languages.
+Link to Post
+-
+Back to Top
+Logged
+arlingtonacid
+Full Member
+member is offline
+"What ever... what ever Pai Mei says... obey!  If you flash him a defiant eye he'll snatch it out!"
+Joined: Jul 2007
+Posts: 28
+Location: Mid-Ocean
+Re: Isaac diagram analysis
+« Reply #212 on Aug 6, 2007, 11:33pm »
+You might want to take a peek at the following:
+http://radar.oreilly.com/archives/2007/08/code_looks_like.html
+I don't know how this appears to you, but it seems pretty relevant to me.  The implication is that legal language is structured very much like programming code.  The text of our diagram may be a language that is used in a very different way than what we're accustomed to.  It could, in fact, represent a series of "laws" regarding the usage of the drones (and I don't really mean that in the sense of "restrictions").  I'm not articulating this well....am I making any sense?  How would aliens interpret a control panel of a human-built machine, seen for the first time?
+Link to Post
+-
+Back to Top
+Logged
+perfer et obdura; dolor hic tibi proderit olim
+Real-OR-Hoax
+Junior Member
+member is offline
+Joined: Jun 2007
+Gender: Female
+Posts: 11
+Location: Bay Area, CA, USA
+Re: Isaac diagram analysis
+« Reply #213 on Aug 7, 2007, 12:30am »
+This is an interesting discovery and in line with Isaac's description of micro-machines, which in fact levitate themselves:
+http://www.telegraph.co.uk/news/main.jhtml?xml=/news/2007/08/06/nlevitate106.xml
+Link to Post
+-
+Back to Top
+Logged
+arlingtonacid
+Full Member
+member is offline
+"What ever... what ever Pai Mei says... obey!  If you flash him a defiant eye he'll snatch it out!"
+Joined: Jul 2007
+Posts: 28
+Location: Mid-Ocean
+Re: Isaac diagram analysis
+« Reply #214 on Aug 7, 2007, 12:50am »
+Aug 7, 2007, 12:30am
+,
+Real-OR-Hoax
+wrote:
+This is an interesting discovery and in line with Isaac's description of micro-machines, which in fact levitate themselves:
+http://www.telegraph.co.uk/news/main.jhtml?xml=/news/2007/08/06/nlevitate106.xml
+(heh)......it always pays to read the thread!
+Link to Post
+-
+Back to Top
+Logged
+perfer et obdura; dolor hic tibi proderit olim
+Real-OR-Hoax
+Junior Member
+member is offline
+Joined: Jun 2007
+Gender: Female
+Posts: 11
+Location: Bay Area, CA, USA
+Re: Isaac diagram analysis
+« Reply #215 on Aug 7, 2007, 12:51am »
+I've read this thread and I didn't see any mention of this news item. Did I miss it?
+Link to Post
+-
+Back to Top
+Logged
+calikid
+Forum Peer-Group Member
+member is offline
+OOPArts
+Joined: Sept 2006
+Gender: Male
+Posts: 563
+Location: Sunny California
+Re: Isaac diagram analysis
+« Reply #216 on Aug 7, 2007, 1:32am »
+Aug 7, 2007, 12:51am
+,
+Real-OR-Hoax
+wrote:
+I've read this thread and I didn't see any mention of this news item. Did I miss it?
+Yes;
+Go
+Here
+No problem.  Just on another thread is all.
+Link to Post
+-
+Back to Top
+Logged
+The vast improvement to the human condition that the release of this information could result in is worth the efforts of everyone willing to participate.
+.:*~*:._.:*~*:._.:*~*:._.:*~*:._.:*~*:._.:*~*:._.:*~*:._.:*~*:._.:*~*:.
+arlingtonacid
+Full Member
+member is offline
+"What ever... what ever Pai Mei says... obey!  If you flash him a defiant eye he'll snatch it out!"
+Joined: Jul 2007
+Posts: 28
+Location: Mid-Ocean
+Re: Isaac diagram analysis
+« Reply #217 on Aug 7, 2007, 9:47am »
+Aug 7, 2007, 12:51am
+,
+Real-OR-Hoax
+wrote:
+I've read this thread and I didn't see any mention of this news item. Did I miss it?
+I think you may have misunderstood my intent.  I was just noting that new, sometimes important information is posted and it pays to keep checking in!  Someone recently mentioned "drone doldrums" and I've been noticing it myself.
+Link to Post
+-
+Back to Top
+Logged
+perfer et obdura; dolor hic tibi proderit olim
+onthefence
+Medal of Initiative Award
+member is offline
+Joined: May 2007
+Gender: Male
+Posts: 563
+Re: Isaac diagram analysis
+« Reply #218 on Aug 7, 2007, 2:23pm »
+Aug 7, 2007, 12:30am
+,
+Real-OR-Hoax
+wrote:
+This is an interesting discovery and in line with Isaac's description of micro-machines, which in fact levitate themselves:
+http://www.telegraph.co.uk/news/main.jhtml?xml=/news/2007/08/06/nlevitate106.xml
+Thanks for that Link RoH and calikid.
+Apparently the
+Casimir effect
+is only active in tiny distances 10 nm. It's too bad the article was matched up with the magnetic
+Levitron
+device image as if they are the same thing.
+Surely this Casimir study will hold more in the future, I think it's a very interesting discovery!
+Link to Post
+-
+Back to Top
+Logged
+"Only the puny secrets need protecting. Big discoveries are protected by public incredulity." Marshall McLuhan
+leviathan66
+Guest
+Re: Isaac diagram analysis
+« Reply #219 on Aug 7, 2007, 2:40pm »
+The Casamir Effect is an old discovery and may have links to the Great Nikola Tesla.  This effect ia another indicator that nature does not play by humankind's rules.
+Link to Post
+-
+Back to Top
+Logged
+elevenaugust
+Goldstar Contributer Award
+member is
+online
+Total eclips
+Joined: May 2007
+Gender: Male
+Posts: 277
+Location: France
+Re: Isaac diagram analysis
+« Reply #220 on Aug 8, 2007, 6:41am »
+7)
+THE "BAR-CODES"
+-
+Comparison
+-
+NOTES:
+All the "bars-codes" are not represented, those three "Child Junctions" is identical.
+There is numerous resemblances between " Compound Junction, Rotary Junction " 1 and 2 and "Child Junction".
+On the other hand, no resemblance with "Diffuser" and " Rotary Junction " 3.
+The smallest sequence of " Rotary Junction " 3 constituted by an isolated bar followed by about ten bars of the same size, repeats five times at regular intervals.
+-
+Hypotheses about connections between "bar-codes" and nodes
+Next post
+Link to Post
+-
+Back to Top
+Logged
+elevenaugust
+Goldstar Contributer Award
+member is
+online
+Total eclips
+Joined: May 2007
+Gender: Male
+Posts: 277
+Location: France
+Re: Isaac diagram analysis
+« Reply #221 on Aug 10, 2007, 9:24pm »
+Hi all!
+I would not like to appear tedious with my cryptanalytic theory, but I found something on Internet very strange.
+On Internet site of Bob Jenkins (cryptologist, inter alia) exists a page on a complex system generating random numbers, used by the professional cryptologists.
+This generator has a name which we all know:
+ISAAC
+. Which is the abbreviation of �
+Indirection, Shift, Accumulate, Add, and Count
+�.
+This page was written between 1993 and 1996.
+The author created ISAAC (in 1998) in order to put to the test his counterparts cryptographes, which were to try �to break� the code of ISAAC, in order to prove his vulnerability.
+Mr Jenkins said this year: "
+ISAAC hasn't been broken since it was published 9 years ago
+"  (in 1998)
+There are some strange coincidences
+:
+FIRST
+- ISAAC generates 32-bit random numbers. Averaged out, it requires
+18.75
+machine cycles to generate each 32-bit value.
+18
+is the number of symbols on the diagram (without flipped)
+SECOND
+- some specialists translated ISAAC into data processing language
+* Pierre Abbat has implemented ISAAC in
+Forth
+(local copy).
+* Quinn Tyler Jackson translated it to
+C++
+.
+* Greg Vigneault has implemented it in
+Modula-2
+, a language that doesn't support bit operations! (local copy)
+* Sebastien Sauvage translated it into
+Delphi
+(local copy).
+* John L. Allen translated it into
+Perl
+.
+* Daniel Berlin produced a
+Java
+implementation that I haven't got around to checking yet.
+* Marv Schwartz translated Isaac into
+C#
+.
+* I translated it into Java, as well. It had a bug for a long time that made it initialize differently than the C version, but Paul w.ankadia pointed it out and I fixed it (Sept 30 2005).
+* Kenneth Ives translated it into
+Visual Basic
+, with tests.
+* Doug Hoyte translated it into
+Haskell
+(local copy).
+That would be interesting for Calikid and Kookypeanut. The relation with data-processing programming is obvious....
+THIRD
+- The first cryptographic reference on the subject of the irreversible random number generator is the following one:
+V. F. Kolchin, "Random Mappings", Optimization Software Inc., New York
+1986.
+..... doesn't this date point out anything to you??
+The pages are very technical and complex, because it is about high level cryptography, however here the url:
+http://www.burtleburtle.net/bob/rand/isaacafa.html
+http://www.burtleburtle.net/bob/rand/isaac.html#ISAACcode
+Before doing any assumption, I let to you take note of the subject and deliver your opinion...
+Cheers
+«
+Last Edit:
+Aug 11, 2007, 9:58am by
+elevenaugust
+»
+Link to Post
+-
+Back to Top
+Logged
+Kris
+Member of Valued Recognition
+member is offline
+:� P
+Joined: May 2007
+Gender: Male
+Posts: 629
+Location: UK
+Re: Isaac diagram analysis
+« Reply #222 on Aug 10, 2007, 10:41pm »
+That is very interesting indeed. I'm not entirely sure what the implications of this are however.
+The drone language (as a hoax) is based upon this crypted code, so therefore it can never be broken, but still shows form.
+Or, the drones inspired the crypt. Or... something else
+There is quite a bit of info on it out there after a search.
+putting ISAAC & 32 bit into google turns up a number of pages.
+Link to Post
+-
+Back to Top
+Logged
+The Drone music video is available at last! Make sure you have Divx installed, from
+www.divx.com
+, and then download the video here>>>
+http://www.divshare.com/download/2148905-d71
+and enjoy! Alternative hi-res download here>>>>
+http://stage6.divx.com/user/hazuka/video/1689213/Drone---Strange-Craft-Music-Video
+garuda
+Moderator
+Medal of Initiative Award
+member is offline
+Dare to know!
+Joined: Dec 2006
+Posts: 773
+Location: two trees away from tarzan
+Re: Isaac diagram analysis
+« Reply #223 on Aug 11, 2007, 5:32am »
+Hi 11August (that's today!)
+That is an interesting find indeed, with some coincidences that draw attention!
+Link to Post
+-
+Back to Top
+Logged
+Nothing is more dangerous than an idea when it's the only one you have - Emile Chartier
+elevenaugust
+Goldstar Contributer Award
+member is
+online
+Total eclips
+Joined: May 2007
+Gender: Male
+Posts: 277
+Location: France
+Re: Isaac diagram analysis
+« Reply #224 on Aug 11, 2007, 6:58am »
+Quoting myself:
+"[...]some specialists translated ISAAC into data processing language
+[i] * Pierre Abbat has implemented ISAAC in
+Forth
+(local copy).
+* Quinn Tyler Jackson translated it to
+C++
+.
+* Greg Vigneault has implemented it in
+Modula-2
+, a language that doesn't support bit operations! (local copy)
+* Sebastien Sauvage translated it into
+Delphi
+(local copy).
+* John L. Allen translated it into
+Perl
+.
+* Daniel Berlin produced a
+Java
+implementation that I haven't got around to checking yet.
+* Marv Schwartz translated Isaac into
+C#
+.
+* I translated it into Java, as well. It had a bug for a long time that made it initialize differently than the C version, but
+Paul Tacitus Monroeadia
+pointed it out and I fixed it (Sept 30 2005)."
+hUh??.....
+Someone playing game with me or what??
+The real name of the cryptologist is PAUL W.A.N.K.A.D.I.A and not Paul Tacitus Monroeadia.
+The name "W.A.N.K.A." is translate by "Tacitus Monroe" automatically, everywhere i write it here. What does that mean???
+I don't know nothing about Serpo story, but Nemo said to me that this guy "Tacitus Monroe" is involved in this story!!
+This story has nothing to do with the drone story, no?? So what??
+Admin, can you explain this, please???
+Link to Post
+-
+Back to Top
+Logged
+«
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+Page 15
+16
+17
+18
+»
+Forum Jump
+--------------------
+» Home
+--------------------
+» General
+--------------------
+- "Lunar Eclipse UFO" By: Jeromy Staggs
+- California Drone Images / CARET Documents.
+- The Core Story
+- "Show Time"? - Disclosure, Dan Smith
+- Dan Smith's Board
+- UFO/ Alien / Exobiology
+- O'Hare UFO sighting
+- SERPO
+--- SERPO INFORMATION - ARCHIVE
+- Seinu Disclosure
+- Project Camelot
+- Exopolitics
+- The Bonesian Universe
+- John Lear
+- Disclosure, ET, Spiritualism & Religion
+- UFO Flap of 'Fifty-Two / Beyond ALL doubt
+- PSI
+- Paranormal Discussion
+- ENCOUNTERS
+- Progressive Scepticism
+- Recommended watching / listening
+- Polls
+- General Forum discussion
+- General Board Rules Regarding Posting
+--------------------
+» Forum Member Blogs
+--------------------
+- Forum Member Blogs
+--------------------
+» OM Casts
+--------------------
+- OM Cast Information & Announcements
+- OM-Cast archives
+- OM Casts Main Discussion
+--------------------
+» Hosted Video of the moment
+--------------------
+- Current hosted video - Screen 1
+- Current hosted video - Screen 2
+- Current hosted video - Screen 3
+- Current hosted video - Screen 4
+--------------------
+»
+--------------------
+View my Guestmap
+Free Guestmaps by Bravenet.com
+Web
+lucianarchy.proboards21.com
+Click Here To Make This Board Ad-Free
+This Board Hosted For FREE By
+ProBoards
+Get Your Own
+Free Message Board
+!

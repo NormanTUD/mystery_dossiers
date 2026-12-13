@@ -1,0 +1,259 @@
+Open Minds Forum - More EXIF anomalies
+UFO Alien Disclosure Serpo Seinu Disclosure The Open Minds Forum
+drone ufo, drone, saladfingers, CARET, Isaac X, droneufo, Chad, C2C drone
+UFO Drone - CGI Video
+Open Minds Forum
+« More EXIF anomalies »
+Welcome Guest.  Please
+Login
+or
+Register
+.
+Oct 18, 2007, 12:38pm
+[Home]
+[Help]
+[Search]
+[Calendar]
+[Login]
+[Register]
+Open Minds Forum
+::
+General
+::
+California Drone Images / CARET Documents.
+:: More EXIF anomalies
+«
+1
+2
+3
+4
+5
+6
+7
+Page 8
+Author
+Topic: More EXIF anomalies (Read 2,404 times)
+Kris
+Member of Valued Recognition
+member is offline
+:� P
+Joined: May 2007
+Gender: Male
+Posts: 629
+Location: UK
+Re: More EXIF anomalies
+« Reply #105 on Aug 29, 2007, 5:33pm »
+Top left? I can't see anything top right... In the top left there are two dark marks though.
+If you mean these, I don't think they are tire tracks at all. If they were, then the gap between the concrete slabs would have to be as wide as a tire themselves. i don't see that being right. I'd say that they are more likely just more scrapes/dents in the concrete. What do you think?
+Is that the marks you meant?
+Link to Post
+-
+Back to Top
+Logged
+The Drone music video is available at last! Make sure you have Divx installed, from
+www.divx.com
+, and then download the video here>>>
+http://www.divshare.com/download/2148905-d71
+and enjoy! Alternative hi-res download here>>>>
+http://stage6.divx.com/user/hazuka/video/1689213/Drone---Strange-Craft-Music-Video
+elevenaugust
+Goldstar Contributer Award
+member is
+online
+Total eclips
+Joined: May 2007
+Gender: Male
+Posts: 277
+Location: France
+Re: More EXIF anomalies
+« Reply #106 on Aug 29, 2007, 6:03pm »
+Aug 29, 2007, 5:33pm
+,
+Kris
+wrote:
+Top left? I can't see anything top right... In the top left there are two dark marks though.
+If you mean these, I don't think they are tire tracks at all. If they were, then the gap between the concrete slabs would have to be as wide as a tire themselves. i don't see that being right. I'd say that they are more likely just more scrapes/dents in the concrete. What do you think?
+Is that the marks you meant?
+Oups sorry, yes top left.
+I thought that could be tire tracks, to check it would be necessary to be able to find an image of carriage of transport of luggage for example, in order to check spacing between the tires.
+In all the case, that cannot be traces of a heavy machine, with a double axle, the traces would be brought closer indeed.
+Perhaps you are right, it's maybe more likely just more scrapes/dents in the concrete, but the color is not the same as the straight lines which you mentioned before.
+So??
+Link to Post
+-
+Back to Top
+Logged
+ottoth
+Forum Peer-Group Member
+member is offline
+Interfering with the drone business since 2007
+Joined: Jul 2007
+Gender: Male
+Posts: 193
+Re: More EXIF anomalies
+« Reply #107 on Aug 29, 2007, 6:11pm »
+Aug 29, 2007, 2:02pm
+,
+Kris
+wrote:
+But I only find one place where the line deviates from its path (in the red circle.. the red line. All of the others are straight. They also dont stop at the ring, and follow straight through.
+I redid my analysis.  I still see three breaking points, the third one being where the two lines cross, so there may in fact be four breaking points.
+Here is a high-resolution picture:
+http://otto.ouvaton.org/rants/i-m-repeating-again-that-inventory-has-fishing-lines.jpeg
+To reproduce this result, you must load the picture in a vector drawing program, trace lines over the white streaks where you see them, then extend them.  It's otherwise difficult to spot.
+Quote:
+There are also other lines on the image that are no where near the rings. I think it would be a far more realistic conclusion, that these marks are not bends in the paper (as they don't go through the rings) but simply marks on the concrete where something has been dragged.
+That they are not bends in the paper is obvious.
+They could be marks on the concrete but then why do they bend precisely like this?  Also, one of the mark meets the expansion joint without denting the corner of the concrete tiles as would be expected if you were dragging something.
+Quote:
+I mean, if it was suspension wires, then that would be a pretty dumb mistake to make, and after all that effort involved in building the drone models (weeks of work) then why would they leave them in for every one to see?
+Simple, maybe it did not occur to them that someone would make such an argument.  After all, they are not perfect, they made many mistakes.
+Here is my scenario.
+They decided to do the PACL documents after they shot the Big Basin pictures. However the drone was already broken or disposed of.  Yet, they wanted to irrefutably connect their pictures with the PACL documents.  Hence they used one picture they took while building the model.  This picture was not intended to be released as part of the hoax, but it was good enough.
+That's why it looks haphazard, dirty ground, etc.
+Maybe they Photoshopped it.  The half-toning would mask any traces.
+However I find the shadows interesting.  They are both diffuse and sharp.  That would require a point light source and an ambient lightsource.  Maybe this is a trace of CG after all?  Or they took the shot outside but added a light for better illumination...
+«
+Last Edit:
+Aug 29, 2007, 6:12pm by
+ottoth
+»
+Link to Post
+-
+Back to Top
+Logged
+jtp
+Full Member
+member is offline
+Joined: Jul 2007
+Posts: 40
+Re: More EXIF anomalies
+« Reply #108 on Aug 30, 2007, 11:41am »
+Perhaps it's foolish of me to engage in this debate, but here's a piece of evidenece that challenges at least the theory that the drones were created using CGI. I was about to post it to the "Request for drone evidence" thread but it was just locked...
+The following is a detail from one of Chad's images:
+Notice the slightly bluish color of drone's outline. What could cause this? Perhaps the reason can be understood better if we look at the image channel by channel:
+Now it's quite clear that the outline of the drone seems to shrink when looking at it through green and blue color channels. This seems to be an artifact caused by the overexposure of the sky.
+Remember that the real color of sky is blue even though it is overexposed to look almost white, so the blooming effect due to the overexposure should be strongest in the blue channel - just like what seems to be the case here. So, either the drone was really in the picture when it was taken or the hoaxer worked with an image with a significantly higher dynamic range than seen here.
+Or perhaps the hoaxer just shrank the outline of the drone in the blue and green channels when he composited it to the photograph? This seems not to be the case, however. If you look at the circled area in the following picture, you can see that the shrinking of the outline is not uniform in that spot. This seems to be due to the top of the wire-looking attachment that just peeks above the "wing" of the drone.
+Also, note that these effects of overexposure are stronger near the bottom of the image, where the overexposure is greater.
+No doubt an experienced CGI hoaxer could do all this, but it would imply that some very elaborate image processing was used.
+Link to Post
+-
+Back to Top
+Logged
+etherian
+Forum Peer-Group Member
+member is offline
+Open my MIND, Baby!
+Joined: Jul 2007
+Posts: 478
+Re: More EXIF anomalies
+« Reply #109 on Aug 30, 2007, 6:46pm »
+I hate to bring this up again, but here goes. Can anyone eplain to me why the shadows on a gray metal drone be darker than the dark part of the green leaves on the blossomed plant in the color picture? The shadows should be lighter, one because of object color, and two, because it is in the sky and should be picking up more backscatter than the leaves that are down low.
+The explanation that comes to me again is, that the drone is closer to the eye(camera) than those leaves and flowers.
+Link to Post
+-
+Back to Top
+Logged
+woy
+Senior Member
+member is offline
+http://www.google.com/search?h l=en&q=ghandi+ignore+laugh+figh t+win&btnG=Google+Search
+Joined: Sept 2007
+Posts: 136
+Re: More EXIF anomalies
+« Reply #110 on Oct 14, 2007, 7:04am »
+did anyone look at the exif data of the LAP documents?
+sorry if i missed it in thread
+Link to Post
+-
+Back to Top
+Logged
+"The Petty and the Small
+Are overcome with gall
+When Genius, having faltered, fails to fall." ~Stanislaw Lem
+woy
+Senior Member
+member is offline
+http://www.google.com/search?h l=en&q=ghandi+ignore+laugh+figh t+win&btnG=Google+Search
+Joined: Sept 2007
+Posts: 136
+Re: More EXIF anomalies
+« Reply #111 on Oct 14, 2007, 7:38am »
+oic, no exif at all on document jpgs
+Link to Post
+-
+Back to Top
+Logged
+"The Petty and the Small
+Are overcome with gall
+When Genius, having faltered, fails to fall." ~Stanislaw Lem
+«
+1
+2
+3
+4
+5
+6
+7
+Page 8
+Forum Jump
+--------------------
+» Home
+--------------------
+» General
+--------------------
+- "Lunar Eclipse UFO" By: Jeromy Staggs
+- California Drone Images / CARET Documents.
+- The Core Story
+- "Show Time"? - Disclosure, Dan Smith
+- Dan Smith's Board
+- UFO/ Alien / Exobiology
+- O'Hare UFO sighting
+- SERPO
+--- SERPO INFORMATION - ARCHIVE
+- Seinu Disclosure
+- Project Camelot
+- Exopolitics
+- The Bonesian Universe
+- John Lear
+- Disclosure, ET, Spiritualism & Religion
+- UFO Flap of 'Fifty-Two / Beyond ALL doubt
+- PSI
+- Paranormal Discussion
+- ENCOUNTERS
+- Progressive Scepticism
+- Recommended watching / listening
+- Polls
+- General Forum discussion
+- General Board Rules Regarding Posting
+--------------------
+» Forum Member Blogs
+--------------------
+- Forum Member Blogs
+--------------------
+» OM Casts
+--------------------
+- OM Cast Information & Announcements
+- OM-Cast archives
+- OM Casts Main Discussion
+--------------------
+» Hosted Video of the moment
+--------------------
+- Current hosted video - Screen 1
+- Current hosted video - Screen 2
+- Current hosted video - Screen 3
+- Current hosted video - Screen 4
+--------------------
+»
+--------------------
+View my Guestmap
+Free Guestmaps by Bravenet.com
+Web
+lucianarchy.proboards21.com
+Click Here To Make This Board Ad-Free
+This Board Hosted For FREE By
+ProBoards
+Get Your Own
+Free Message Board
+!

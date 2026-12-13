@@ -1,0 +1,469 @@
+Open Minds Forum - DRONE MODEL by HPO
+UFO Alien Disclosure Serpo Seinu Disclosure The Open Minds Forum
+Open Minds Forum
+« DRONE MODEL by HPO »
+Welcome Guest.  Please
+Login
+or
+Register
+.
+Jan 6, 2009, 8:55am
+drone ufo, drone, saladfingers, CARET, Isaac X, droneufo, Chad, C2C drone
+TK Davis Investigations
+Open Minds Forum
+::
+UFO Related Topics
+::
+California Drone Images / CARET Documents.
+:: DRONE MODEL by HPO
+«
+Page 6 of
+8
+»
+Jump to page
+0 && (document.getElementById('pageNo1')).value
+Go
+Author
+Topic: DRONE MODEL by HPO (Read 3,702 times)
+jeddyhi
+Goldstar Contributer Award
+Forum Co-Founder
+member is offline
+Joined: Nov 2008
+Gender: Male
+Posts: 3,417
+Location: Ohio, USA
+Karma: 13
+Re: DRONE MODEL by HPO
+« Reply #75 on Nov 3, 2008, 8:10pm »
+Nov 3, 2008, 7:53pm
+,
+enlightenedseeker
+wrote:
+so can someone  run by us again what the purpose and goal would be
+for this excercise. I do not think that nice as HPOs model is, that we are talking about
+neutral parties, both are DRT centric, and we already have seen how exif data has been manipulated, and
+gracious as spf33 gesture is, that also is not an unbiased either, if the past record is any indicator.
+So again , we put ourselves in the waiting mode..
+.arent the results of what we see with the model sufficient?
+I would like therefore to know what the goal would be..other than keeping
+the buzz alive that makes it worthwhile waiting for or make this less a hoax. I just want to be on the same page..
+Thanx
+As I understand it, the goal is to test how accurate a 3D program is at lighting objects artificially.
+We know that the model is a real world object being lit by the sun. Duplicating the model pic in CG and then matching the lighting source to the actual specifics can let us know how good or faulty previous studies have been.
+Am I understanding this correctly?
+Link to Post
+-
+Back to Top
+Logged
+"Some of us want to talk about it, and some of us don't. Some of us want to cry about it once in a while, and some of us won't. But it's all there,"   -Donald George, WWII Veteran at the Jerry L. Pettis Memorial Veterans Medical Center in Loma Linda, California. November, 2008
+hpo
+Full Member
+member is offline
+Joined: Jun 2007
+Gender: Male
+Posts: 70
+Location: The netherlands
+Karma: 17
+Re: DRONE MODEL by HPO
+« Reply #76 on Nov 3, 2008, 8:11pm »
+Nov 3, 2008, 7:50pm
+,
+Dragonfire
+wrote:
+HPO,
+I may have missed it, but how much time did you actually put into making your model?
+Hi dragonfire, well most of the time went into drawing the CAD Model (designing the constructions for easy assembly),  after that it was waiting for some free machine time on the Rapid Prototype machines in between the customer jobs, that took a while.
+The actual work on the physical model is about a week I guess, I didn't count the time really.
+Link to Post
+-
+Back to Top
+Logged
+hpo
+Full Member
+member is offline
+Joined: Jun 2007
+Gender: Male
+Posts: 70
+Location: The netherlands
+Karma: 17
+Re: DRONE MODEL by HPO
+« Reply #77 on Nov 3, 2008, 8:22pm »
+Nov 3, 2008, 8:03pm
+,
+spf33
+wrote:
+Nov 3, 2008, 7:29pm
+,
+hpo
+wrote:
+The exact lenght of the drone is 68 cm from tip to tip, and the distance from camera to object is 120 cm
+excellent, thanks for the info hpo.
+ok, even just quickly throwing together a new scene with the provided specs, i can tell most recent version of your 3d model that i am using has changed a bit from the model used in the photo.
+the most recent version i have of your model is dated 6-9-2008 11:24pm.
+can you supply the most recent mesh?
+Can you tell me what changes you mean, because some of the changes are only in the physical model like different text and a longer first wire on the smaller arms.
+Edit: never mind your file is indeed an older one, just checked it,.... you got mail.
+«
+Last Edit:
+Nov 3, 2008, 8:55pm by
+hpo
+»
+Link to Post
+-
+Back to Top
+Logged
+spf33
+Medal of Initiative Award
+member is offline
+Joined: May 2007
+Gender: Male
+Posts: 752
+Karma: 63
+Re: DRONE MODEL by HPO
+« Reply #78 on Nov 3, 2008, 9:23pm »
+Nov 3, 2008, 8:22pm
+,
+hpo
+wrote:
+Edit: never mind your file is indeed an older one, just checked it,.... you got mail.
+thanks!
+also, the gmt+2 thing is confusing to me.
+the exif data says 5:27pm, so i'm thinking that's all i need to input?
+using daylight savings checkbox?  hmmm.
+obviously, i'm doing something wrong because max calculates the sun below the horizon for this time\location.
+Link to Post
+-
+Back to Top
+Logged
+hpo
+Full Member
+member is offline
+Joined: Jun 2007
+Gender: Male
+Posts: 70
+Location: The netherlands
+Karma: 17
+Re: DRONE MODEL by HPO
+« Reply #79 on Nov 3, 2008, 9:31pm »
+Put time zone on 1, that plus daylight saving time will give you GMT +2
+Link to Post
+-
+Back to Top
+Logged
+siddreader
+Long term Peer-Group Member
+member is offline
+Joined: Jul 2008
+Gender: Male
+Posts: 331
+Karma: 106
+Re: DRONE MODEL by HPO
+« Reply #80 on Nov 3, 2008, 9:42pm »
+I'm not sure about the Netherlands. But we just changed summertime/wintertime over here...
+Link to Post
+-
+Back to Top
+Logged
+hpo
+Full Member
+member is offline
+Joined: Jun 2007
+Gender: Male
+Posts: 70
+Location: The netherlands
+Karma: 17
+Re: DRONE MODEL by HPO
+« Reply #81 on Nov 3, 2008, 9:44pm »
+Yup, we also did, check the date the photo was taken
+Link to Post
+-
+Back to Top
+Logged
+spf33
+Medal of Initiative Award
+member is offline
+Joined: May 2007
+Gender: Male
+Posts: 752
+Karma: 63
+Re: DRONE MODEL by HPO
+« Reply #82 on Nov 3, 2008, 10:09pm »
+ok,  lacking the patience to refine this at the single digit pixel level, but here are the quick and dirty results:
+this example is just to illustrate rough position and sunlight\shadow study.
+subtleties such as fstop\aperture settings to be tested later.
+fairly certain with more tweaking the 3d render could match the photo even closer.
+«
+Last Edit:
+Nov 3, 2008, 10:11pm by
+spf33
+»
+Link to Post
+-
+Back to Top
+Logged
+Marvin
+Founding Contributor
+member is offline
+"To find truth, open your heart.       To find fact, open your mind."
+Joined: Oct 2007
+Gender: Male
+Posts: 984
+Location: Heart of America
+Karma: 103
+Re: DRONE MODEL by HPO
+« Reply #83 on Nov 3, 2008, 11:36pm »
+Nov 3, 2008, 10:09pm
+,
+spf33
+wrote:
+ok,  lacking the patience to refine this at the single digit pixel level, but here are the quick and dirty results:
+this example is just to illustrate rough position and sunlight\shadow study.
+subtleties such as fstop\aperture settings to be tested later.
+fairly certain with more tweaking the 3d render could match the photo even closer.
+Great work SPF33!  An exalt to you!
+Maybe 1111 is correct... I notice you render has the dark "inter" torus like Raj... and is not illuminated like HPO's model.  It may have to do with the passes as he said (not that I doubted you 1111
+).
+Link to Post
+-
+Back to Top
+Logged
+Oh Goody! My Illudiom Pew36 Explosive Space Modulator!
+"You naughty earth specimens!"
+Dragonfire
+Moderator
+member is offline
+Keep your C10H12N2O flowing
+Joined: Apr 2006
+Posts: 3,535
+Location: Closer than you think
+Karma: 31
+Re: DRONE MODEL by HPO
+« Reply #84 on Nov 4, 2008, 2:09am »
+Nov 3, 2008, 8:11pm
+,
+hpo
+wrote:
+Nov 3, 2008, 7:50pm
+,
+Dragonfire
+wrote:
+HPO,
+I may have missed it, but how much time did you actually put into making your model?
+Hi dragonfire, well most of the time went into drawing the CAD Model (designing the constructions for easy assembly),  after that it was waiting for some free machine time on the Rapid Prototype machines in between the customer jobs, that took a while.
+The actual work on the physical model is about a week I guess, I didn't count the time really.
+Thanks. My thoughts went back to the beginning when the questions (or answers) were about time and what it might take to "create" a drone. In the scheme of things so far, that is not that much time considering the outcome.
+Link to Post
+-
+Back to Top
+Logged
+If your not part of the solution, Your part of the precipitate.
+spf33
+Medal of Initiative Award
+member is offline
+Joined: May 2007
+Gender: Male
+Posts: 752
+Karma: 63
+Re: DRONE MODEL by HPO
+« Reply #85 on Nov 4, 2008, 3:49am »
+Nov 3, 2008, 11:36pm
+,
+Marvin
+wrote:
+I notice you render has the dark "inter" torus like Raj... and is not illuminated like HPO's model.  It may have to do with the passes...
+sure. could be the results of lower quality rendering settings.
+in the render the missing highlight on the lower inner lip on the torus could be due to geometry positional errors when trying to match the photo. have to look at it more.
+also notice the pandas\nubs\whatever cast shadows in hpo's photo and not so much in the render and not so much in raj's pict16.
+so i'd like to see what tightening up the position of the drone and rendering with even higher quality settings looks like.
+pretty cool to see much correlation between the 2 already though...
+*hpo, where did you take distance measurements from?  from directly in front of the camera lens the to the bottom of the torus, arm, flaps, nubs?  or was this just rough estimate?  i'd like to ask you how far the camera was from the ground but i think it will be more interesting if i tell you!
+«
+Last Edit:
+Nov 4, 2008, 3:58am by
+spf33
+»
+Link to Post
+-
+Back to Top
+Logged
+hpo
+Full Member
+member is offline
+Joined: Jun 2007
+Gender: Male
+Posts: 70
+Location: The netherlands
+Karma: 17
+Re: DRONE MODEL by HPO
+« Reply #86 on Nov 4, 2008, 7:12am »
+Nov 4, 2008, 2:09am
+,
+Dragonfire
+wrote:
+Nov 3, 2008, 8:11pm
+,
+hpo
+wrote:
+Hi dragonfire, well most of the time went into drawing the CAD Model (designing the constructions for easy assembly),  after that it was waiting for some free machine time on the Rapid Prototype machines in between the customer jobs, that took a while.
+The actual work on the physical model is about a week I guess, I didn't count the time really.
+Thanks. My thoughts went back to the beginning when the questions (or answers) were about time and what it might take to "create" a drone. In the scheme of things so far, that is not that much time considering the outcome.
+No it isn't, but there are not that many people in this unique position as I am, I mean with access to these kind of machines.
+And I think when the original photo is done with a model, it has to be a bigger model then the one I made.
+My model has to many problems (like the antennas) that can be overcome with building it in a larger size. But a larger drone also has it's problems like the weight.
+Link to Post
+-
+Back to Top
+Logged
+45letters
+Member of Renown
+member is offline
+Joined: Sept 2007
+Gender: Male
+Posts: 484
+Location: Pacific NW
+Karma: 16
+Re: DRONE MODEL by HPO
+« Reply #87 on Nov 4, 2008, 7:28am »
+HPO, have you thought of adding any working componets to your model similar to JL Naudin's lifter experiments?
+Maybe it will actually levitate?
+http://jnaudin.free.fr/
+Link to Post
+-
+Back to Top
+Logged
+Patents Pending.
+ottoth
+Forum Peer-Group Member
+member is offline
+Interfering with the drone business since 2007
+Joined: Jul 2007
+Gender: Male
+Posts: 200
+Karma: 2
+Re: DRONE MODEL by HPO
+« Reply #88 on Nov 4, 2008, 11:24am »
+Nov 3, 2008, 8:10pm
+,
+jeddyhi
+wrote:
+We know that the model is a real world object being lit by the sun.
+I wouldn't say that.  The model itself seems to lack sharp shadows as would have been the case if really lit by the sun.  Read 1111's arguments.
+According to my double-shot theory, the model should be much closer to the ground, which makes it quite possible for it to be partially in the shadow and copiously illuminated by reflected light from the ground and surrounding objects.  This would explain the soft shadows.
+So we also need to test the case where the model is not in the full sun.
+Link to Post
+-
+Back to Top
+Logged
+Marvin
+Founding Contributor
+member is offline
+"To find truth, open your heart.       To find fact, open your mind."
+Joined: Oct 2007
+Gender: Male
+Posts: 984
+Location: Heart of America
+Karma: 103
+Re: DRONE MODEL by HPO
+« Reply #89 on Nov 4, 2008, 1:39pm »
+My concern is� are we trying too hard to reproduce the Raj photos, and do we have enough information to be reasonably sure of a real or hoax conclusion?
+There are a number of variables involved with the Raj photos� especially for the time of day the photos were taken.  There photos are very light/bright  for the solar angle.   There should be more �black� shadows in the Raj photos� but if you were unaware of the solar angle, one may think it was closer to noon time than evening.  Compare Raj�s photos to HPO�s photos that were posted on the first page of this thread.
+Raj16 and HPO model illuminated at about the same angle.
+Therefore, if we pursue this, we need to be aware:
+1.	Camera differences (and settings� obvious I know)
+2.	If Photoshopped, what tweaks may be made there.
+3.	If CGI is involved, what tweaks may be made there as well.
+For me, I would be looking for the �fingerprints� of CGI, if I were to believe that is final product of the drone.  I believe Kris and 1111 through experience have seen the signs, and now I am in that camp as well.  The original drone may have been a model that was scanned to create the CGI, but the shadows on the �inter� torus is a fingerprint on all of the drones (where you can see this).  One can reduce computer passes on CGI by using Photoshop to lighten or brighten the drone (which is why the fingerprint remains � the darkest shadows are in the torus and maybe seen in other odd places on the drone).   Then Photoshop is used to lighten the matrix photo to the drone, so the drone is not to light and would otherwise standout as being out of place (in the Raj case).
+Then the next question is who would have the �horsepower� (hardware and software) to generate the large and detailed CGI?  Are we talking about Industry, Colleges, or would a private party be able to afford this?  As a side note, the timing of Lev dropping off the radar� is interesting.
+Link to Post
+-
+Back to Top
+Logged
+Oh Goody! My Illudiom Pew36 Explosive Space Modulator!
+"You naughty earth specimens!"
+«
+Page 6 of
+8
+»
+Jump to page
+0 && (document.getElementById('pageNo2')).value
+Go
+Forum Jump
+--------------------
+» Home
+--------------------
+» General
+--------------------
+- The 'OMies' - 2008
+- General Discussion
+- General Board Rules Regarding Posting
+- CHAT  (OMF Members Only)
+- VERY Special Announcements!
+- New Members, Welcome to OM
+- Archive
+--- UFO Flap of 'Fifty-Two / Beyond ALL doubt
+--- "Lunar Eclipse UFO" - Jeromy Staggs
+--- O'Hare UFO sighting
+- Polls
+--------------------
+» UFO Related Topics
+--------------------
+- UFO Reports
+- UK 'UFO Wave' 2008
+- Image Analysis
+- UFO News and Articles
+- Texas UFO sightings 2008
+- California Drone Images / CARET Documents.
+- Extraordinary UFO Cases
+--------------------
+» Disclosure Related Topics
+--------------------
+- United Nations Secret UFO Meeting
+- Exopolitics
+- Disclosure Initiative - 2010
+- "Show Time" - Disclosure, The 'Core Story' and Implications
+- Dan Smith's Board
+- SERPO
+--- SERPO INFORMATION - ARCHIVE
+- Seinu Disclosure
+---
+- Project Camelot
+- Ancient Mysteries, ET and the World's Religions
+--------------------
+» Topics Of Special Interest
+--------------------
+- John Lear
+- ENCOUNTERS
+- Paranormal, Crop Circles and Crypto-zoology
+--- Crop Circles
+- Secret Societies, Conspiracies, PTB, and Influence
+- Cutting Edge Science
+- Recommended / Upcoming Media
+- Progressive Scepticism
+- PSI, Personal Development, NDE and Spirituality
+--- Near Death Experiences
+--------------------
+»
+--------------------
+--------------------
+» OM Casts
+--------------------
+- OM Cast Information & Announcements
+- OM-Cast archives
+- OM Casts Main Discussion
+--------------------
+» Forum Member Blogs
+--------------------
+- Forum Member Blogs
+OMF Books and DVD's - CLICK HERE
+View my Guestmap
+Free Guestmaps by Bravenet.com
+www.freedomain.co.nr
+Web
+lucianarchy.proboards21.com
+Click Here To Make This Board Ad-Free
+This Board Hosted For FREE By
+ProBoards
+Get Your Own
+Free Message Board
+!

@@ -1,0 +1,413 @@
+Open Minds Forum - Isaac diagram analysis
+UFO Alien Disclosure Serpo Seinu Disclosure The Open Minds Forum
+drone ufo, drone, saladfingers, CARET, Isaac X, droneufo, Chad, C2C drone
+UFO Drone - CGI Video
+Open Minds Forum
+« Isaac diagram analysis »
+Welcome Guest.  Please
+Login
+or
+Register
+.
+Oct 18, 2007, 12:37pm
+[Home]
+[Help]
+[Search]
+[Calendar]
+[Login]
+[Register]
+Open Minds Forum
+::
+General
+::
+California Drone Images / CARET Documents.
+:: Isaac diagram analysis
+«
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+Page 18
+Author
+Topic: Isaac diagram analysis (Read 12,000 times)
+woy
+Senior Member
+member is offline
+http://www.google.com/search?h l=en&q=ghandi+ignore+laugh+figh t+win&btnG=Google+Search
+Joined: Sept 2007
+Posts: 136
+Re: Isaac diagram analysis
+« Reply #255 on Oct 13, 2007, 8:24pm »
+we need some forensic tools like this
+IRUS: Image Retrieval Using Shape
+or this
+http://robotics.stanford.edu/~scohen/research/patterns/sedl-main.html
+or gsa image analyser
+or one of dozens of others
+im getting a bunch of them now
+(to fish out /sort out the barely visible characters)
+Link to Post
+-
+Back to Top
+Logged
+"The Petty and the Small
+Are overcome with gall
+When Genius, having faltered, fails to fall." ~Stanislaw Lem
+woy
+Senior Member
+member is offline
+http://www.google.com/search?h l=en&q=ghandi+ignore+laugh+figh t+win&btnG=Google+Search
+Joined: Sept 2007
+Posts: 136
+Re: Isaac diagram analysis
+« Reply #256 on Oct 14, 2007, 2:47am »
+yatsee!
+http://inperc.com/files/PixcavatorSDKSetup.exe
+this looks really promising
+Link to Post
+-
+Back to Top
+Logged
+"The Petty and the Small
+Are overcome with gall
+When Genius, having faltered, fails to fall." ~Stanislaw Lem
+woy
+Senior Member
+member is offline
+http://www.google.com/search?h l=en&q=ghandi+ignore+laugh+figh t+win&btnG=Google+Search
+Joined: Sept 2007
+Posts: 136
+Re: Isaac diagram analysis
+« Reply #257 on Yesterday at 1:28pm »
+hey elevenaugust
+no shape recognition yet, this is as high res as i could go with the hue variations
+any best guessers?
+Link to Post
+-
+Back to Top
+Logged
+"The Petty and the Small
+Are overcome with gall
+When Genius, having faltered, fails to fall." ~Stanislaw Lem
+woy
+Senior Member
+member is offline
+http://www.google.com/search?h l=en&q=ghandi+ignore+laugh+figh t+win&btnG=Google+Search
+Joined: Sept 2007
+Posts: 136
+Re: Isaac diagram analysis
+« Reply #258 on Yesterday at 2:40pm »
+ok that isn't the highest res i could do,
+thats just the highest res i can host it with hotlink so it displays on page
+hosting it at upload hut @ 66mb 1800 pixels wide
+link eta 25 min, ul now
+Link to Post
+-
+Back to Top
+Logged
+"The Petty and the Small
+Are overcome with gall
+When Genius, having faltered, fails to fall." ~Stanislaw Lem
+woy
+Senior Member
+member is offline
+http://www.google.com/search?h l=en&q=ghandi+ignore+laugh+figh t+win&btnG=Google+Search
+Joined: Sept 2007
+Posts: 136
+Re: Isaac diagram analysis
+« Reply #259 on Yesterday at 3:01pm »
+http://www.uploadhut.com/id57169/cheese-wheel1800.gif
+very large file, caution
+may take them a bit to host it, no dl link yet, file may need to propagate through their servers
+«
+Last Edit:
+Today
+at 12:20am by
+woy
+»
+Link to Post
+-
+Back to Top
+Logged
+"The Petty and the Small
+Are overcome with gall
+When Genius, having faltered, fails to fall." ~Stanislaw Lem
+sysconfig
+Senior Member
+member is offline
+Joined: Jul 2007
+Gender: Male
+Posts: 148
+Location: South Carolina USA,
+Re: Isaac diagram analysis
+« Reply #260 on Yesterday at 6:23pm »
+Its downloading woy..I think it likes me..:)
+Link to Post
+-
+Back to Top
+Logged
+hmm Are you really really sure about this?
+elevenaugust
+Goldstar Contributer Award
+member is
+online
+Total eclips
+Joined: May 2007
+Gender: Male
+Posts: 277
+Location: France
+Re: Isaac diagram analysis
+« Reply #261 on Yesterday at 7:46pm »
+@Woy: It's a great idea you had here!
+I see that you try "Child Junction" n�1
+Here's the report I have made three months ago:
+Where "FIRST" are the lines of the first "Child Junction"....
+His second line at this moment were not available....
+I'll try if I had time to read it with the large size file...
+A good test...
+11
+Link to Post
+-
+Back to Top
+Logged
+woy
+Senior Member
+member is offline
+http://www.google.com/search?h l=en&q=ghandi+ignore+laugh+figh t+win&btnG=Google+Search
+Joined: Sept 2007
+Posts: 136
+Re: Isaac diagram analysis
+« Reply #262 on
+Today
+at 12:57am »
+taking it through the hue variations then taking to greyscale/yellowscale
+def makes a few of them dead certain, where i had only seen a blob before, i see definite charactes by watching the shape change as it cycles, some color ranges sharpened it up considerably, red hues seem to blur the image, it was halfassed but it seemed to help a little
+do you have a margin marked copy of lap will all illegible lines highlit elevenaugust?
+im going to make a run at getting these shape recognition scripts past the shape learning
+i really should finish last few characters, author the ttf, one of the shape recog apps will accept font input, which would make the whole cataloging  easier
+btw i am going to cheat a bit on the font
+i used one char that was only in photos ( _
+and i'm planning on introducing 3 "questionable" number characters in order to have a full set of numbers in the font 0-9
+font i am making has arbitrary letter usage with my best associative guess as to what letter any character most closely resembles.
+my use of a-z though indisputably Wrong in terms of any CARET Code which may be concealing english words .... my arbitrary use can them be used to type out the gibberish and then try some real codebreaking attempts, base64 etc
+font authoring sucks, my bitmap and jpg src keeps getting garbled producing characters with slight distortions that require further bitmap editing :/
+gpita
+worthwhile in the end for me
+someone email some forensic shape recognition image analysis gurus
+we need to map the lap and clean it all up
+i wonder about the documents..  product of color printer? color scanner or cam used to image b/w originals?
+involving further messing with it: playing with individual frames of the most resent gif : jacking contrast, reducing bright, etc, are yielding some nice results, almost every char i have studied carefully is gettable
+«
+Last Edit:
+Today
+at 1:22am by
+woy
+»
+Link to Post
+-
+Back to Top
+Logged
+"The Petty and the Small
+Are overcome with gall
+When Genius, having faltered, fails to fall." ~Stanislaw Lem
+woy
+Senior Member
+member is offline
+http://www.google.com/search?h l=en&q=ghandi+ignore+laugh+figh t+win&btnG=Google+Search
+Joined: Sept 2007
+Posts: 136
+Re: Isaac diagram analysis
+« Reply #263 on
+Today
+at 1:47am »
+uuploadhut needs to get their chit together, the hosting on both big files so far is intermittent at best, nome of their uploads seem to be working atm
+Link to Post
+-
+Back to Top
+Logged
+"The Petty and the Small
+Are overcome with gall
+When Genius, having faltered, fails to fall." ~Stanislaw Lem
+atto
+New Member
+member is offline
+Joined: Oct 2007
+Posts: 3
+Re: Isaac diagram analysis
+« Reply #264 on
+Today
+at 4:52am »
+You would not mind if I provided some input. This drone thing is really a thorn spinning in my side.
+Link to Post
+-
+Back to Top
+Logged
+murnut
+Forum Peer-Group Member
+member is offline
+Joined: May 2007
+Posts: 628
+Location: The line up
+Re: Isaac diagram analysis
+« Reply #265 on
+Today
+at 5:15am »
+please do atto
+Link to Post
+-
+Back to Top
+Logged
+You want a revolution?
+You've got to make a difference on your own
+You want a revolution?
+Stand up, stand out and make it known
+woy
+Senior Member
+member is offline
+http://www.google.com/search?h l=en&q=ghandi+ignore+laugh+figh t+win&btnG=Google+Search
+Joined: Sept 2007
+Posts: 136
+Re: Isaac diagram analysis
+« Reply #266 on
+Today
+at 5:23am »
+i like a good yarn and am fond of sweaters
+Link to Post
+-
+Back to Top
+Logged
+"The Petty and the Small
+Are overcome with gall
+When Genius, having faltered, fails to fall." ~Stanislaw Lem
+atto
+New Member
+member is offline
+Joined: Oct 2007
+Posts: 3
+Re: Isaac diagram analysis
+« Reply #267 on
+Today
+at 5:43am »
+The CARET design was made by someone that knows portions of how a real device works. The drone is a stripped down version of the original technology. The reason it caught my attention is because it closely matches the designs which I have been working towards for close to 30 years.  Sorry for getting slightly upset out there. The whole thing has got my head reeling, it is impossible to say that I came up with some of it or they came up with some of it. When the telepathic asks the question and the other entity responds, it is not a direct point A to point B telepathic transfer. It radiates out like the shock waves of a blast and the consciousness of the planet was soaked with it. Discerning is the key. Like the slow motion of going over the handlebars of a crashing bike.
+Link to Post
+-
+Back to Top
+Logged
+mgrandin
+Full Member
+member is offline
+Joined: Jun 2007
+Posts: 23
+Re: Isaac diagram analysis
+« Reply #268 on
+Today
+at 11:29am »
+I think the difficulty level of "interpreting" the scheme of symbols is underestimated.  Maybe some conclusions may be derived,
+but the situation may resemble if stonage people tried to interpret
+an advanced mathematical formula - they don't even have the knowledge needed to understand even the most elementary symbol in the equations/formulaes.  For example already the symbolism of a simple differential equation had been completely
+incomprehenceable to a stonage man.
+Also a single symbol could represent a vast library with unknown content.  While some symbols could represent very simple
+instructions lile "+" 0r "-" .
+The symbol pattern is a combination where every symbol could
+represent billions of different possible things, also dependent
+of where the symbol is located.
+Also a symbol could represent a certain connection to a remote
+transmitter governed by aliens or similar.
+Of course everyone understand this. I just want to remind of the
+difficulty level of solving this.  But maybe possible at least excluding the symbolism  is just an artist�s work.
+Link to Post
+-
+Back to Top
+Logged
+«
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+Page 18
+Forum Jump
+--------------------
+» Home
+--------------------
+» General
+--------------------
+- "Lunar Eclipse UFO" By: Jeromy Staggs
+- California Drone Images / CARET Documents.
+- The Core Story
+- "Show Time"? - Disclosure, Dan Smith
+- Dan Smith's Board
+- UFO/ Alien / Exobiology
+- O'Hare UFO sighting
+- SERPO
+--- SERPO INFORMATION - ARCHIVE
+- Seinu Disclosure
+- Project Camelot
+- Exopolitics
+- The Bonesian Universe
+- John Lear
+- Disclosure, ET, Spiritualism & Religion
+- UFO Flap of 'Fifty-Two / Beyond ALL doubt
+- PSI
+- Paranormal Discussion
+- ENCOUNTERS
+- Progressive Scepticism
+- Recommended watching / listening
+- Polls
+- General Forum discussion
+- General Board Rules Regarding Posting
+--------------------
+» Forum Member Blogs
+--------------------
+- Forum Member Blogs
+--------------------
+» OM Casts
+--------------------
+- OM Cast Information & Announcements
+- OM-Cast archives
+- OM Casts Main Discussion
+--------------------
+» Hosted Video of the moment
+--------------------
+- Current hosted video - Screen 1
+- Current hosted video - Screen 2
+- Current hosted video - Screen 3
+- Current hosted video - Screen 4
+--------------------
+»
+--------------------
+View my Guestmap
+Free Guestmaps by Bravenet.com
+Web
+lucianarchy.proboards21.com
+Click Here To Make This Board Ad-Free
+This Board Hosted For FREE By
+ProBoards
+Get Your Own
+Free Message Board
+!

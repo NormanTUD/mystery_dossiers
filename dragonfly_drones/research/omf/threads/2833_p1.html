@@ -1,0 +1,550 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<html>
+<head>
+<title>Open Minds Forum - New 'Ignore Poster' Function !!</title>
+ <script type="text/javascript" src="http://partner.googleadservices.com/gampad/google_service.js"> </script> <script type="text/javascript">
+  GS_googleAddAdSenseService("ca-pub-4696585109196199");
+  GS_googleEnableAllServices(); </script> <script type="text/javascript">
+  GA_googleAddSlot("ca-pub-4696585109196199", "728x90_ROS"); </script> <script type="text/javascript"> GA_googleAddAdSensePageAttr("google_color_border", "000000");
+GA_googleAddAdSensePageAttr("google_color_bg", "444444"); GA_googleAddAdSensePageAttr("google_color_link", "00FFFF"); GA_googleAddAdSensePageAttr("google_color_url", "00FFFF");
+GA_googleAddAdSensePageAttr("google_color_text", "FFFFFF"); GA_googleAddAdSensePageAttr("google_ui_features","rc:10");  GA_googleAddAdSensePageAttr("google_hints", "New Ignore Poster Function ");
+GA_googleFetchAds(); </script>
+<script language="JavaScript1.2" type="text/javascript">
+<!--
+if(self.location != top.location) top.location = self.location;
+if((navigator.appVersion.substring(0,1) == "5" && navigator.userAgent.indexOf('Gecko') != -1) ||navigator.userAgent.search(/Opera/) != -1)document.write('<META HTTP-EQUIV="pragma" CONTENT="no-cache">');
+function doConfirm(m,u){if(confirm(m)) location.href = u;}
+function popWindow(x){var xWin=window.open("index.cgi?action="+x,"popWindow","directories=0,location=0,menubar=0,resizable=1,scrollbars=1,status=1,toolbar=0,top=100,left=100,width=400,height=275");xWin.focus();}
+function disable(form){for(i=0;i<form.length;i++){if(form.elements[i].type == 'submit')form.elements[i].disabled=true;if(form.elements[i].type == 'reset')form.elements[i].disabled=true;if(form.elements[i].type == 'button')form.elements[i].disabled=true;}}
+var pb_bubble = 0;
+var pb_skinid = 1;
+var pb_username = 'Guest';
+var pb_displayname = 'Guest';
+var pb_adfloat = 1;
+var pb_admovement = "center";
+var pb_adx = 0;
+var pb_VersionNo = 4.5;
+// -->
+</script>
+
+<script type="text/javascript">
+
+var removePageSpan = "";
+var pageSpan = document.getElementById('pagedropmenu');
+
+function loadPageSpan(obj,action,b,c) {
+	pageSpan = document.getElementById('pagedropmenu');
+	var curleft = curtop = 0;
+	if (obj.offsetParent) {
+		curleft = obj.offsetLeft;
+		curtop = obj.offsetTop;
+		while (obj = obj.offsetParent) {
+			curleft += obj.offsetLeft;
+			curtop += obj.offsetTop;
+		}
+	}
+
+	pUp = (c <= 3) ? 6 : c + 3;
+	pDown = (b == c) ? c - 4 : c - 2;
+
+	pageSpan.innerHTML = (c != 1) ? '[go to: <a href="/?'+action+1+'" onmouseover="showPageSpan();" class="nav">1</a>'+ ((c <= 5) ? " " : " ... ") : '[ go to: ';
+
+	for (z=pDown;z<pUp;z++)
+		if (z != c && z > 1 && z < b)
+			pageSpan.innerHTML+='<a href="/?'+action+z+'" onmouseover="showPageSpan();" class="nav">'+z+'</a> ';
+		else if (z == c)
+			pageSpan.innerHTML+='<b>'+z+'</b> ';
+
+	pageSpan.innerHTML += (c != b) ? ((c >= b-3) ? "" : "... ") + '<a href="/?'+action+b+'" onmouseover="showPageSpan();" class="nav">'+b+'</a> ]' : ']';
+	pageSpan.style.cssText = "position: absolute; top: "+ (curtop+15) +"px; left: "+curleft+"px; display: ;";
+}
+
+function hidePageSpan (event,a) {
+	x = (navigator.appName=="Microsoft Internet Explorer") ? event.srcElement : event.target;
+
+	if (x.id == 'pagedropmenu' || a == 1)
+		removePageSpan = window.setTimeout('pageSpan.style.display="none";',1500);
+}
+
+function showPageSpan () {
+	pageSpan.style.display="";
+	window.clearTimeout(removePageSpan);
+}
+
+</script>
+
+<style type="text/css"><!--
+body          { font-family: Verdana,Arial;font-size:12px; margin: 0px; padding: 0px; }
+td            { font-family: Verdana,Arial; color: #FFFFFF; font-size:11px; }
+input         { font-family: Verdana,Arial; font-size: 9pt; color: #000000; }
+textarea      { font-family: Verdana,Arial; font-size: 9pt; color: #000000; }
+select        { font-family: Verdana,Arial; font-size: 7pt; color: #000000; }
+optgroup        { font-family: Verdana,Arial; font-size: 7pt; color: #000000; }
+A:link        { text-decoration: none; color: #00FFFF; }
+A:visited     { text-decoration: none; color: #FF3399; }
+A:hover       { text-decoration: underline overline; color: #00FFFF; }
+.nav          { font-size: 10px; text-decoration: none; color: #FFFFFF; }
+.nav:link     { font-size: 10px; text-decoration: none; color: #00FFFF; }
+.nav:visited  { font-size: 10px; text-decoration: none; color: #FF3399; }
+.nav:hover    { font-size: 10px; text-decoration: none; color: #00FFFF;  text-decoration: underline; }
+.windowbg     { background-color: #272A2F; font-size: 11px; color: #FFFFFF; }
+.windowbg2    { background-color: #444444; font-size: 11px; color: #FFFFFF; }
+.titlebg      { background-color: #669999; font-style: normal; font-weight: bold; font-size: 12px; color: #FFFFFF; background-image: url(./Gradients/66999966999930.gif);}
+.popuptitlebg { background-color: #FFB903; font-style: normal; font-weight: bold; font-size: 12px; color: #FFFFFF; }
+.catbg        { background-color: #669999; color: #FFFFFF; font-weight: bold; font-size: 13px; ; }
+.hr           { color: #FFFFFF; background-color: #FFFFFF;}
+.bordercolor  { background-color: #000000; }
+.quote        { font-size: 10px; color: #FFFFFF; background-color: #444444; }
+.code         { font-size: 10px; font-family: Courier New; color: #FFFFFF; background-color: #444444; }
+.menubg       { background-image: url(./Gradients/66999944444430.gif);}
+#pagedropmenu {border: 1px solid #000000; background-color: #444444; font-family: Verdana; font-size: 11px; padding: 5px; text-align: center;}
+.newstitlebg      { background-color: #669999; font-style: normal; font-weight: bold; font-size: 12px; color: #FFFFFF; background-image: url(./Gradients/66999966999930.gif);}
+ --></style>
+</head>
+<body text="FFFFFF" bgcolor="000000" link="00FFFF" vlink="FF3399" alink="0099FF">
+<html>
+<head>
+
+<meta name="verify-v1" content="XL3kgXi0xAsS+HO9BiqBn7XHAQIiofSHjUoIpwg8fhk=" />
+
+
+
+<title>UFO Alien Disclosure Serpo Seinu Disclosure The Open Minds Forum</title>
+
+
+</head>
+<body>
+
+<meta name="description" content=" UFO, alien, ufo forum, ufos, texas ufo's, drone, ufo disussion-forum, Serpo, Seinu, ufo Disclosure, UFO alien, disclosure, caret, ufo caret,  alien, aliens, ET, ETs, ET's, flying-saucers, exobiology, exchange, program, exchange-programme, disc, flying-disc, project camelot, bill ryan, ATS, above top secret, paranormal, UFO-disclosure, ufodisclosure, ufo disclosure, reality uncovered, sceptic, skeptic,">
+<meta name="keywords" content="ufo, ufos, ufo's, ,ufoalien, drone, CARET, UFO caret, ufoaliens,alien, aliens,disclosure, aliendisclosure, ufodisclosure,dansmith,ATS, above top secret, reality uncovered, ramproject,UFO,o'hare,o'hareufo, ufo disclosure, ohare,exobiology, exchange-program, , dan, smith, dansmith, flying saucers, project camelot,gordonnovel,ET,serpo,seinu,disclosure,forum,openminds,extraterrestrial,paranormal,skeptic,sceptic">
+
+</body>
+
+</html>
+
+
+<center>
+
+
+<center>
+<a href="http://www.openmindsforum.com"><img id="omfheaderimg" name="omfheaderimg" width="960" height="190" border="0" alt="Open Minds Forum"></a>
+</center>
+<script language="javascript" type="text/javascript"><!--
+var getal = Math.round(Math.random()*4);
+switch (getal) {
+	case 1:
+		var myimg = "http://openmindsforum.com/images/OM_header_01.jpg";
+		break;
+	case 2:
+		var myimg = "http://openmindsforum.com/images/OM_header_02.jpg";
+		break;
+	case 3:
+		var myimg = "http://openmindsforum.com/images/OMF_03.jpg";
+		break;
+	case 4:
+		var myimg = "http://openmindsforum.com/images/OMF_04.jpg";
+		break;
+	default:
+		var myimg = "http://openmindsforum.com/images/OMF_03.jpg";
+}
+document.omfheaderimg.src= myimg;
+-->
+</script>
+
+
+
+
+
+
+
+
+
+
+
+<br />
+<table width="92%" cellspacing="1" cellpadding="0" border="0" align="center" bgcolor="000000" class="bordercolor">
+<tr>
+<td width="100%">
+<table border="0" width="100%" cellpadding="0" cellspacing="0">
+<tr>
+<td height="50" align="center" class="welcomebg" bgcolor="000000"><font size="+1">Open Minds Forum</font><br />
+<font size="-1">&#171; New 'Ignore Poster' Function !! &#187;</font></td>
+<td class="welcomebg" bgcolor="000000">
+<p><font size="2">
+Welcome Guest.  Please <a href="/index.cgi?action=login">Login</a> or <a href="/index.cgi?action=register">Register</a>.<br/>May 26, 2008, 6:20am
+</font><br /></p>
+</td>
+</tr>
+</table>
+</td>
+</tr><tr>
+<td align="center">
+<table width="100%" cellspacing="0" cellpadding="0" align="center">
+<tr>
+<td width="100%" align="center">
+<table border="0" width="100%" cellpadding="3" cellspacing="0" align="center">
+<tr>
+<td class="menubg" valign="middle" bgcolor="272A2F" align="center"><font size="1">
+<a href="/index.cgi">[Home]</a>&nbsp;<a href="http://help.proboards.com/">[Help]</a>&nbsp;<a href="/index.cgi?action=search">[Search]</a>&nbsp;<a href="/index.cgi?action=calendar">[Calendar]</a>&nbsp;<a href="/index.cgi?action=login">[Login]</a>&nbsp;<a href="/index.cgi?action=register">[Register]</a>
+</font></td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+<br />
+
+
+	<center>
+	<script type="text/javascript">
+	GA_googleFillSlot("728x90_ROS");
+	</script>
+	</center><br />
+	
+<br />
+<span id="pagedropmenu" class="nav" style="display: none;" onmouseout="hidePageSpan(event,0);" onmouseover="window.clearTimeout(removePageSpan);"></span>
+drone ufo, drone, saladfingers, CARET, Isaac X, droneufo, Chad, C2C drone
+<center><embed style="width:400px; height:326px;" id="VideoPlayback" type="application/x-shockwave-flash" src="http://video.google.com/googleplayer.swf?docId=-1012673546768303233&hl=en" flashvars=""> </embed>
+
+<br><center><a href="http://tkdavisinvestigations.com/_california_drone_investigation"><b>TK Davis Investigations</b></a><br></center></br>
+
+
+<table width="92%" cellspacing="0" cellpadding="0" align="center">
+  <tr>
+    <td valign="top" width="100%">
+      <br />
+<a href="/index.cgi" class="nav">Open Minds Forum</a> :: <a href="/index.cgi#uforelatedtopics" class="nav">UFO Related Topics</a> :: <a href="/index.cgi?board=cali1" class="nav">California Drone Images / CARET Documents.</a> :: New 'Ignore Poster' Function !!<br/><table border="0" width="100%" cellspacing="0" cellpadding="0" bgcolor="000000" class="bordercolor"><tr><td><table cellpadding="4" cellspacing="1" border="0" width="100%"><tr><td colspan="2" width="100%" class="titlebg" bgcolor="669999"><table cellpadding="0" cellspacing="0" border="0" width="100%"><tr><td width="50%"> &nbsp; &nbsp;<a href="javascript:popWindow('searchpopup&board=cali1&thread=2833');"><img src="http://s4.images.proboards.com/search2.gif" alt="[Search This Thread]" border="0"/></a></td><td width="50%" align="right"><a href="/index.cgi?board=cali1&action=sendtopic&thread=2833"><img src="http://s4.images.proboards.com/buttons/sendtopic.gif" alt="[Send Topic To Friend]" border="0"/></a> <a href="/index.cgi?board=cali1&action=print&thread=2833"><img src="http://s4.images.proboards.com/buttons/print.gif" alt="[Print]" border="0"/></a> </td></tr></table></td></tr><tr><td valign="middle" align="left" width="20%" bgcolor="669999" class="catbg"><font size="-1" class="cattext" color="FFFFFF"><img src="http://s4.images.proboards.com/thread.gif" alt=" " border="0"/> <b>Author</b></font></td><td valign="middle" align="left" bgcolor="669999" class="catbg" width="80%"><font size="-1" class="cattext" color="FFFFFF">Announcement: New 'Ignore Poster' Function !! (Read 252 times)</font></td></tr><a name="new"></a><tr><td valign="top" align="left" width="20%" bgcolor="272A2F" class="windowbg"><a name="99582"></a>
+<a name="1211719187"></a><b><a href="/index.cgi?action=viewprofile&amp;user=admin" class="group1">admin</a></b><br/>Co-Administrator<br/><img src="http://s4.images.proboards.com/star.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/star.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/star.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/star.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/star.gif" alt="*" border="0"/><br/>Open Minds Forum Founder<br/>member is offline<br/><br/><center><img src="http://i2.tinypic.com/vfwab8.jpg" alt="[avatar]" border="0" width="80" height="100"/><br/><br/>&quot;It's been a long, strange trip...&quot;<br/><br/><br/></center><br/>Joined: Oct 2004<br/>Gender: Male <img src="http://s4.images.proboards.com/male.gif" alt=" " border="0"/><br/>Posts: 4,510<br/>Location: UK<br/></td><td valign="top" align="left" bgcolor="272A2F" class="windowbg" width="80%" height="100%"><table width="100%" height="100%" border="0" cellpadding="2" cellspacing="2"	><tr><td align="left" valign="middle" width="5%"><img src="http://s4.images.proboards.com/xx.gif" alt=" " border="0"/></td><td align="left" valign="middle" width="55%"><font size="2"><b>New 'Ignore Poster' Function !!</b></font><br/><font size="1">&#171; Thread Started Yesterday at 12:39pm &#187;</font></td><td align="right" valign="bottom" height="20" width="40%"><font size="-1"></font></td></tr><tr><td colspan="3" valign="top"><hr width="100%" size="1" class="hr"><font size="2">
+<!-- google_ad_section_start -->
+A number of members have asked for this function - shame - but if you really want to 'ignore' someone do this:<br/><br/>In the left hand panel of all posts is the poster's 'mini-profile'.<br/><br/>You will see a little 'ignore' icon: =   <img src="http://s4.images.proboards.com/lipsrsealed.gif" alt=":-X" border="0"/><br/><br/>Click on the icon and you will be taken through the 'ignore' process.<br/><br/>You need your cookies switched 'on' for the forum to remember who you've chosen.<br/><br/>Use wisely!<br/><br/>
+<!-- google_ad_section_end -->
+</font></td></tr><tr><td valign="bottom" align="left" bgcolor="272A2F" class="windowbg" colspan="3"><table width="100%" border="0"><tr><td align="left"><font size="1"></font></td><td align="right"><font size="1"><a href="/index.cgi?board=cali1&action=display&thread=2833&page=1#99582">Link to Post</a> - <a href="#">Back to Top</a>&nbsp;&nbsp;</font><font size="1"><img src="http://s4.images.proboards.com/ip.gif" alt="IP: " border="0"/> Logged</font></td></tr></table><font size="1"><hr width="100%" size="1" class="hr"><br/><a href="http://ufo-disclosure.blogspot.com" target="_blank">http://ufo-disclosure.blogspot.com</a><br/></font></td></tr></table></td></tr><tr><td valign="top" align="left" width="20%" bgcolor="444444" class="windowbg2"><a name="99601"></a>
+<a name="1211722421"></a><b><a href="/index.cgi?action=viewprofile&amp;user=droneonline" class="group0">droneonline</a></b><br/>Senior Member<br/><img src="http://s4.images.proboards.com/starred.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/starred.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/starred.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/starred.gif" alt="*" border="0"/><br/>member is offline<br/><br/><center><img src="http://img473.imageshack.us/img473/6799/droneadvertarpx1.jpg" alt="[avatar]" border="0" width="70" height="70"/><br/><br/><br/></center><br/>Joined: Jul 2007<br/>Gender: Male <img src="http://s4.images.proboards.com/male.gif" alt=" " border="0"/><br/>Posts: 113<br/>Location: Germany<br/></td><td valign="top" align="left" bgcolor="444444" class="windowbg2" width="80%" height="100%"><table width="100%" height="100%" border="0" cellpadding="2" cellspacing="2"	><tr><td align="left" valign="middle" width="5%"><img src="http://s4.images.proboards.com/xx.gif" alt=" " border="0"/></td><td align="left" valign="middle" width="55%"><font size="2"><b>Re: New 'Ignore Poster' Function !!</b></font><br/><font size="1">&#171; Reply #1 Yesterday at 1:33pm &#187;</font></td><td align="right" valign="bottom" height="20" width="40%"><font size="-1"></font></td></tr><tr><td colspan="3" valign="top"><hr width="100%" size="1" class="hr"><font size="2">
+<!-- google_ad_section_start -->
+This might be the most brilliant invention in the history of the drone/caret-forum....  <img src="http://s4.images.proboards.com/smiley.gif" alt=":)" border="0"/><br/><br/>Thank you admin! <br/><br/><br/><br/>
+<!-- google_ad_section_end -->
+</font></td></tr><tr><td valign="bottom" align="left" bgcolor="444444" class="windowbg2" colspan="3"><table width="100%" border="0"><tr><td align="left"><font size="1"></font></td><td align="right"><font size="1"><a href="/index.cgi?board=cali1&action=display&thread=2833&page=1#99601">Link to Post</a> - <a href="#">Back to Top</a>&nbsp;&nbsp;</font><font size="1"><img src="http://s4.images.proboards.com/ip.gif" alt="IP: " border="0"/> Logged</font></td></tr></table><font size="1"><hr width="100%" size="1" class="hr">----------------------------------------------<br/><a href="http://www.myspace.com/droneonline" target="_blank">http://www.myspace.com/droneonline</a><br/><br/></font></td></tr></table></td></tr><tr><td valign="top" align="left" width="20%" bgcolor="272A2F" class="windowbg"><a name="99613"></a>
+<a name="1211724187"></a><b><a href="/index.cgi?action=viewprofile&amp;user=frootloop" class="group0">frootloop</a></b><br/>Long term Peer-Group Member<br/><img src="http://s4.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/starblue.gif" alt="*" border="0"/><br/>member is offline<br/><br/><center><img src="http://i76.photobucket.com/albums/j37/Frootloop2006/Giraffewink.jpg" alt="[avatar]" border="0" width="100" height="100"/><br/><br/>Loopy<br/><br/><br/></center><br/>Joined: Jul 2007<br/>Gender: Male <img src="http://s4.images.proboards.com/male.gif" alt=" " border="0"/><br/>Posts: 360<br/></td><td valign="top" align="left" bgcolor="272A2F" class="windowbg" width="80%" height="100%"><table width="100%" height="100%" border="0" cellpadding="2" cellspacing="2"	><tr><td align="left" valign="middle" width="5%"><img src="http://s4.images.proboards.com/xx.gif" alt=" " border="0"/></td><td align="left" valign="middle" width="55%"><font size="2"><b>Re: New 'Ignore Poster' Function !!</b></font><br/><font size="1">&#171; Reply #2 Yesterday at 2:03pm &#187;</font></td><td align="right" valign="bottom" height="20" width="40%"><font size="-1"></font></td></tr><tr><td colspan="3" valign="top"><hr width="100%" size="1" class="hr"><font size="2">
+<!-- google_ad_section_start -->
+I for one wont use it as I am interested in ALL opinions. I like to do the filtering myself
+<!-- google_ad_section_end -->
+</font></td></tr><tr><td valign="bottom" align="left" bgcolor="272A2F" class="windowbg" colspan="3"><table width="100%" border="0"><tr><td align="left"><font size="1"></font></td><td align="right"><font size="1"><a href="/index.cgi?board=cali1&action=display&thread=2833&page=1#99613">Link to Post</a> - <a href="#">Back to Top</a>&nbsp;&nbsp;</font><font size="1"><img src="http://s4.images.proboards.com/ip.gif" alt="IP: " border="0"/> Logged</font></td></tr></table><font size="1"><hr width="100%" size="1" class="hr"><a href="http://www.andy-carolan.co.uk" target="_blank">www.andy-carolan.co.uk</a></font></td></tr></table></td></tr><tr><td valign="top" align="left" width="20%" bgcolor="444444" class="windowbg2"><a name="99616"></a>
+<a name="1211726107"></a><b><a href="/index.cgi?action=viewprofile&amp;user=murnut" class="group21">Mur</a></b><br/>New Member's Steward<br/><img src="http://s4.images.proboards.com/star.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/star.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/star.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/star.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/star.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/star.gif" alt="*" border="0"/><br/>member is offline<br/><br/><center><img src="http://i265.photobucket.com/albums/ii218/murnut/34_1_b.jpg" alt="[avatar]" border="0" width="100" height="100"/><br/><br/>Sometimes you feel like a nut, Sometimes you don't<br/><br/><br/></center><br/>Joined: May 2007<br/>Gender: Male <img src="http://s4.images.proboards.com/male.gif" alt=" " border="0"/><br/>Posts: 3,455<br/>Location: CheeseSteakville<br/></td><td valign="top" align="left" bgcolor="444444" class="windowbg2" width="80%" height="100%"><table width="100%" height="100%" border="0" cellpadding="2" cellspacing="2"	><tr><td align="left" valign="middle" width="5%"><img src="http://s4.images.proboards.com/xx.gif" alt=" " border="0"/></td><td align="left" valign="middle" width="55%"><font size="2"><b>Re: New 'Ignore Poster' Function !!</b></font><br/><font size="1">&#171; Reply #3 Yesterday at 2:35pm &#187;</font></td><td align="right" valign="bottom" height="20" width="40%"><font size="-1"></font></td></tr><tr><td colspan="3" valign="top"><hr width="100%" size="1" class="hr"><font size="2">
+<!-- google_ad_section_start -->
+I urge caution wrt this ignore function.<br/><br/>We cannot gain a greater understanding of others by ignoring them.<br/><br/>I have been at other forums, and have used this feature, only to regret it and have disabled it.<br/><br/>But to each his or her own
+<!-- google_ad_section_end -->
+</font></td></tr><tr><td valign="bottom" align="left" bgcolor="444444" class="windowbg2" colspan="3"><table width="100%" border="0"><tr><td align="left"><font size="1"></font></td><td align="right"><font size="1"><a href="/index.cgi?board=cali1&action=display&thread=2833&page=1#99616">Link to Post</a> - <a href="#">Back to Top</a>&nbsp;&nbsp;</font><font size="1"><img src="http://s4.images.proboards.com/ip.gif" alt="IP: " border="0"/> Logged</font></td></tr></table><font size="1"><hr width="100%" size="1" class="hr">Formerly known as <a href="http://www.myspace.com/murnut" target="_blank">murnut</a><br/><a href="http://lucianarchy.proboards21.com/index.cgi?action=recent" target="_blank">Last 75 posts from All at OMF</a> <br/><a href="http://www.youtube.com/watch?v=e8KeeDqE5Xc" target="_blank">EXO-COMEDY</a><br/><a href="http://www.youtube.com/watch?v=aGSh8Rfj5f4" target="_blank">MY EYES WONT DRY</a>**<a href="http://www.youtube.com/watch?v=ZSgUPKNG2Ks" target="_blank">MY EYES WONT DRY 2</a><br/></font></td></tr></table></td></tr><tr><td valign="top" align="left" width="20%" bgcolor="272A2F" class="windowbg"><a name="99620"></a>
+<a name="1211726854"></a><b><a href="/index.cgi?action=viewprofile&amp;user=droneonline" class="group0">droneonline</a></b><br/>Senior Member<br/><img src="http://s4.images.proboards.com/starred.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/starred.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/starred.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/starred.gif" alt="*" border="0"/><br/>member is offline<br/><br/><center><img src="http://img473.imageshack.us/img473/6799/droneadvertarpx1.jpg" alt="[avatar]" border="0" width="70" height="70"/><br/><br/><br/></center><br/>Joined: Jul 2007<br/>Gender: Male <img src="http://s4.images.proboards.com/male.gif" alt=" " border="0"/><br/>Posts: 113<br/>Location: Germany<br/></td><td valign="top" align="left" bgcolor="272A2F" class="windowbg" width="80%" height="100%"><table width="100%" height="100%" border="0" cellpadding="2" cellspacing="2"	><tr><td align="left" valign="middle" width="5%"><img src="http://s4.images.proboards.com/xx.gif" alt=" " border="0"/></td><td align="left" valign="middle" width="55%"><font size="2"><b>Re: New 'Ignore Poster' Function !!</b></font><br/><font size="1">&#171; Reply #4 Yesterday at 2:47pm &#187;</font></td><td align="right" valign="bottom" height="20" width="40%"><font size="-1"></font></td></tr><tr><td colspan="3" valign="top"><hr width="100%" size="1" class="hr"><font size="2">
+<!-- google_ad_section_start -->
+I think it gives the opportunity to TEMPORARILY ignore somebody and read that person later on, once one's temper got back to a decent level.  <img src="http://s4.images.proboards.com/smiley.gif" alt=":)" border="0"/><br/>....ignoring somebody constantly will surely not help any discussion of course...
+<!-- google_ad_section_end -->
+</font></td></tr><tr><td valign="bottom" align="left" bgcolor="272A2F" class="windowbg" colspan="3"><table width="100%" border="0"><tr><td align="left"><font size="1"></font></td><td align="right"><font size="1"><a href="/index.cgi?board=cali1&action=display&thread=2833&page=1#99620">Link to Post</a> - <a href="#">Back to Top</a>&nbsp;&nbsp;</font><font size="1"><img src="http://s4.images.proboards.com/ip.gif" alt="IP: " border="0"/> Logged</font></td></tr></table><font size="1"><hr width="100%" size="1" class="hr">----------------------------------------------<br/><a href="http://www.myspace.com/droneonline" target="_blank">http://www.myspace.com/droneonline</a><br/><br/></font></td></tr></table></td></tr><tr><td valign="top" align="left" width="20%" bgcolor="444444" class="windowbg2"><a name="99655"></a>
+<a name="1211733208"></a><b><a href="/index.cgi?action=viewprofile&amp;user=etherian" class="group0">etherian</a></b><br/>Founding Contributor<br/><img src="http://s4.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/starblue.gif" alt="*" border="0"/><br/>member is offline<br/><br/><center><img src="http://i192.photobucket.com/albums/z268/humanoider/Avatar3copy.jpg" alt="[avatar]" border="0" width="100" height="100"/><br/><br/>Wired...<br/><br/><br/></center><br/>Joined: Jul 2007<br/>Posts: 1,552<br/></td><td valign="top" align="left" bgcolor="444444" class="windowbg2" width="80%" height="100%"><table width="100%" height="100%" border="0" cellpadding="2" cellspacing="2"	><tr><td align="left" valign="middle" width="5%"><img src="http://s4.images.proboards.com/xx.gif" alt=" " border="0"/></td><td align="left" valign="middle" width="55%"><font size="2"><b>Re: New 'Ignore Poster' Function !!</b></font><br/><font size="1">&#171; Reply #5 Yesterday at 4:33pm &#187;</font></td><td align="right" valign="bottom" height="20" width="40%"><font size="-1"></font></td></tr><tr><td colspan="3" valign="top"><hr width="100%" size="1" class="hr"><font size="2">
+<!-- google_ad_section_start -->
+ To ignore, demonstrates a weakness to debate of  to come up with an excuse not to answer   <img src="http://s4.images.proboards.com/cheesy.gif" alt=":D" border="0"/>
+<!-- google_ad_section_end -->
+</font></td></tr><tr><td valign="bottom" align="left" bgcolor="444444" class="windowbg2" colspan="3"><table width="100%" border="0"><tr><td align="left"><font size="1"></font></td><td align="right"><font size="1"><a href="/index.cgi?board=cali1&action=display&thread=2833&page=1#99655">Link to Post</a> - <a href="#">Back to Top</a>&nbsp;&nbsp;</font><font size="1"><img src="http://s4.images.proboards.com/ip.gif" alt="IP: " border="0"/> Logged</font></td></tr></table></td></tr></table></td></tr><tr><td valign="top" align="left" width="20%" bgcolor="272A2F" class="windowbg"><a name="99672"></a>
+<a name="1211735409"></a><b><a href="/index.cgi?action=viewprofile&amp;user=platinumlurker" class="group18">Shads</a></b><br/>Platinum Lurker Award<br/><img src="http://s4.images.proboards.com/stargreen.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/stargreen.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/stargreen.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/stargreen.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/stargreen.gif" alt="*" border="0"/><br/>member is offline<br/><br/><center><img src="http://i102.photobucket.com/albums/m99/PauliePondskum/NewLurkerIcon.jpg" alt="[avatar]" border="0" width="100" height="100"/><br/><br/><br/></center><br/>Joined: Feb 2008<br/>Gender: Male <img src="http://s4.images.proboards.com/male.gif" alt=" " border="0"/><br/>Posts: 407<br/>Location: Lurking<br/></td><td valign="top" align="left" bgcolor="272A2F" class="windowbg" width="80%" height="100%"><table width="100%" height="100%" border="0" cellpadding="2" cellspacing="2"	><tr><td align="left" valign="middle" width="5%"><img src="http://s4.images.proboards.com/xx.gif" alt=" " border="0"/></td><td align="left" valign="middle" width="55%"><font size="2"><b>Re: New 'Ignore Poster' Function !!</b></font><br/><font size="1">&#171; Reply #6 Yesterday at 5:10pm &#187;</font></td><td align="right" valign="bottom" height="20" width="40%"><font size="-1"></font></td></tr><tr><td colspan="3" valign="top"><hr width="100%" size="1" class="hr"><font size="2">
+<!-- google_ad_section_start -->
+<br/><b><a href="/index.cgi?action=gotopost&board=cali1&thread=2833&post=99655">Yesterday at 4:33pm</a>, <a href="/index.cgi?action=viewprofile&amp;user=etherian" class="group0">etherian</a> wrote:</b><table bgcolor="000000" class="bordercolor" cellspacing="1" width="90%"><tr><td width="100%"><table cellpadding="2" cellspacing="0" class="quote" width="100%"><tr><td width="100%"><font face="Arial,Helvetica" class="quote" size="1"> To ignore, demonstrates a weakness to debate of  to come up with an excuse not to answer   <img src="http://s4.images.proboards.com/cheesy.gif" alt=":D" border="0"/></font></td></tr></table></td></tr></table><br/><br/>I agree totally!! Whats the point of a discussion where you only see what you want to see! <br/><br/>I mean the DRT now has their very own forum. So why should they have the option of coming here and only seeing pro drone posts??? Seems ridiculous to me!<br/><br/>Edit to add: Im sure im ignored by all DRT members so i am not worried about offending anyone with this post LOL<br/><br/>[admin edit: I removed a few words!   <img src="http://s4.images.proboards.com/cheesy.gif" alt=":D" border="0"/> -<br/><br/>Everyone: - Please try to keep the tone cordial. Thanks.)]
+<!-- google_ad_section_end -->
+</font></td></tr><tr><td valign="bottom" align="left" bgcolor="272A2F" class="windowbg" colspan="3"><table width="100%" border="0"><tr><td align="left"><font size="1">&#171; <i>Last Edit:</i> Yesterday at 5:27pm by <a href="/index.cgi?action=viewprofile&amp;user=admin" class="group1">admin</a> &#187;</font></td><td align="right"><font size="1"><a href="/index.cgi?board=cali1&action=display&thread=2833&page=1#99672">Link to Post</a> - <a href="#">Back to Top</a>&nbsp;&nbsp;</font><font size="1"><img src="http://s4.images.proboards.com/ip.gif" alt="IP: " border="0"/> Logged</font></td></tr></table><font size="1"><hr width="100%" size="1" class="hr">I used to have an open mind but my brains kept falling out.<br/><br/>Curses, Ivo locked my thread!!!   <img src="http://s4.images.proboards.com/grin.gif" alt=";D" border="0"/>  <br/></font></td></tr></table></td></tr><tr><td valign="top" align="left" width="20%" bgcolor="444444" class="windowbg2"><a name="99751"></a>
+<a name="1211761169"></a><b><a href="/index.cgi?action=viewprofile&amp;user=10538" class="group7">10538</a></b><br/>Goldstar Contributer Award<br/><img src="http://s4.images.proboards.com/star.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/star.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/star.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/star.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/star.gif" alt="*" border="0"/><br/>member is offline<br/><br/><center><img src="http://mywebpages.comcast.net/dl1027/files/ELO_avatar3.jpg" alt="[avatar]" border="0" width="100" height="100"/><br/><br/>Searching for the truth ..... and fighting disinfo<br/><br/><br/></center><br/>Joined: Feb 2007<br/>Gender: Male <img src="http://s4.images.proboards.com/male.gif" alt=" " border="0"/><br/>Posts: 1,988<br/>Location: California<br/></td><td valign="top" align="left" bgcolor="444444" class="windowbg2" width="80%" height="100%"><table width="100%" height="100%" border="0" cellpadding="2" cellspacing="2"	><tr><td align="left" valign="middle" width="5%"><img src="http://s4.images.proboards.com/xx.gif" alt=" " border="0"/></td><td align="left" valign="middle" width="55%"><font size="2"><b>Re: New 'Ignore Poster' Function !!</b></font><br/><font size="1">&#171; Reply #7 <b>Today</b> at 12:19am &#187;</font></td><td align="right" valign="bottom" height="20" width="40%"><font size="-1"></font></td></tr><tr><td colspan="3" valign="top"><hr width="100%" size="1" class="hr"><font size="2">
+<!-- google_ad_section_start -->
+<br/><b><a href="/index.cgi?action=gotopost&board=cali1&thread=2833&post=99672">Yesterday at 5:10pm</a>, <a href="/index.cgi?action=viewprofile&amp;user=platinumlurker" class="group18">Shads</a> wrote:</b><table bgcolor="000000" class="bordercolor" cellspacing="1" width="90%"><tr><td width="100%"><table cellpadding="2" cellspacing="0" class="quote" width="100%"><tr><td width="100%"><font face="Arial,Helvetica" class="quote" size="1"><br/>I mean the DRT now has their very own forum. So why should they have the option of coming here and only seeing pro drone posts??? Seems ridiculous to me!<br/><br/>Edit to add: Im sure im ignored by all DRT members so i am not worried about offending anyone with this post LOL<br/><br/>[admin edit: I removed a few words!   <img src="http://s4.images.proboards.com/cheesy.gif" alt=":D" border="0"/> -<br/><br/>Everyone: - Please try to keep the tone cordial. Thanks.)]</font></td></tr></table></td></tr></table><br/><br/>Your snide comments aside, as far as I know none of the drt people are ignoring anybody.  We welcome any and all information regarding this subject that is backed up by evidence.  If you have proof of a hoax then by all means please post it.  That goes for anybody else too.  But please no &quot;the witnesses are gone so that means it's a hoax&quot; stuff.  That kind of thing only wastes our time.
+<!-- google_ad_section_end -->
+</font></td></tr><tr><td valign="bottom" align="left" bgcolor="444444" class="windowbg2" colspan="3"><table width="100%" border="0"><tr><td align="left"><font size="1"></font></td><td align="right"><font size="1"><a href="/index.cgi?board=cali1&action=display&thread=2833&page=1#99751">Link to Post</a> - <a href="#">Back to Top</a>&nbsp;&nbsp;</font><font size="1"><img src="http://s4.images.proboards.com/ip.gif" alt="IP: " border="0"/> Logged</font></td></tr></table><font size="1"><hr width="100%" size="1" class="hr"><a href="http://tinyurl.com/2uscmo" target="_blank">My Drone Video</a></font></td></tr></table></td></tr><tr><td valign="top" align="left" width="20%" bgcolor="272A2F" class="windowbg"><a name="99760"></a>
+<a name="1211762485"></a><b><a href="/index.cgi?action=viewprofile&amp;user=enlightenedseeker" class="group0">enlightenedseeker</a></b><br/>Long term Peer-Group Member<br/><img src="http://s4.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/starblue.gif" alt="*" border="0"/><br/>member is offline<br/><br/><center><br/><br/><br/></center><br/>Joined: Feb 2008<br/>Posts: 319<br/></td><td valign="top" align="left" bgcolor="272A2F" class="windowbg" width="80%" height="100%"><table width="100%" height="100%" border="0" cellpadding="2" cellspacing="2"	><tr><td align="left" valign="middle" width="5%"><img src="http://s4.images.proboards.com/xx.gif" alt=" " border="0"/></td><td align="left" valign="middle" width="55%"><font size="2"><b>Re: New 'Ignore Poster' Function !!</b></font><br/><font size="1">&#171; Reply #8 <b>Today</b> at 12:41am &#187;</font></td><td align="right" valign="bottom" height="20" width="40%"><font size="-1"></font></td></tr><tr><td colspan="3" valign="top"><hr width="100%" size="1" class="hr"><font size="2">
+<!-- google_ad_section_start -->
+Hi thanks for the tip..function enabled  <img src="http://s4.images.proboards.com/smiley.gif" alt=":)" border="0"/> If he she contributes to discussion and not vitriolic intransigent diatribes and &quot;gang banging&quot;  , then they have an ear..not all of us have the patience of Job.<br/>Thank you
+<!-- google_ad_section_end -->
+</font></td></tr><tr><td valign="bottom" align="left" bgcolor="272A2F" class="windowbg" colspan="3"><table width="100%" border="0"><tr><td align="left"><font size="1"></font></td><td align="right"><font size="1"><a href="/index.cgi?board=cali1&action=display&thread=2833&page=1#99760">Link to Post</a> - <a href="#">Back to Top</a>&nbsp;&nbsp;</font><font size="1"><img src="http://s4.images.proboards.com/ip.gif" alt="IP: " border="0"/> Logged</font></td></tr></table><font size="1"><hr width="100%" size="1" class="hr">Investigative Journalism and Sour Grapes<br/><a href="http://wildalf.fortunecity.com/partIV.htm" target="_blank">http://wildalf.fortunecity.com/partIV.htm</a></font></td></tr></table></td></tr><tr><td valign="top" align="left" width="20%" bgcolor="444444" class="windowbg2"><a name="99763"></a>
+<a name="1211762868"></a><b><a href="/index.cgi?action=viewprofile&amp;user=olddood" class="group0">OldDood</a></b><br/>Long term Peer-Group Member<br/><img src="http://s4.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/starblue.gif" alt="*" border="0"/><br/>member is offline<br/><br/><center><img src="http://img87.imageshack.us/img87/1318/homeravatar2edch0.gif" alt="[avatar]" border="0" width="100" height="100"/><br/><br/>Who Are You?....What Do You Want?<br/><br/><br/></center><br/>Joined: Nov 2007<br/>Gender: Male <img src="http://s4.images.proboards.com/male.gif" alt=" " border="0"/><br/>Posts: 326<br/>Location: Lansing<br/></td><td valign="top" align="left" bgcolor="444444" class="windowbg2" width="80%" height="100%"><table width="100%" height="100%" border="0" cellpadding="2" cellspacing="2"	><tr><td align="left" valign="middle" width="5%"><img src="http://s4.images.proboards.com/xx.gif" alt=" " border="0"/></td><td align="left" valign="middle" width="55%"><font size="2"><b>Re: New 'Ignore Poster' Function !!</b></font><br/><font size="1">&#171; Reply #9 <b>Today</b> at 12:47am &#187;</font></td><td align="right" valign="bottom" height="20" width="40%"><font size="-1"></font></td></tr><tr><td colspan="3" valign="top"><hr width="100%" size="1" class="hr"><font size="2">
+<!-- google_ad_section_start -->
+<br/><b><a href="/index.cgi?action=gotopost&board=cali1&thread=2833&post=99616">Yesterday at 2:35pm</a>, <a href="/index.cgi?action=viewprofile&amp;user=murnut" class="group21">Mur</a> wrote:</b><table bgcolor="000000" class="bordercolor" cellspacing="1" width="90%"><tr><td width="100%"><table cellpadding="2" cellspacing="0" class="quote" width="100%"><tr><td width="100%"><font face="Arial,Helvetica" class="quote" size="1">I urge caution wrt this ignore function.<br/><br/>We cannot gain a greater understanding of others by ignoring them.<br/><br/>I have been at other forums, and have used this feature, only to regret it and have disabled it.<br/><br/>But to each his or her own</font></td></tr></table></td></tr></table><br/><br/>I agree. You never know what you might learn from somebody you might not like, agree with, or even believe.<br/><br/>If I had ignored them then I would have never learned about my own short comings...<br/><br/>Even people that annoy me I can learn from.  <br/>At least I can skip over any post I want...
+<!-- google_ad_section_end -->
+</font></td></tr><tr><td valign="bottom" align="left" bgcolor="444444" class="windowbg2" colspan="3"><table width="100%" border="0"><tr><td align="left"><font size="1"></font></td><td align="right"><font size="1"><a href="/index.cgi?board=cali1&action=display&thread=2833&page=1#99763">Link to Post</a> - <a href="#">Back to Top</a>&nbsp;&nbsp;</font><font size="1"><img src="http://s4.images.proboards.com/ip.gif" alt="IP: " border="0"/> Logged</font></td></tr></table><font size="1"><hr width="100%" size="1" class="hr">Time will Tell...I Suppose!</font></td></tr></table></td></tr><tr><td valign="top" align="left" width="20%" bgcolor="272A2F" class="windowbg"><a name="99774"></a>
+<a name="1211766575"></a><b><a href="/index.cgi?action=viewprofile&amp;user=infotech" class="group0">infotech</a></b><br/>Founding Contributor<br/><img src="http://s4.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/starblue.gif" alt="*" border="0"/><br/>member is offline<br/><br/><center><img src="http://i292.photobucket.com/albums/mm13/ufosearch/tinfoil1.jpg" alt="[avatar]" border="0" width="100" height="86"/><br/><br/>Can you hear me now?<br/><br/><br/></center><br/>Joined: Mar 2008<br/>Gender: Male <img src="http://s4.images.proboards.com/male.gif" alt=" " border="0"/><br/>Posts: 508<br/>Location: zeta reticuli<br/></td><td valign="top" align="left" bgcolor="272A2F" class="windowbg" width="80%" height="100%"><table width="100%" height="100%" border="0" cellpadding="2" cellspacing="2"	><tr><td align="left" valign="middle" width="5%"><img src="http://s4.images.proboards.com/xx.gif" alt=" " border="0"/></td><td align="left" valign="middle" width="55%"><font size="2"><b>Re: New 'Ignore Poster' Function !!</b></font><br/><font size="1">&#171; Reply #10 <b>Today</b> at 1:49am &#187;</font></td><td align="right" valign="bottom" height="20" width="40%"><font size="-1"></font></td></tr><tr><td colspan="3" valign="top"><hr width="100%" size="1" class="hr"><font size="2">
+<!-- google_ad_section_start -->
+<br/><b><a href="/index.cgi?action=gotopost&board=cali1&thread=2833&post=99760"><b>Today</b> at 12:41am</a>, <a href="/index.cgi?action=viewprofile&amp;user=enlightenedseeker" class="group0">enlightenedseeker</a> wrote:</b><table bgcolor="000000" class="bordercolor" cellspacing="1" width="90%"><tr><td width="100%"><table cellpadding="2" cellspacing="0" class="quote" width="100%"><tr><td width="100%"><font face="Arial,Helvetica" class="quote" size="1">Hi thanks for the tip..function enabled  <img src="http://s4.images.proboards.com/smiley.gif" alt=":)" border="0"/> If he she contributes to discussion and not vitriolic intransigent diatribes and &quot;gang banging&quot;  , then they have an ear..not all of us have the patience of Job.<br/>Thank you</font></td></tr></table></td></tr></table><br/><br/>We have a gang bang thread? I must have missed that one.
+<!-- google_ad_section_end -->
+</font></td></tr><tr><td valign="bottom" align="left" bgcolor="272A2F" class="windowbg" colspan="3"><table width="100%" border="0"><tr><td align="left"><font size="1"></font></td><td align="right"><font size="1"><a href="/index.cgi?board=cali1&action=display&thread=2833&page=1#99774">Link to Post</a> - <a href="#">Back to Top</a>&nbsp;&nbsp;</font><font size="1"><img src="http://s4.images.proboards.com/ip.gif" alt="IP: " border="0"/> Logged</font></td></tr></table><font size="1"><hr width="100%" size="1" class="hr">“Programming today is a race between software engineers striving to build bigger and better idiot-proof programs, and the Universe trying to produce bigger and better idiots. So far, the Universe is winning&quot;</font></td></tr></table></td></tr><tr><td valign="top" align="left" width="20%" bgcolor="444444" class="windowbg2"><a name="99798"></a>
+<a name="1211771331"></a><b><a href="/index.cgi?action=viewprofile&amp;user=platinumlurker" class="group18">Shads</a></b><br/>Platinum Lurker Award<br/><img src="http://s4.images.proboards.com/stargreen.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/stargreen.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/stargreen.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/stargreen.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/stargreen.gif" alt="*" border="0"/><br/>member is offline<br/><br/><center><img src="http://i102.photobucket.com/albums/m99/PauliePondskum/NewLurkerIcon.jpg" alt="[avatar]" border="0" width="100" height="100"/><br/><br/><br/></center><br/>Joined: Feb 2008<br/>Gender: Male <img src="http://s4.images.proboards.com/male.gif" alt=" " border="0"/><br/>Posts: 407<br/>Location: Lurking<br/></td><td valign="top" align="left" bgcolor="444444" class="windowbg2" width="80%" height="100%"><table width="100%" height="100%" border="0" cellpadding="2" cellspacing="2"	><tr><td align="left" valign="middle" width="5%"><img src="http://s4.images.proboards.com/xx.gif" alt=" " border="0"/></td><td align="left" valign="middle" width="55%"><font size="2"><b>Re: New 'Ignore Poster' Function !!</b></font><br/><font size="1">&#171; Reply #11 <b>Today</b> at 3:08am &#187;</font></td><td align="right" valign="bottom" height="20" width="40%"><font size="-1"></font></td></tr><tr><td colspan="3" valign="top"><hr width="100%" size="1" class="hr"><font size="2">
+<!-- google_ad_section_start -->
+<br/><b><a href="/index.cgi?action=gotopost&board=cali1&thread=2833&post=99751"><b>Today</b> at 12:19am</a>, <a href="/index.cgi?action=viewprofile&amp;user=10538" class="group7">10538</a> wrote:</b><table bgcolor="000000" class="bordercolor" cellspacing="1" width="90%"><tr><td width="100%"><table cellpadding="2" cellspacing="0" class="quote" width="100%"><tr><td width="100%"><font face="Arial,Helvetica" class="quote" size="1"><br/>Your snide comments aside, as far as I know none of the drt people are ignoring anybody.  We welcome any and all information regarding this subject that is backed up by evidence.  If you have proof of a hoax then by all means please post it.  That goes for anybody else too.  But please no &quot;the witnesses are gone so that means it's a hoax&quot; stuff.  That kind of thing only wastes our time.</font></td></tr></table></td></tr></table><br/><br/>Oh the snide comments were removed (unfortunately). But the DRT does ignore those that dont agree! That is a fact!! If not then why has none of the DRT ever answered any of the questions asked?? You know questions like.....&quot;Have the PIs interviewed any of Chads neighbors??&quot; Of course that is never answered because the PIs have spoken to the locals and NONE of the people living in the area have seen anything.....isnt that right??<br/><br/>Still waiting for the DRT to present ANY evidence of the drones being real!!! BTW where did your buddy Brent run off to??
+<!-- google_ad_section_end -->
+</font></td></tr><tr><td valign="bottom" align="left" bgcolor="444444" class="windowbg2" colspan="3"><table width="100%" border="0"><tr><td align="left"><font size="1"></font></td><td align="right"><font size="1"><a href="/index.cgi?board=cali1&action=display&thread=2833&page=1#99798">Link to Post</a> - <a href="#">Back to Top</a>&nbsp;&nbsp;</font><font size="1"><img src="http://s4.images.proboards.com/ip.gif" alt="IP: " border="0"/> Logged</font></td></tr></table><font size="1"><hr width="100%" size="1" class="hr">I used to have an open mind but my brains kept falling out.<br/><br/>Curses, Ivo locked my thread!!!   <img src="http://s4.images.proboards.com/grin.gif" alt=";D" border="0"/>  <br/></font></td></tr></table></td></tr><tr><td valign="top" align="left" width="20%" bgcolor="272A2F" class="windowbg"><a name="99803"></a>
+<a name="1211773691"></a><b><a href="/index.cgi?action=viewprofile&amp;user=murnut" class="group21">Mur</a></b><br/>New Member's Steward<br/><img src="http://s4.images.proboards.com/star.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/star.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/star.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/star.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/star.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/star.gif" alt="*" border="0"/><br/>member is offline<br/><br/><center><img src="http://i265.photobucket.com/albums/ii218/murnut/34_1_b.jpg" alt="[avatar]" border="0" width="100" height="100"/><br/><br/>Sometimes you feel like a nut, Sometimes you don't<br/><br/><br/></center><br/>Joined: May 2007<br/>Gender: Male <img src="http://s4.images.proboards.com/male.gif" alt=" " border="0"/><br/>Posts: 3,455<br/>Location: CheeseSteakville<br/></td><td valign="top" align="left" bgcolor="272A2F" class="windowbg" width="80%" height="100%"><table width="100%" height="100%" border="0" cellpadding="2" cellspacing="2"	><tr><td align="left" valign="middle" width="5%"><img src="http://s4.images.proboards.com/xx.gif" alt=" " border="0"/></td><td align="left" valign="middle" width="55%"><font size="2"><b>Re: New 'Ignore Poster' Function !!</b></font><br/><font size="1">&#171; Reply #12 <b>Today</b> at 3:48am &#187;</font></td><td align="right" valign="bottom" height="20" width="40%"><font size="-1"></font></td></tr><tr><td colspan="3" valign="top"><hr width="100%" size="1" class="hr"><font size="2">
+<!-- google_ad_section_start -->
+<br/><b><a href="/index.cgi?action=gotopost&board=cali1&thread=2833&post=99774"><b>Today</b> at 1:49am</a>, <a href="/index.cgi?action=viewprofile&amp;user=infotech" class="group0">infotech</a> wrote:</b><table bgcolor="000000" class="bordercolor" cellspacing="1" width="90%"><tr><td width="100%"><table cellpadding="2" cellspacing="0" class="quote" width="100%"><tr><td width="100%"><font face="Arial,Helvetica" class="quote" size="1"><br/><b><a href="/index.cgi?action=gotopost&board=cali1&thread=2833&post=99760"><b>Today</b> at 12:41am</a>, <a href="/index.cgi?action=viewprofile&amp;user=enlightenedseeker" class="group0">enlightenedseeker</a> wrote:</b><table bgcolor="000000" class="bordercolor" cellspacing="1" width="90%"><tr><td width="100%"><table cellpadding="2" cellspacing="0" class="quote" width="100%"><tr><td width="100%"><font face="Arial,Helvetica" class="quote" size="1">Hi thanks for the tip..function enabled  <img src="http://s4.images.proboards.com/smiley.gif" alt=":)" border="0"/> If he she contributes to discussion and not vitriolic intransigent diatribes and &quot;gang banging&quot;  , then they have an ear..not all of us have the patience of Job.<br/>Thank you</font></td></tr></table></td></tr></table><br/><br/>We have a gang bang thread? I must have missed that one.</font></td></tr></table></td></tr></table><br/><br/>ROTFL   <img src="http://s4.images.proboards.com/wink.gif" alt=";)" border="0"/>:o
+<!-- google_ad_section_end -->
+</font></td></tr><tr><td valign="bottom" align="left" bgcolor="272A2F" class="windowbg" colspan="3"><table width="100%" border="0"><tr><td align="left"><font size="1"></font></td><td align="right"><font size="1"><a href="/index.cgi?board=cali1&action=display&thread=2833&page=1#99803">Link to Post</a> - <a href="#">Back to Top</a>&nbsp;&nbsp;</font><font size="1"><img src="http://s4.images.proboards.com/ip.gif" alt="IP: " border="0"/> Logged</font></td></tr></table><font size="1"><hr width="100%" size="1" class="hr">Formerly known as <a href="http://www.myspace.com/murnut" target="_blank">murnut</a><br/><a href="http://lucianarchy.proboards21.com/index.cgi?action=recent" target="_blank">Last 75 posts from All at OMF</a> <br/><a href="http://www.youtube.com/watch?v=e8KeeDqE5Xc" target="_blank">EXO-COMEDY</a><br/><a href="http://www.youtube.com/watch?v=aGSh8Rfj5f4" target="_blank">MY EYES WONT DRY</a>**<a href="http://www.youtube.com/watch?v=ZSgUPKNG2Ks" target="_blank">MY EYES WONT DRY 2</a><br/></font></td></tr></table></td></tr><tr><td valign="top" align="left" width="20%" bgcolor="444444" class="windowbg2"><a name="99804"></a>
+<a name="1211773834"></a><b><a href="/index.cgi?action=viewprofile&amp;user=etherian" class="group0">etherian</a></b><br/>Founding Contributor<br/><img src="http://s4.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/starblue.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/starblue.gif" alt="*" border="0"/><br/>member is offline<br/><br/><center><img src="http://i192.photobucket.com/albums/z268/humanoider/Avatar3copy.jpg" alt="[avatar]" border="0" width="100" height="100"/><br/><br/>Wired...<br/><br/><br/></center><br/>Joined: Jul 2007<br/>Posts: 1,552<br/></td><td valign="top" align="left" bgcolor="444444" class="windowbg2" width="80%" height="100%"><table width="100%" height="100%" border="0" cellpadding="2" cellspacing="2"	><tr><td align="left" valign="middle" width="5%"><img src="http://s4.images.proboards.com/xx.gif" alt=" " border="0"/></td><td align="left" valign="middle" width="55%"><font size="2"><b>Re: New 'Ignore Poster' Function !!</b></font><br/><font size="1">&#171; Reply #13 <b>Today</b> at 3:50am &#187;</font></td><td align="right" valign="bottom" height="20" width="40%"><font size="-1"></font></td></tr><tr><td colspan="3" valign="top"><hr width="100%" size="1" class="hr"><font size="2">
+<!-- google_ad_section_start -->
+You mean to tell me that they haven't come up with verification of the drones, yet?   <img src="http://s4.images.proboards.com/cheesy.gif" alt=":D" border="0"/><br/><br/>Oops, sorry. That was snide. Ignore Ignore.
+<!-- google_ad_section_end -->
+</font></td></tr><tr><td valign="bottom" align="left" bgcolor="444444" class="windowbg2" colspan="3"><table width="100%" border="0"><tr><td align="left"><font size="1">&#171; <i>Last Edit:</i> <b>Today</b> at 3:52am by <a href="/index.cgi?action=viewprofile&amp;user=etherian" class="group0">etherian</a> &#187;</font></td><td align="right"><font size="1"><a href="/index.cgi?board=cali1&action=display&thread=2833&page=1#99804">Link to Post</a> - <a href="#">Back to Top</a>&nbsp;&nbsp;</font><font size="1"><img src="http://s4.images.proboards.com/ip.gif" alt="IP: " border="0"/> Logged</font></td></tr></table></td></tr></table></td></tr><tr><td valign="top" align="left" width="20%" bgcolor="272A2F" class="windowbg"><a name="99806"></a>
+<a name="1211774062"></a><b><a href="/index.cgi?action=viewprofile&amp;user=platinumlurker" class="group18">Shads</a></b><br/>Platinum Lurker Award<br/><img src="http://s4.images.proboards.com/stargreen.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/stargreen.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/stargreen.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/stargreen.gif" alt="*" border="0"/><img src="http://s4.images.proboards.com/stargreen.gif" alt="*" border="0"/><br/>member is offline<br/><br/><center><img src="http://i102.photobucket.com/albums/m99/PauliePondskum/NewLurkerIcon.jpg" alt="[avatar]" border="0" width="100" height="100"/><br/><br/><br/></center><br/>Joined: Feb 2008<br/>Gender: Male <img src="http://s4.images.proboards.com/male.gif" alt=" " border="0"/><br/>Posts: 407<br/>Location: Lurking<br/></td><td valign="top" align="left" bgcolor="272A2F" class="windowbg" width="80%" height="100%"><table width="100%" height="100%" border="0" cellpadding="2" cellspacing="2"	><tr><td align="left" valign="middle" width="5%"><img src="http://s4.images.proboards.com/xx.gif" alt=" " border="0"/></td><td align="left" valign="middle" width="55%"><font size="2"><b>Re: New 'Ignore Poster' Function !!</b></font><br/><font size="1">&#171; Reply #14 <b>Today</b> at 3:54am &#187;</font></td><td align="right" valign="bottom" height="20" width="40%"><font size="-1"></font></td></tr><tr><td colspan="3" valign="top"><hr width="100%" size="1" class="hr"><font size="2">
+<!-- google_ad_section_start -->
+<br/><b><a href="/index.cgi?action=gotopost&board=cali1&thread=2833&post=99804"><b>Today</b> at 3:50am</a>, <a href="/index.cgi?action=viewprofile&amp;user=etherian" class="group0">etherian</a> wrote:</b><table bgcolor="000000" class="bordercolor" cellspacing="1" width="90%"><tr><td width="100%"><table cellpadding="2" cellspacing="0" class="quote" width="100%"><tr><td width="100%"><font face="Arial,Helvetica" class="quote" size="1">You mean to tell me that they haven't come up with verification of the drones, yet?   <img src="http://s4.images.proboards.com/cheesy.gif" alt=":D" border="0"/><br/><br/></font></td></tr></table></td></tr></table><br/><br/>LOL<br/>Well Eth, if you ask tomi they have the proof but they are not able to release it yet!! Because of the sensitive nature of the investigation and our knowledge of their awesome investigative skills, we are just supposed to trust them at their word!! 
+<!-- google_ad_section_end -->
+</font></td></tr><tr><td valign="bottom" align="left" bgcolor="272A2F" class="windowbg" colspan="3"><table width="100%" border="0"><tr><td align="left"><font size="1">&#171; <i>Last Edit:</i> <b>Today</b> at 3:55am by <a href="/index.cgi?action=viewprofile&amp;user=platinumlurker" class="group18">Shads</a> &#187;</font></td><td align="right"><font size="1"><a href="/index.cgi?board=cali1&action=display&thread=2833&page=1#99806">Link to Post</a> - <a href="#">Back to Top</a>&nbsp;&nbsp;</font><font size="1"><img src="http://s4.images.proboards.com/ip.gif" alt="IP: " border="0"/> Logged</font></td></tr></table><font size="1"><hr width="100%" size="1" class="hr">I used to have an open mind but my brains kept falling out.<br/><br/>Curses, Ivo locked my thread!!!   <img src="http://s4.images.proboards.com/grin.gif" alt=";D" border="0"/>  <br/></font></td></tr></table></td></tr><tr><td colspan="2" width="100%" class="titlebg" bgcolor="669999"><table cellpadding="0" cellspacing="0" border="0" width="100%"><tr><td width="50%"> &nbsp; &nbsp;<a href="javascript:popWindow('searchpopup&board=cali1&thread=2833');"><img src="http://s4.images.proboards.com/search2.gif" alt="[Search This Thread]" border="0"/></a></td><td width="50%" align="right"><a href="/index.cgi?board=cali1&action=sendtopic&thread=2833"><img src="http://s4.images.proboards.com/buttons/sendtopic.gif" alt="[Send Topic To Friend]" border="0"/></a> <a href="/index.cgi?board=cali1&action=print&thread=2833"><img src="http://s4.images.proboards.com/buttons/print.gif" alt="[Print]" border="0"/></a> </td></tr></table></td></tr></table></td></tr></table>       <table width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td align="right"><select id="forumjump" onchange="if(this.options[this.selectedIndex].value) window.location=this.options[this.selectedIndex].value;"><option value="">Forum Jump</option><option value="">--------------------</option><option value="/index.cgi">&#187; Home</option><option value="">--------------------</option><option value="/index.cgi#general">&#187; General</option><option value="">--------------------</option><option value="/index.cgi?board=thingstodo">- Upcoming Skypecast! </option><option value="/index.cgi?board=rules">- General Board Rules Regarding Posting</option><option value="/index.cgi?board=general">- General Discussion</option><option value="/index.cgi?board=newmembers">- New Members, Welcome to OM</option><option value="">--------------------</option><option value="/index.cgi#uforelatedtopics">&#187; UFO Related Topics</option><option value="">--------------------</option><option value="/index.cgi?board=analysis">- Image Analysis</option><option value="/index.cgi?board=ufotexas">- Texas UFO sightings 2008</option><option value="/index.cgi?board=cali1">- California Drone Images / CARET Documents.</option><option value="/index.cgi?board=ufosandextraterrestrial">- UFO/ Alien / Exobiology</option><option value="/index.cgi?board=information">- Extraordinary UFO Cases</option><option value="/index.cgi?board=uforeports">- UFO Reports</option><option value="/index.cgi?board=incredibledocumentedstory">- UFO Flap of 'Fifty-Two / Beyond ALL doubt</option><option value="/index.cgi?board=ohareufo">- O'Hare UFO sighting</option><option value="/index.cgi?board=lunareclipseufo">- "Lunar Eclipse UFO" By: Jeromy Staggs</option><option value="">--------------------</option><option value="/index.cgi#disclosure">&#187; Disclosure Related Topics</option><option value="">--------------------</option><option value="/index.cgi?board=unitednations">- United Nations Secret UFO Meeting</option><option value="/index.cgi?board=futuretalk">- Exopolitics</option><option value="/index.cgi?board=initiative">- Disclosure Initiative - 2010</option><option value="/index.cgi?board=dansmith">- "Show Time"? - Disclosure</option><option value="/index.cgi?board=dansmithsom">- Dan Smith's Board</option><option value="/index.cgi?board=core">- The Core Story</option><option value="/index.cgi?board=projectserpo">- SERPO</option><option value="/index.cgi?board=links"> --- SERPO INFORMATION - ARCHIVE</option><option value="/index.cgi?board=othernonserpodisclosures">- Seinu Disclosure </option><option value="/index.cgi?board=talk">- Project Camelot</option><option value="/index.cgi?board=philosophical">- Disclosure, ET, Spiritualism & Religion</option><option value="">--------------------</option><option value="/index.cgi#other">&#187; Topics Of Special Interest</option><option value="">--------------------</option><option value="/index.cgi?board=johnlear">- John Lear</option><option value="/index.cgi?board=research">- ENCOUNTERS</option><option value="/index.cgi?board=clickonmedialinks">- Recommended watching / listening</option><option value="/index.cgi?board=bones">- The Bonesian Universe</option><option value="/index.cgi?board=Paranormal">- Paranormal Discussion</option><option value="/index.cgi?board=PSI">- PSI </option><option value="/index.cgi?board=scepticism">- Progressive Scepticism</option><option value="/index.cgi?board=polls">- Polls</option><option value="">--------------------</option><option value="/index.cgi#vidboard">&#187; Video Board</option><option value="">--------------------</option><option value="/index.cgi?board=cnn1">- video board 1 - History Channel - US military base UFOs</option><option value="/index.cgi?board=videoboard2">- Video Board 2 - History Channel - USO's</option><option value="/index.cgi?board=videoboard3">- Video Board 3 - History Channel - FDR USO case</option><option value="/index.cgi?board=videoboard4">- Video Board 4 - History Channel - Cattle Mutilations</option><option value="">--------------------</option><option value="/index.cgi#bogs">&#187; Forum Member Blogs</option><option value="">--------------------</option><option value="/index.cgi?board=blogs">- Forum Member Blogs</option><option value="">--------------------</option><option value="/index.cgi#board">&#187; OM Casts</option><option value="">--------------------</option><option value="/index.cgi?board=info">- OM Cast Information & Announcements</option><option value="/index.cgi?board=omcast">- OM-Cast archives</option><option value="/index.cgi?board=feedback">- OM Casts Main Discussion</option><option value="">--------------------</option><option value="/index.cgi#video">&#187; Hosted Video of the moment</option><option value="">--------------------</option><option value="/index.cgi?board=video">- Current hosted video - Screen 1 </option><option value="/index.cgi?board=video2">- Current hosted video - Screen 2 </option><option value="/index.cgi?board=video3">- Current hosted video - Screen 3</option><option value="/index.cgi?board=video4">- Current hosted video - Screen 4</option><option value="">--------------------</option><option value="/index.cgi#Psirelateddiscussion">&#187; </option><option value="">--------------------</option></select></td></tr></table>
+    </td>
+  </tr>
+</table>
+<br />
+
+<br/><script>
+//Ignore Members v1.0 [CB]
+//Revised for Proboards 4.5 - Eton
+//Copyright 01-02-2006 ~Wonder
+//May be reposted anywhere as long as this header remains in tact
+
+
+//Place in Global Footer
+
+//Enter the group number of member groups people cannot ignore separated with a comma. 1=admin, 2=gmod, 3=mod, 4+=custom. To find this number, in the member group pulldown menu in their profile, starting from the dotted line, count down until you hit their member group.
+
+cannotIgnore="1,3,4,21,";
+
+//Enter the URLs to the images you want for the ignore/unignore icons
+ignoreIconUrl="http://www.proboards.com/v4images/lipsrsealed.gif";
+unignoreIconUrl="http://www.proboards.com/v4images/cheesy.gif";
+
+if(location.href.match(/action=(display|goto|viewprofile|pmview|(user)?recent|calendarview)/))
+{
+  usersToIgnore=((document.cookie.match(/\bignore\=([^;]+)/))?RegExp.$1:"");
+
+  td=document.getElementsByTagName("td");
+  for(i=0;i<td.length;i++)
+  {
+    if(td[i].width=="20%" && td[i].className.match(/windowbg/))
+    {
+      a=td[i].getElementsByTagName("a");
+      if(a.length>1)
+      {
+        temp=a[0].href.match(/user\=/)?1:2;
+        user=(a[temp].href.match(/user\=\w+/))[0].split("=")[1];
+        group=0;
+        if(a[temp].className.match(/group(\d+)/)) group=parseInt(RegExp.$1,10);
+        if(!(","+cannotIgnore+",").match(","+group+","))
+        {
+          if(String(","+usersToIgnore+",").match(","+user+","))
+          {
+            td[i].getElementsByTagName("center")[0].innerHTML+='<a href=javascript:unignore("'+user+'")><img src="'+unignoreIconUrl+'" border=0 alt="[Ignored: Click to unignore]"></a>';
+            if(!location.href.match(/action\=viewprofile/ ))
+            {
+              td[i].nextSibling.firstChild.style.display="none";
+              td[i].nextSibling.vAlign="middle";
+              c=document.createElement("center" );
+              c.innerHTML="You have chosen to ignore "+a[temp].innerHTML+".";
+              td[i].nextSibling.insertBefore(c,td[i].nextSibling.firstChild);
+            }
+          }
+          else
+          {
+            td[i].getElementsByTagName("center")[0].innerHTML+='<a href=javascript:ignore("'+user+'")><img src="'+ignoreIconUrl+'" border=0 alt="[Click to ignore]"></a>';
+          }
+        }
+      }
+    }
+  }
+}
+
+function ignore(user)
+{
+  document.cookie="ignore="+String(user+","+usersToIgnore).replace(/(^,)|(,$)|(,{2,})/g,"")+"; expires=Monday, 04-Apr-2025 05:00:00 GMT";
+  location.reload(true);
+}
+
+function unignore(user)
+{
+  document.cookie="ignore="+(","+usersToIgnore+",").replace(","+user+",", ",").replace(/(^,+)|(,+$)|(,{2,})/g,"")+"; expires=Monday, 04-Apr-2025 05:00:00 GMT";
+  location.reload(true);
+}
+</script>
+
+
+
+<script type="text/javascript">
+<!--
+/*
+Report To Admin v1.2
+Copyright © 2005-2006 Bradley Nelson a.k.a. CCWorld
+All Rights Reserved
+
+Do not repost without permission.
+For use on Proboards Boards only.
+This Header must remain intact at all times.
+*/
+
+var reportLink = "Report to Admin/Mods";
+var reportSubject = "Report. ";
+var reportBody = "I am reporting the following user for actions in the following thread.";
+var reportTo = "admin";
+var reportTo = "admin,ivo5000,surfer,ufonaut,jakereason,garuda,fore,calikid,dragonfire";
+
+var tds = document.getElementsByTagName("td");
+var i; var recentPostId; var recentName; var recentPro; var pageLink; var cRptLink;
+function URLencode(sStr) {
+return escape(sStr).replace(/\+/g, '%2B').replace(/\"/g,'%22').replace(/\'/g, '%27');}
+if(location.href.match(/action=display/i) && document.cookie.match(/user\=([\w\d]+?)\;/i)){
+pageLink = location.href.split(/#/i)[0]
+for(i=0; i<tds.length; i++){
+if(tds.item(i).align == "right" && tds.item(i).firstChild.nodeName.match(/font/i)){
+if(tds.item(i).lastChild.firstChild.nodeName.match(/img/i) && tds.item(i).lastChild.firstChild.alt.match(/IP:/i)){
+tds.item(i).firstChild.replaceChild(document.createTextNode(" - "), tds.item(i).firstChild.lastChild);
+cRptLink = document.createElement("a");
+cRptLink.href = "/index.cgi?action=pmsend&to="+reportTo+"&subject="+URLencode(reportSubject+recentName)+"&message="+URLencode(reportBody +"\n\n[ur"+"l="+recentPro+"]"+recentName+"[/ur"+"l] for [u"+"rl="+pageLink+"#"+recentPostId+"] this thread[/u"+"rl].")
+cRptLink.style.color = '#FF0000';
+cRptLink.appendChild(document.createTextNode(reportLink));
+tds.item(i).firstChild.appendChild(cRptLink);
+tds.item(i).firstChild.appendChild(document.createTextNode(" "));}}
+else if(tds.item(i).width == "20%" && tds.item(i).firstChild.nodeName.match(/a/i)){
+if(tds.item(i).firstChild.name.match(/^\d+$/i)){
+recentPostId = tds.item(i).firstChild.name;
+if (tds.item(i).getElementsByTagName("a").length >= 2){
+if(tds.item(i).firstChild.nextSibling.firstChild.firstChild.nodeName.match(/font/i)){
+recentName = tds.item(i).firstChild.nextSibling.firstChild.firstChild.firstChild.data;
+} else {
+recentName = tds.item(i).firstChild.nextSibling.firstChild.firstChild.data;}
+recentPro = tds.item(i).firstChild.nextSibling.firstChild.href;
+} else {
+recentPro = "#";
+recentName = "A Guest";
+}}}}}
+// -->
+</script> 
+
+
+
+<center>
+
+
+
+
+<a href="
+http://www.4shared.com/dir/7251328/da8509fa/sharing.html"><b>For more Open Minds Forum  posting 'smilies' - CLICK HERE!</b></a><p>
+
+
+
+
+<a href="http://astore.amazon.com/opeminfor-20">OMF Books and DVD's - CLICK HERE</a><p>
+
+<a href="http://www.omeft.com/"><img src="http://i25.tinypic.com/2cmp6wh.jpg" ></a><p>
+
+<a href="http://www.spreadshirt.net/shop.php?sid=278373"><img src="http://i16.tinypic.com/54n35l2.jpg" ></a><p>
+
+
+<!--  Start Bravenet.Com Service Code -->
+<div style="line-height: 13px;color:white;padding:10px;">
+<a href="javascript:void();" style="float: left; margin-right: 10px;color:white" onclick="javascript:window.open('http://pub29.bravenet.com/guestmap/show.php?usernum=2487552374&lightmap=0&icons=0&entrylist=0&zoom=0&welcome=1','bnetguestmap','toolbar=0,location=0,directories=0,status=0,menubar=0,scrollbars=0,resizable=0,width=720,height=470,top=110,left=110');"><img src="http://assets.bravenet.com/common/images/cpcode/dark-color-guestmap.gif" width="32" height="32" alt="Put a Pin on the Map" border="0"></a>
+<a href="javascript:void();" style="font-size: 12px; font-weight: bold; color:white" onclick="javascript:window.open('http://pub29.bravenet.com/guestmap/show.php?usernum=2487552374&lightmap=0&icons=0&entrylist=0&zoom=0&welcome=1','bnetguestmap','toolbar=0,location=0,directories=0,status=0,menubar=0,scrollbars=0,resizable=0,width=720,height=470,top=110,left=110');">View my Guestmap</a><br>
+<a href="http://www.bravenet.com/webtools/guestmap/" style="font-size: 10px; color:white;">Free Guestmaps by Bravenet.com</a>
+<br style="clear: left;">
+</div>
+<!-- End Bravenet.Com Service Code -->
+
+
+
+
+
+<a href="http://starstreamresearch.com/index.html"><img src="http://i2.tinypic.com/4tkrpxk.jpg" border="0" alt="Image and video hosting by TinyPic"></a><p>
+
+<a href="http://www.freedomain.co.nr/" target="_blank">www.freedomain.co.nr
+                                                                                      </a></center>
+
+
+
+
+
+
+
+
+<!-- Start Bravenet.com Service Code -->
+<script language="JavaScript" type="text/javascript" src="http://pub32.bravenet.com/counter/code.php?id=395574&usernum=2725782523&cpv=2"></script>
+<!-- End Bravenet.com Service Code -->
+
+<script type="text/javascript">
+<!--
+/*
+Modify image size to fit forum
+By Todge
+Please keep this header intact
+*/
+
+var picWidth = '700'; //Maximum image width..
+var picHeight = '700'; //Maximum image height..
+
+var pics = document.images;
+
+window.onload = imageSize;
+function imageSize()
+{
+
+var p=pics.length-1;
+while(p>-1)
+{
+if(pics[p].alt=='[image] ')
+{
+if(pics[p].width>picWidth || pics[p].height>picHeight)
+{
+var thisPicWidth = picWidth;
+if(pics[p].height/(pics[p].width/picWidth)>picHeight)
+{
+thisPicWidth = pics[p].width/(pics[p].height/picHeight)
+}
+var newWidth = 100-parseInt(thisPicWidth/pics[p].width*100);
+var picLoaded = document.createElement('A');
+picLoaded.setAttribute('href',pics[p].src);
+picLoaded.setAttribute('target','_blank');
+picLoaded.innerHTML = '<font size="0">This image is reduced by '+newWidth+'%, click it to view full size.</font><br><img src="'+pics[p].src+'" width="'+thisPicWidth+'" border="0">';
+pics[p].parentNode.replaceChild(picLoaded,pics[p]);
+}}
+p--;
+}}
+// -->
+</script>
+
+<script type="text/javascript">
+/*----------------------------------------*\
+|Report Posts
+|Created by Simie, (C) 2006-Present.
+|Do not repost without permission
+\*----------------------------------------*/
+var script = document.createElement("script");
+script.src="http://pb.proscripts.co.uk/report/js.js";
+script.type="text/javascript";
+document.getElementsByTagName("head")[0].appendChild(script);
+</script> 
+
+
+
+<center><form method="get" action="http://www.google.com/custom" target="_top"><table border="0"><tr><td nowrap="nowrap" valign="top" align="left" height="32"><a href="http://www.google.com/"><img src="http://www.google.com/logos/Logo_25wht.gif" border="0" alt="Google"></img></a></td><td nowrap="nowrap"><input type="hidden" name="domains" value="lucianarchy.proboards21.com"></input><input type="text" name="q" size="31" maxlength="255" value=""></input> <input type="submit" name="sa" value="Search"></input></td></tr><tr><td> </td><td nowrap="nowrap"><table><tr><td><input type="radio" name="sitesearch" value="" checked="checked"></input><font size="-1" color="#000000">Web</font></td><td><input type="radio" name="sitesearch" value="lucianarchy.proboards21.com"></input><font size="-1" color="#000000">lucianarchy.proboards21.com</font></td></tr></table><input type="hidden" name="client" value="pub-4696585109196199"></input><input type="hidden" name="forid" value="1"></input><input type="hidden" name="ie" value="ISO-8859-1"></input><input type="hidden" name="oe" value="ISO-8859-1"></input><input type="hidden" name="safe" value="active"></input><input type="hidden" name="cof" value="GALT:#008000;GL:1;DIV:#336699;VLC:663399;AH:center;BGC:FFFFFF;LBGC:336699;ALC:0000FF;LC:0000FF;T:000000;GFNT:0000FF;GIMP:0000FF;FORID:1;"></input><input type="hidden" name="hl" value="en"></input></td></tr></table></form></center>
+<center><a href="http://www.proboards.com/credit-purchase.cgi?lucianarchy.proboards21.com">Click Here To Make This Board Ad-Free</a></center><br />
+<center>
+
+<script type="text/javascript"><!--
+google_ad_client = "pub-4696585109196199";
+google_ad_width = 728;
+google_ad_height = 15;
+google_ad_format = "728x15_0ads_al";
+google_ad_channel ="7644498539";
+google_color_border = "000000";
+google_color_bg = "444444";
+google_color_link = "00FFFF";
+google_color_url = "00FFFF";
+google_color_text = "FFFFFF";
+//--></script>
+<script type="text/javascript"
+  src="http://pagead2.googlesyndication.com/pagead/show_ads.js">
+</script>
+<br/>
+</center>
+<br/><center><font face="Verdana,Arial" size="-2">This Board Hosted For FREE By <a href="http://www.proboards.com/" target="_blank">ProBoards</a><br/>Get Your Own <a href="http://www.proboards.com/" target="_blank">Free Message Board</a>!</font></center>
+</body>
+</html>
+

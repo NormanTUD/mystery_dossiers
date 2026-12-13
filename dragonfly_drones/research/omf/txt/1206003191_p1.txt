@@ -1,0 +1,355 @@
+Open Minds Forum - Changes to Isaac's website?
+UFO Alien Disclosure Serpo Seinu Disclosure The Open Minds Forum
+drone ufo, drone, saladfingers, CARET, Isaac X, droneufo, Chad, C2C drone
+Open Minds Forum
+« Changes to Isaac's website? »
+Welcome Guest.  Please
+Login
+or
+Register
+.
+Mar 27, 2008, 8:30am
+[Home]
+[Help]
+[Search]
+[Calendar]
+[Login]
+[Register]
+Open Minds Forum
+::
+UFO Related Topics
+::
+California Drone Images / CARET Documents.
+:: Changes to Isaac's website?
+Author
+Topic: Changes to Isaac's website? (Read 452 times)
+fulminic
+Full Member
+member is offline
+Joined: Jun 2007
+Posts: 83
+Changes to Isaac's website?
+« Thread Started on Mar 20, 2008, 9:53am »
+I just received an email from WatchThatPage.com, a service that sends you an email as soon as changed are made to a website you are monitoring. I registered Isaac's page in i think July last year and now for the first time i received an email:
+WatchThatPage: 1 pages changed
+*******************************************************
+Differences in page
+http://isaaccaret.fortunecity.com/
+*******************************************************
+I'm not sure what has changed, i dont notice any differences. Maybe it was something fortunecity changed (the ads for instance) but then why didnt i receive notifications earlier? Or did Isaac come by and make some subtle changes to his website?
+Link to Post
+-
+Back to Top
+Logged
+onthefence
+Medal of Initiative Award
+member is offline
+Joined: May 2007
+Gender: Male
+Posts: 717
+Re: Changes to Isaac's website?
+« Reply #1 on Mar 20, 2008, 10:22am »
+You have to compare the HTML from each page, it looks like fortunecity.com is simply applying advertising rules to the contents. Of all the changes found, the biggest examples are removal of unnecessary line ending  after < BR > and insertion of id, probably to reference possible advertising link soon.
+Link to Post
+-
+Back to Top
+Logged
+"Only the puny secrets need protecting. Big discoveries are protected by public incredulity." Marshall McLuhan
+magooollo
+Founding Contributor
+member is offline
+Joined: May 2007
+Posts: 1,683
+Re: Changes to Isaac's website?
+« Reply #2 on Mar 20, 2008, 10:30am »
+nothing has changed by the looks of it just the google ad at the top, did OMF ever find out who owned the site
+Link to Post
+-
+Back to Top
+Logged
+OrIδn
+Member of High Respect
+member is offline
+ॐ
+Joined: Dec 2007
+Gender: Male
+Posts: 451
+Location: δ-9
+Re: Changes to Isaac's website?
+« Reply #3 on Mar 20, 2008, 11:16am »
+Quote:
+did OMF ever find out who owned the site
+Im not sure ... and Im also not sure if this is any help.....  but I just found this....  prolly no help.. but.... anyway.....
+Organization Name:  Iland Internet Solutions Corporation
+Address: 1235 North Loop West
+City, State: Houston , TX
+Postal Code: 77008
+Country: US
+Server: isaaccaret.fortunecity.com
+IP Address: 64.152.35.231
+Organization: Level 3 Communications
+Country: United States
+Blessings
+Link to Post
+-
+Back to Top
+Logged
+"Believe, and you seed your reality with power.
+Unite, and our power will seed this planet with Reality."
+sophia
+Forum Peer-Group Member
+member is offline
+Joined: Jul 2007
+Posts: 246
+Re: Changes to Isaac's website?
+« Reply #4 on Mar 22, 2008, 11:14pm »
+@OrI�n
+I had just assumed that this had been done long ago.
+Since you got me thinking about it I figured I'd take a shot.
+I started by doing a standard trace route on the URL (just using TRACERT).
+It yielded the following:
+Quote:
+Tracing route to isaaccaret.fortunecity.com [64.152.35.231]
+over a maximum of 30 hops:
+1    <1 ms    <1 ms    <1 ms  192.168.1.1
+2     8 ms    20 ms     9 ms  10.72.192.1
+3    10 ms    11 ms     7 ms  gw03.mtnk.phub.net.cable.rogers.com [66.185.90.97]
+4    10 ms    15 ms    13 ms  gw01.mtnk.phub.net.cable.rogers.com [66.185.83.97]
+5    12 ms    22 ms    11 ms  so-1-3-0.gw02.mtnk.phub.net.cable.rogers.com [66.185.80.162]
+6    32 ms    29 ms    28 ms  pos-1-0.igw01.ny8th.phub.net.cable.rogers.com [66.185.81.13]
+7    30 ms    30 ms    30 ms  so-0-3-2.mpr1.lga5.us.above.net [64.124.128.193]
+8    32 ms    30 ms    32 ms  so-1-2-0.mpr1.dca2.us.above.net [64.125.26.101]
+9    30 ms    41 ms    51 ms  so-6-0-0.mpr1.iad1.us.above.net [64.125.28.126]
+10    45 ms    34 ms    35 ms  so-3-0-0.mpr1.iad5.us.above.net [64.125.29.230]
+11    35 ms    40 ms    37 ms  so-6-0-0.mpr1.iad2.us.above.net [64.125.27.73]
+12    36 ms    35 ms    37 ms  so-3-0-0.mpr1.iad10.us.above.net [64.125.30.117]
+13    47 ms    45 ms    46 ms  4.68.127.49
+14    48 ms    51 ms    58 ms  vlan99.csw4.Washington1.Level3.net [4.68.17.254]
+15    54 ms    53 ms    54 ms  ae-93-93.ebr3.Washington1.Level3.net [4.69.134.173]
+16    51 ms    53 ms    54 ms  ae-3.ebr4.NewYork1.Level3.net [4.69.132.94]
+17    44 ms    50 ms    66 ms  ae-83-83.csw3.NewYork1.Level3.net [4.69.134.106]
+18    47 ms    43 ms    43 ms  ae-21-79.car1.NewYork1.Level3.net [4.68.16.67]
+19    46 ms    47 ms    44 ms  64.152.35.231
+Trace complete.
+Among other things this confirmed the IP address in your post and tells us that the Level3 server it's running on appears to be in New York.
+I then queried the WhoIs database at ZoneEdit.com to get a break down on the IP.
+It revealed the following;
+Quote:
+Level 3 Communications, Inc. LC-ORG-ARIN NET-64-152-0-0-1
+64.152.0.0 - 64.159.255.255
+Iland Internet Solutions Corporation LVLT-IISC-1-64-152-35-128 NET-64-152-35-128-1
+64.152.35.128 - 64.152.35.255
+# ARIN WHOIS database, last updated 2008-03-21 19:10
+# Enter ? for additional hints on searching ARIN's WHOIS database.
+The second block, that is Iland Internet Solutions Corporation, is contained within the first so I redirected my query there and got this:
+Quote:
+OrgName:    Iland Internet Solutions Corporation
+OrgID:      IISC-1
+Address:    1235 North Loop West
+Address:    Suite 205
+City:       Houston
+StateProv:  TX
+PostalCode: 77008
+Country:    US
+NetRange:   64.152.35.128 - 64.152.35.255
+CIDR:       64.152.35.128/25
+NetName:    LVLT-IISC-1-64-152-35-128
+NetHandle:  NET-64-152-35-128-1
+Parent:     NET-64-152-0-0-1
+NetType:    Reallocated
+Comment:
+RegDate:    2006-12-13
+Updated:    2006-12-13
+OrgAbuseHandle: ILAND-ARIN
+OrgAbuseName:   iland Abuse
+OrgAbusePhone:  +1-713-868-2267
+OrgAbuseEmail:  abuse@iland.com
+OrgNOCHandle: NOC1517-ARIN
+OrgNOCName:   NOC
+OrgNOCPhone:  +1-713-868-2267
+OrgNOCEmail:  noc@iland.com
+OrgTechHandle: HRR-ARIN
+OrgTechName:   Rubio, Hermes Rafael
+OrgTechPhone:  +1-713-868-2267
+OrgTechEmail:  noc@iland.com
+# ARIN WHOIS database, last updated 2008-03-21 19:10
+# Enter ? for additional hints on searching ARIN's WHOIS database.
+Basically just confirms what you've posted plus adds a bit of additional information like the tech email contacts and the phone number.
+If this helps, I'm only sorry I didn't know earlier
+Link to Post
+-
+Back to Top
+Logged
+10538
+Goldstar Contributer Award
+member is offline
+Searching for the truth ..... and fighting disinfo
+Joined: Feb 2007
+Gender: Male
+Posts: 1,775
+Location: California
+Re: Changes to Isaac's website?
+« Reply #5 on Mar 23, 2008, 12:18am »
+I really have no idea what is going on with that website.  I found it ironic that when Fulminic started this thread I had already been suspicious and had asked a few questions about it privately.  Fulminic's post sort of confirmed what I was thinking that some changes had been made and then those changes were reversed the next day.  What I noticed was a difference in the way the paragraphs were aligned or a change in font.  I'm not sure what could account for those changes.  Maybe the Fortune city ads could account for it but I'm not sure because the ads are at the top and bottom.  Still, I can't rule out the possibility that Isaac may sending a subtle message that he is still alive and kicking.
+«
+Last Edit:
+Mar 23, 2008, 12:22am by
+10538
+»
+Link to Post
+-
+Back to Top
+Logged
+My Drone Video
+sophia
+Forum Peer-Group Member
+member is offline
+Joined: Jul 2007
+Posts: 246
+Re: Changes to Isaac's website?
+« Reply #6 on Mar 23, 2008, 2:28am »
+Based on onthefence's analysis, I would have to allow that these are changes, possibly completely automated, that are not necessarily significant..., and yet my mind remains open
+Could we probably obtain the answer to this, and maybe some other questions by simply calling 1-713-868-2267 and talking to "Rubio, Hermes Rafael", or emailing him at noc@iland.com?
+Link to Post
+-
+Back to Top
+Logged
+onthefence
+Medal of Initiative Award
+member is offline
+Joined: May 2007
+Gender: Male
+Posts: 717
+Re: Changes to Isaac's website?
+« Reply #7 on Mar 23, 2008, 2:52am »
+Mar 23, 2008, 2:28am
+,
+sophia
+wrote:
+Based on onthefence's analysis, I would have to allow that these are changes, possibly completely automated, that are not necessarily significant..., and yet my mind remains open
+Could we probably obtain the answer to this, and maybe some other questions by simply calling 1-713-868-2267 and talking to "Rubio, Hermes Rafael", or emailing him at noc@iland.com?
+I the spirit of most clubs, you have just volunteered yourself
+You can also easily create a FREE website at
+fortunecity.com
+and monitor the html  using an update scanner (like
+this one
+available for Firefox).
+It will be interesting what your research reveals.
+Link to Post
+-
+Back to Top
+Logged
+"Only the puny secrets need protecting. Big discoveries are protected by public incredulity." Marshall McLuhan
+magooollo
+Founding Contributor
+member is offline
+Joined: May 2007
+Posts: 1,683
+Re: Changes to Isaac's website?
+« Reply #8 on Mar 23, 2008, 11:30am »
+seems the source is in houstan texas, so is issac a texan.  Anywhere near stephanville
+Link to Post
+-
+Back to Top
+Logged
+onthefence
+Medal of Initiative Award
+member is offline
+Joined: May 2007
+Gender: Male
+Posts: 717
+Re: Changes to Isaac's website?
+« Reply #9 on Mar 23, 2008, 12:40pm »
+Mar 23, 2008, 11:30am
+,
+magooollo
+wrote:
+seems the source is in houstan texas, so is issac a texan.  Anywhere near stephanville
+I live 1600 miles from that webhost, and I signed up for a free web page there.
+Link to Post
+-
+Back to Top
+Logged
+"Only the puny secrets need protecting. Big discoveries are protected by public incredulity." Marshall McLuhan
+Forum Jump
+--------------------
+» Home
+--------------------
+» General
+--------------------
+- General Board Rules Regarding Posting
+- General Discussion
+- New Members, Welcome to OM
+--------------------
+» UFO Related Topics
+--------------------
+- Texas UFO sightings 2008
+- California Drone Images / CARET Documents.
+- UFO/ Alien / Exobiology
+- Extraordinary UFO Cases
+- UFO Reports
+- UFO Flap of 'Fifty-Two / Beyond ALL doubt
+- O'Hare UFO sighting
+- "Lunar Eclipse UFO" By: Jeromy Staggs
+--------------------
+» Disclosure Related Topics
+--------------------
+- United Nations Secret UFO Meeting
+- Exopolitics
+- "Show Time"? - Disclosure
+- SERPO
+--- SERPO INFORMATION - ARCHIVE
+- Seinu Disclosure
+- Project Camelot
+- The Core Story
+- Dan Smith's Board
+- Disclosure, ET, Spiritualism & Religion
+--------------------
+» Topics Of Special Interest
+--------------------
+- John Lear
+- ENCOUNTERS
+- Recommended watching / listening
+- The Bonesian Universe
+- Paranormal Discussion
+- PSI
+- Progressive Scepticism
+- Polls
+--------------------
+» Video Board
+--------------------
+- video board 1 - History Channel - US military base UFOs
+- Video Board 2 - History Channel - USO's
+- Video Board 3 - History Channel - FDR USO case
+- Video Board 4 - History Channel - Cattle Mutilations
+--------------------
+» Forum Member Blogs
+--------------------
+- Forum Member Blogs
+--------------------
+» OM Casts
+--------------------
+- OM Cast Information & Announcements
+- OM-Cast archives
+- OM Casts Main Discussion
+--------------------
+» Hosted Video of the moment
+--------------------
+- Current hosted video - Screen 1
+- Current hosted video - Screen 2
+- Current hosted video - Screen 4
+- Current hosted video - Screen 4
+--------------------
+»
+--------------------
+OMF Books and DVD's - CLICK HERE
+View my Guestmap
+Free Guestmaps by Bravenet.com
+Web
+lucianarchy.proboards21.com
+Click Here To Make This Board Ad-Free
+This Board Hosted For FREE By
+ProBoards
+Get Your Own
+Free Message Board
+!
